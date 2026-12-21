@@ -1,0 +1,9 @@
+# Office file source test, fixed before collecting validation files
+
+Development set: public openai/gdpval gold release, plus two public submissions (kevindenight/gdpval-gpt5-fork and keyuuw/gdpval-claude-opus-eval). The design was selected after looking at those sources.
+
+Test the single frozen rule for .docx, .pptx and .xlsx files whose first four bytes are PK 03 04. Byte number 7 (offset 6) nonzero predicts OpenAI's published gold collection. Zero predicts a third-party submission. No timestamps, model names, filenames, embedded authors, task text or document contents enter this rule.
+
+Validation pool: the 100 returned public datasets from HF search "gdpval" in gdps.raw, excluding openai, kevindenight, keyuuw. Require the listed snapshot to predate the public release of gold files (2026-02-10 UTC), an accessible train parquet with task_id and deliverable_files, and at least one Office submission paired to gold of the same task ID, identical prompt and same extension. Include all eligible common files listed as paths to the public repository, and report retrieval or format failures. Do not count reference files. Keep the first listed submitted and first listed gold document per task and extension as the primary paired analysis, also report file-level tallies and exact file deduplication. A correct forced choice receives 1, a reversed prediction 0 and a tie 1/2. Report separately for tasks not represented by any development submission of matching Office type. Report both actual and unique counts across repeated contributors. Dates, SHA-256 and code recorded locally, no external preregistration. Validation is on new submissions, the public gold corpus has already been examined.
+
+This is a source classification experiment on public archives. An AI vs human classification claim, access by original judges, causal influence on scores, or invalidity of scores cannot be inferred.

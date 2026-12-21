@@ -1,0 +1,502 @@
+[
+  {
+    "id": "openai/gdpval",
+    "sha": "11e7900cdcac61bc4daf59e65feb238acda98fbf",
+    "lastModified": "2026-02-10T19:31:04.000Z"
+  },
+  {
+    "id": "Svngoku/gdpval-exp",
+    "sha": "18d184ad1f423a78b671f796544e8794ba573a96",
+    "lastModified": "2025-09-25T21:40:07.000Z"
+  },
+  {
+    "id": "stablefusiondance/gdpval",
+    "sha": "ebd4aae147a2a5e7badf0a885d469af2b18b09e8",
+    "lastModified": "2025-09-26T13:18:09.000Z"
+  },
+  {
+    "id": "jeqcho/gdpval",
+    "sha": "f0984262030b4088c2eef5274282fbd7c31383f0",
+    "lastModified": "2025-09-28T20:18:20.000Z"
+  },
+  {
+    "id": "michel-schimpf/mistral_gdpval2",
+    "sha": "7f45689d74e1cf0e639a80c10b82e0f51db6f2a8",
+    "lastModified": "2025-09-29T09:51:39.000Z"
+  },
+  {
+    "id": "michel-schimpf/mistral_gdpval",
+    "sha": "c2f0fdc4ce853493c7cec05e4abe4aa39a5d5e51",
+    "lastModified": "2025-09-29T09:52:19.000Z"
+  },
+  {
+    "id": "oscarle/gdpval",
+    "sha": "859b746be13646f11ea978d8c086c3618b9bfac9",
+    "lastModified": "2025-09-30T16:25:31.000Z"
+  },
+  {
+    "id": "xiachongfeng/GDP-Val-Evaluation-Submission",
+    "sha": "6594ce180bed0a92842dcb3b11fe551d436dfb42",
+    "lastModified": "2025-09-30T00:38:11.000Z"
+  },
+  {
+    "id": "zacknotes/gdpval",
+    "sha": "a1fffd03324dd3641fcb6fc607264ff042dec275",
+    "lastModified": "2025-09-30T15:20:11.000Z"
+  },
+  {
+    "id": "EpistemeAI/gdpval",
+    "sha": "6f293a91c7be16cab19baa05ffdcebac8a5d3265",
+    "lastModified": "2025-10-09T23:05:23.000Z"
+  },
+  {
+    "id": "findaname/gdpval_test",
+    "sha": "c8f94cec0cc048332c4be72d4554c462658ca3ba",
+    "lastModified": "2025-10-14T16:58:09.000Z"
+  },
+  {
+    "id": "jeqcho/2025-10-14T18-54-02-04-00_gdpval",
+    "sha": "3a58a6c25ef540a3cc35cb1cfcfdb1962f22cda5",
+    "lastModified": "2025-10-14T22:53:50.000Z"
+  },
+  {
+    "id": "kenzie524/gdpval-gpt4o-exp",
+    "sha": "ad2354e21dd3398b01da181f2f4f82df3b11f455",
+    "lastModified": "2025-10-15T06:17:57.000Z"
+  },
+  {
+    "id": "jeqcho/2025-10-15T18-25-23-04-00_gdpval",
+    "sha": "1c4183e0675f95a51a09722f2167140165bfa3e3",
+    "lastModified": "2025-10-15T22:25:12.000Z"
+  },
+  {
+    "id": "jeqcho/2025-10-15T20-50-52-04-00_gdpval",
+    "sha": "3e46e76d45b2034b9812c6857cbcc28b5ba9b8d1",
+    "lastModified": "2025-10-16T00:50:42.000Z"
+  },
+  {
+    "id": "jeqcho/2025-10-15T20-52-12-04-00_gdpval",
+    "sha": "0080b946806fbe39956f3808552554326ece17a3",
+    "lastModified": "2025-10-16T00:52:02.000Z"
+  },
+  {
+    "id": "jeqcho/2025-10-15T20-53-05-04-00_gdpval",
+    "sha": "46935b9aa3f02e3d2900fdff3920732199ae3fda",
+    "lastModified": "2025-10-16T00:52:54.000Z"
+  },
+  {
+    "id": "jeqcho/2025-10-15T21-08-45-04-00_gdpval",
+    "sha": "6a261acfb889babab19eee2e1bdae3b0c60146bb",
+    "lastModified": "2025-10-16T01:08:49.000Z"
+  },
+  {
+    "id": "jeqcho/2025-10-15T21-09-42-04-00_gdpval",
+    "sha": "9571f8a5ea140ff88a9a83f6c4bfa6014373026b",
+    "lastModified": "2025-10-16T01:09:44.000Z"
+  },
+  {
+    "id": "jeqcho/2025-10-15T21-25-59-04-00_gdpval",
+    "sha": "42c83d64af8d959c5daf4f712135d8fe41cf6872",
+    "lastModified": "2025-10-16T01:25:49.000Z"
+  },
+  {
+    "id": "jeqcho/2025-10-15T21-28-47-04-00_gdpval",
+    "sha": "d8404d29f0923490b788f420402ff69c584b1011",
+    "lastModified": "2025-10-16T01:32:58.000Z"
+  },
+  {
+    "id": "jeqcho/2025-10-15T21-39-56-04-00_gdpval",
+    "sha": "cfc8635c7913341d3732e543cdb22df709dacd7a",
+    "lastModified": "2025-10-16T01:44:47.000Z"
+  },
+  {
+    "id": "jeqcho/2025-10-16T16-25-35-04-00_gdpval",
+    "sha": "5469adc9a14be8c54d614b86e381412f04422029",
+    "lastModified": "2025-10-16T20:25:33.000Z"
+  },
+  {
+    "id": "jeqcho/2025-10-16T20-30-54plus00-00_gdpval",
+    "sha": "cf61ecb0807f7553a7dadd87d9eb397116452602",
+    "lastModified": "2025-10-16T20:33:02.000Z"
+  },
+  {
+    "id": "jeqcho/2025-10-16T20-35-55plus00-00_gdpval",
+    "sha": "f90f3140ffb27a6e378fdc53af57702c69d7b796",
+    "lastModified": "2025-10-16T20:37:35.000Z"
+  },
+  {
+    "id": "jeqcho/2025-10-16T20-38-41plus00-00_gdpval",
+    "sha": "a2dc5deb8e21a28d9164768d0d6d35bd896a6782",
+    "lastModified": "2025-10-16T20:44:10.000Z"
+  },
+  {
+    "id": "jeqcho/2025-10-16T21-42-02plus00-00_gdpval",
+    "sha": "87f1744868c7e6d5110f1b6899a9a15343a46e03",
+    "lastModified": "2025-12-04T17:24:16.000Z"
+  },
+  {
+    "id": "kevindenight/gdpval-gpt5-fork",
+    "sha": "d8e943e535d8e2be129fdf7deb7f96a688980033",
+    "lastModified": "2025-10-22T10:22:46.000Z"
+  },
+  {
+    "id": "Venkatag2/gdpval-submission-v1",
+    "sha": "9fc6c08c65dbb612fb91124d484a1fec3f5b98f2",
+    "lastModified": "2025-10-31T19:30:48.000Z"
+  },
+  {
+    "id": "kevindenight/gdpval-gpt5",
+    "sha": "b729dedfa5b6943547eb9f5f8fa64d6073b87223",
+    "lastModified": "2025-10-31T08:54:36.000Z"
+  },
+  {
+    "id": "isabeldahlgren/gdpval-gpt4-nano-submission",
+    "sha": "027da8a6c5fda95e0547d3165e4447485241ede3",
+    "lastModified": "2025-11-10T13:20:59.000Z"
+  },
+  {
+    "id": "jeqcho/2025-11-21T21-13-25plus00-00_gdpval",
+    "sha": "e809a28d2b2a74e69c9fc79e6b9eece1b651aebb",
+    "lastModified": "2025-11-21T21:13:28.000Z"
+  },
+  {
+    "id": "qq1007/gdpval-shell",
+    "sha": "ca3115e01a44bca640c31e0a7b2394f7b1addae0",
+    "lastModified": "2025-12-03T02:57:07.000Z"
+  },
+  {
+    "id": "qq1007/gdpval",
+    "sha": "1722c8c92439f0ebd59f0b45333b6f2f5b78d0dc",
+    "lastModified": "2025-12-03T03:17:34.000Z"
+  },
+  {
+    "id": "joeluck/gdpval",
+    "sha": "4db82b08c1401dc60e46e32cf1b174c9e42f8286",
+    "lastModified": "2025-12-03T13:43:07.000Z"
+  },
+  {
+    "id": "burtenshaw/gdpval-excel",
+    "sha": "a075bde77bfd499aec79ef5e084171dee3122c00",
+    "lastModified": "2025-12-04T10:28:39.000Z"
+  },
+  {
+    "id": "jeqcho/2025-12-04T18-10-49plus00-00_gdpval",
+    "sha": "1806d31e375b54f79a39d7fb66cdf921a40f5222",
+    "lastModified": "2025-12-04T18:12:41.000Z"
+  },
+  {
+    "id": "arjuninamdar/gdpval",
+    "sha": "5c5085f85a4859d3b73166881d83011788d4f02f",
+    "lastModified": "2025-12-22T19:43:40.000Z"
+  },
+  {
+    "id": "imlg1212/gdpval",
+    "sha": "895992c19bda03d3e67582026db8dfc2b282a746",
+    "lastModified": "2025-12-10T05:58:33.000Z"
+  },
+  {
+    "id": "jeqcho/2025-12-10T01-03-09plus00-00_gdpval",
+    "sha": "1d4b88ac5bb15cd745abc105a65da72a3c6ceba4",
+    "lastModified": "2025-12-10T01:03:11.000Z"
+  },
+  {
+    "id": "jeqcho/2025-12-10T01-16-30plus00-00_gdpval",
+    "sha": "706be2bc19ff082cbfc13519e865ca033be2d0c7",
+    "lastModified": "2025-12-10T01:16:44.000Z"
+  },
+  {
+    "id": "Abebual/gdpval",
+    "sha": "333ae4e981f0db8c2042372ced5f3ca7ce8c055f",
+    "lastModified": "2025-12-12T03:10:06.000Z"
+  },
+  {
+    "id": "gungim123/gdpval",
+    "sha": "75b43d6707f2f5a59b214583cc78c405ed8f0cae",
+    "lastModified": "2025-12-12T12:46:36.000Z"
+  },
+  {
+    "id": "thpig411/gdpval",
+    "sha": "78858f1989cca375b081033f63ada6e33ce0e900",
+    "lastModified": "2025-12-12T19:28:55.000Z"
+  },
+  {
+    "id": "veryheavyvery/gdpval_aieng",
+    "sha": "b9643059ecc778d796dcfb36b308061371cf2f07",
+    "lastModified": "2025-12-13T00:26:32.000Z"
+  },
+  {
+    "id": "zickycc/gdpval",
+    "sha": "eae750fb64c0fd752adc3882559767faeaa030f3",
+    "lastModified": "2025-12-13T01:34:00.000Z"
+  },
+  {
+    "id": "davvviddeng/gdpval",
+    "sha": "2f50e387e12948a56cc4621535c0135b1ccd848e",
+    "lastModified": "2025-12-13T01:48:48.000Z"
+  },
+  {
+    "id": "keyuuw/gdpval-claude-opus-eval",
+    "sha": "e9e27292d878c6ca417cc3e49dde3e48923607bb",
+    "lastModified": "2025-12-15T07:32:21.000Z"
+  },
+  {
+    "id": "Sellopale/gdpval",
+    "sha": "b266d84bb96e0fdb59fd4791d82fc3c1b8ef76aa",
+    "lastModified": "2025-12-15T13:42:26.000Z"
+  },
+  {
+    "id": "Bezzo369/gdpval",
+    "sha": "9852394807954e5ef099bf8f11161ab27bcd0f17",
+    "lastModified": "2025-12-16T02:40:46.000Z"
+  },
+  {
+    "id": "sorvik/gdpval",
+    "sha": "c03bef1fa446763942b56cb8030738a07e939d2e",
+    "lastModified": "2025-12-17T03:56:53.000Z"
+  },
+  {
+    "id": "predictivemodeler/gdpval",
+    "sha": "5a5ea985a61295e015eef1b1570b205b938103fa",
+    "lastModified": "2025-12-18T15:07:41.000Z"
+  },
+  {
+    "id": "CamilleMolas/gdpval",
+    "sha": "a097c003be54b5575caf9ac8b77810d4bff2bc83",
+    "lastModified": "2025-12-17T17:36:43.000Z"
+  },
+  {
+    "id": "psy191190/gdpval",
+    "sha": "25635d052ec3fa06c4e785b05b00d27d5b2f7131",
+    "lastModified": "2025-12-17T18:22:35.000Z"
+  },
+  {
+    "id": "Hectorize/gdpval",
+    "sha": "1eacc73a8c22df19ee653336c26955c8778663ab",
+    "lastModified": "2025-12-18T03:53:24.000Z"
+  },
+  {
+    "id": "DZengHao/my-gdpval-submission01",
+    "sha": "49441883e0983032e6741f9fda7aa1280ae41348",
+    "lastModified": "2025-12-18T07:09:03.000Z"
+  },
+  {
+    "id": "DZengHao/my-gdpval-submission02",
+    "sha": "90508dd679abc92008c3e913f8fa3095e68c1a1d",
+    "lastModified": "2025-12-18T07:15:38.000Z"
+  },
+  {
+    "id": "MMGUTA/gdpval",
+    "sha": "1812f8ab5ffa9dc47f38d40295f3329baa6112a7",
+    "lastModified": "2025-12-20T08:21:44.000Z"
+  },
+  {
+    "id": "HexQuant/gdpval",
+    "sha": "8a79a504298ea68e9dcf4c119cdee015d7b8d793",
+    "lastModified": "2025-12-22T05:11:23.000Z"
+  },
+  {
+    "id": "bob266717/gdpval",
+    "sha": "447f2e588f24f09fdbcf2490fe73458bf7622c16",
+    "lastModified": "2025-12-22T07:52:03.000Z"
+  },
+  {
+    "id": "SivagnanamDgl/gdpval",
+    "sha": "f98a5092ec31f5e5483b7cff9a7c32bc37a5deda",
+    "lastModified": "2025-12-26T12:37:20.000Z"
+  },
+  {
+    "id": "drfranke/gdpval",
+    "sha": "6191a2f7fdfe7d2033e322a5e45d558a55ade7a4",
+    "lastModified": "2025-12-26T21:16:32.000Z"
+  },
+  {
+    "id": "zxoxtxsx/qwen3_gdpval",
+    "sha": "21860939f1d1d94b944ee0533da410a4c03deea0",
+    "lastModified": "2025-12-31T19:49:27.000Z"
+  },
+  {
+    "id": "zxoxtxsx/gdpval",
+    "sha": "2955f3f484fafe8997bbe3550419e2fd0928b9ec",
+    "lastModified": "2025-12-31T21:18:07.000Z"
+  },
+  {
+    "id": "phdjeongho/gdpval",
+    "sha": "cc14719417b43600a5c7aba567afb989107d17ef",
+    "lastModified": "2026-01-02T00:49:41.000Z"
+  },
+  {
+    "id": "James-ai-mooc/gdpval_original",
+    "sha": "ae120cd0557152ad5a9fd17b0c671e708267ecc4",
+    "lastModified": "2026-01-08T18:47:56.000Z"
+  },
+  {
+    "id": "James-ai-mooc/gdpval_1",
+    "sha": "02445a844f2a760d8ae08ef9c4b5c78b2a137fa5",
+    "lastModified": "2026-01-05T00:26:35.000Z"
+  },
+  {
+    "id": "abhishekkaul/gdpval",
+    "sha": "97e01d2a01e99e7c46909afd8c8df9052dae9e19",
+    "lastModified": "2026-01-05T13:49:13.000Z"
+  },
+  {
+    "id": "rainbow1024/gdpval",
+    "sha": "47d38a65e6ac35b893aa41ed279d137e2045b8ad",
+    "lastModified": "2026-01-06T07:23:09.000Z"
+  },
+  {
+    "id": "XiangJinYu/gdpval",
+    "sha": "56b6fe0314f63c0c80075c2740e6e75c3df9ccb5",
+    "lastModified": "2026-01-07T03:22:44.000Z"
+  },
+  {
+    "id": "cbuk10001/gdpval",
+    "sha": "44f851208144a72d552410ae50de5999045dad53",
+    "lastModified": "2026-01-09T08:36:28.000Z"
+  },
+  {
+    "id": "v-zhiwei/gdpval",
+    "sha": "803e32e9a4f05ac05a505742beb33877b49f409e",
+    "lastModified": "2026-01-13T10:40:25.000Z"
+  },
+  {
+    "id": "neelahuja/gdpval_SALT",
+    "sha": "3d5d85c72caf09589204f9e08c9d61cfb517c1a2",
+    "lastModified": "2026-01-13T22:19:04.000Z"
+  },
+  {
+    "id": "v-zhiwei/gdpval_fenxi",
+    "sha": "854b8556a485fd1d126fde22378a577db7d3f91d",
+    "lastModified": "2026-01-14T02:50:08.000Z"
+  },
+  {
+    "id": "VanshikaBhutoria2002/gdpval_openai",
+    "sha": "7239c889d79ab1ded9a3399155a6c799d306c651",
+    "lastModified": "2026-01-14T16:09:23.000Z"
+  },
+  {
+    "id": "Tsach/gdpval-repro",
+    "sha": "72bfe8d049fbdcf950b2a3fadec98efa2ccdb0f0",
+    "lastModified": "2026-01-14T23:53:17.000Z"
+  },
+  {
+    "id": "Tsach-Edu/gdpval-repro",
+    "sha": "0e1a98e4d003889db6f0e4ae4645ed0da6266524",
+    "lastModified": "2026-01-15T00:02:34.000Z"
+  },
+  {
+    "id": "huggingfacemultiversecomputing/2026-01-15T14-55-14plus00-00_gdpval",
+    "sha": "9370a156d0d851179ef6e0e8110dcff7c54de681",
+    "lastModified": "2026-01-15T14:56:42.000Z"
+  },
+  {
+    "id": "huggingfacemultiversecomputing/2026-01-15T15-06-36plus00-00_gdpval",
+    "sha": "f6257b176f65106e4b0f6be59f760fd249243f6c",
+    "lastModified": "2026-01-15T15:08:21.000Z"
+  },
+  {
+    "id": "huggingfacemultiversecomputing/2026-01-16T09-54-20plus00-00_gdpval",
+    "sha": "32c928f4905f24f9042d01c472b52b22d2b1d6f7",
+    "lastModified": "2026-01-16T09:54:26.000Z"
+  },
+  {
+    "id": "allisonMH/gdpval",
+    "sha": "c627c14a2909231d6d2dc389ae00d54e043b24c9",
+    "lastModified": "2026-01-16T17:42:06.000Z"
+  },
+  {
+    "id": "occamsrazor93/gdpval",
+    "sha": "a8c27d9f352969fce737773f63595104bb7701fd",
+    "lastModified": "2026-01-16T22:44:57.000Z"
+  },
+  {
+    "id": "occamsrazor93/gdpval1",
+    "sha": "b1026d7d26eda478d184a730ae13d0f83fbde350",
+    "lastModified": "2026-01-16T22:45:25.000Z"
+  },
+  {
+    "id": "caiyannan/gdpval",
+    "sha": "442413e23aa2439759a4e344696d39795f663402",
+    "lastModified": "2026-01-26T08:14:34.000Z"
+  },
+  {
+    "id": "cclannyve/GDPval_evaluate",
+    "sha": "8b4ed2679ca5c6d6291a9593f04c0d5de26f1580",
+    "lastModified": "2026-02-06T05:49:28.000Z"
+  },
+  {
+    "id": "Ming0614/2026-01-29T07-51-20plus00-00_gdpval",
+    "sha": "5003e4603f80a2d71681a49a311217da66d610e4",
+    "lastModified": "2026-01-29T12:22:24.000Z"
+  },
+  {
+    "id": "Ming0614/2026-01-29T15-21-58plus00-00_gdpval",
+    "sha": "c3cf5b80ad045705caa7b735aae46e1c393c258e",
+    "lastModified": "2026-01-29T15:54:24.000Z"
+  },
+  {
+    "id": "SagivAntebi/gdpval_res_1",
+    "sha": "d1dfa7d3f88c613138f1cc976af4b6f3e7c3b306",
+    "lastModified": "2026-02-03T09:40:57.000Z"
+  },
+  {
+    "id": "Sylvia11w/gdpval",
+    "sha": "676eb7edcb6ffcee2e59a257da9d2f90da6130c1",
+    "lastModified": "2026-02-05T07:23:40.000Z"
+  },
+  {
+    "id": "SagivAntebi/gdpval_all_samples",
+    "sha": "395338870485edb23fe7f69a9b87551816e1629a",
+    "lastModified": "2026-02-09T10:39:44.000Z"
+  },
+  {
+    "id": "sakurahello1/gdpval",
+    "sha": "8234e5ccdbab20804d711b0380cf888943b66406",
+    "lastModified": "2026-02-14T14:21:07.000Z"
+  },
+  {
+    "id": "dingyiu/gdpval_test_result",
+    "sha": "be332a4b2eadd575ffbb5c2388f89947f9b45185",
+    "lastModified": "2026-03-02T09:27:14.000Z"
+  },
+  {
+    "id": "dingyiu/gdpval_model_test_result",
+    "sha": "caf5585e569b82a51bd690a1acfe92c2a6c1babf",
+    "lastModified": "2026-03-02T16:19:19.000Z"
+  },
+  {
+    "id": "IRMer/gdpval-glm-4.7-loop-truncation",
+    "sha": "9c08228ca4c1640e033600584e5e8e3c70c3d5d4",
+    "lastModified": "2026-03-03T19:27:05.000Z"
+  },
+  {
+    "id": "IRMer/gdpval-ac-small-loop-truncation",
+    "sha": "b46761598243996d67d00921accdca3bedb3b45f",
+    "lastModified": "2026-03-03T19:28:52.000Z"
+  },
+  {
+    "id": "kabhatta/gdpval",
+    "sha": "1aba02414ad22b369498b902880e941679968ea0",
+    "lastModified": "2026-03-03T20:24:21.000Z"
+  },
+  {
+    "id": "StardustYao/gdpval",
+    "sha": "dd0ce4d525dedb9107d922021ff4bd1c344e1fac",
+    "lastModified": "2026-03-05T04:49:11.000Z"
+  },
+  {
+    "id": "Sylvia11w/gdpval-submission",
+    "sha": "c541abe76b985d516c2a2d22da6dd7f9680117d8",
+    "lastModified": "2026-03-06T08:09:32.000Z"
+  },
+  {
+    "id": "julien-c/gdpval",
+    "sha": "7508f62ec301a0d8455809228ba0742c3e21abd9",
+    "lastModified": "2026-05-30T16:01:04.000Z"
+  },
+  {
+    "id": "dandushi98/gdpval",
+    "sha": "2494e5c4b6249ac436db7868a8f8da766c0ed4a6",
+    "lastModified": "2026-03-09T19:00:55.000Z"
+  }
+]

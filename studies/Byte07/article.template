@@ -1,0 +1,121 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Byte 07 · GDPval 来源盲测</title>
+<style>
+:root{--ink:#162839;--muted:#526477;--ok:#007766;--paper:#faf9f3;--faint:#d5dcd7;--tie:#9caab9;--err:#bb361e;--orange:#ff8f63;--aqua:#75ead1}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.74 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",Arial,sans-serif;font-variant-numeric:tabular-nums}main{max-width:950px;margin:auto;padding:36px 40px}header,nav,footer,.row,.bar,.key{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+header{border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);padding:13px 0;font:bold 13px ui-monospace,monospace;letter-spacing:.05em}header b{border:2px solid var(--ink);padding:5px 6px;margin-right:12px}header em{font-style:normal;font-weight:400;color:var(--muted)}
+button,select{font:inherit;font-size:14px;border:1px solid var(--faint);padding:8px 13px;color:var(--ink);background:transparent;cursor:pointer;border-radius:4px;line-height:1.4}button:hover,button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #d9682f;outline-offset:3px}
+h1,h2,h3,p{margin:0}h1,h2{letter-spacing:-.035em;text-wrap:balance}h1{font-size:clamp(34px,5.4vw,56px);line-height:1.17;margin:24px 0 22px;font-weight:800}html[lang=en] h1,html[lang=en] h2{font-family:Georgia,serif}html[lang=en] h1{font-size:clamp(37px,5.5vw,60px);line-height:1.06}
+h2{font-size:30px;line-height:1.32;margin:12px 0 15px}h3{font-size:18px;line-height:1.45}p{margin-bottom:14px}.intro{font-size:20px;line-height:1.65}.flag,.cap{font:bold 12px/1.6 ui-monospace,monospace;letter-spacing:.06em;color:var(--ok);margin-top:29px}.cap{margin:0}
+a{color:var(--ok);text-underline-offset:3px}small,.note,footer{font-size:14px;line-height:1.65;color:var(--muted)}.limit{border-left:3px solid #db683e;margin:18px 0 26px;padding:2px 16px;font-size:16px}
+.panel{background:#132a3a;color:white;padding:25px 30px;border-radius:6px;margin:18px 0 24px}.panel small{color:#c2d2db}.panel .cap{color:var(--aqua)}.panel button{color:white;border-color:#748d99}.panel button:hover,.panel button[aria-pressed=true]{background:var(--aqua);color:#102836;border-color:var(--aqua)}
+.seg{display:flex;gap:6px}.nums{display:grid;grid-template-columns:repeat(3,1fr);margin:22px 0 18px;gap:13px}.nums b{font:500 clamp(36px,5.5vw,58px)/1.17 Georgia,serif;display:block;color:var(--aqua)}.nums div:nth-child(2) b{color:var(--orange)}.nums div:last-child b{color:#c6d4dd}.nums small{display:block}.chart{margin:14px 0;display:grid;grid-template-columns:repeat(52,1fr);gap:3px}.chart i{display:block;background:var(--aqua);border-radius:1.4px;aspect-ratio:1.25}.chart i.w{background:var(--orange);transform:rotate(45deg);border:1px solid #fff}.chart i.t{background:#7890a3;border-radius:50%;transform:scale(.8)}.panel .bar{padding:12px 0 0;border-top:1px solid #435965;margin-top:18px}.panel .bar b{font-size:24px;color:#fff}.panel p{margin:10px 0 0;font-size:15px;color:#cee0e5}
+section{margin-top:35px}.case{padding:18px 23px;border:1px solid #b7c6c5;background:#f3f5ee;border-radius:5px;margin:17px 0}.hexrow{margin:17px 0;display:grid;grid-template-columns:1fr 1fr;gap:25px}.code{font:600 clamp(15px,2vw,22px) ui-monospace,monospace;letter-spacing:.02em;line-height:2.4}.code b{background:#ffdbab;padding:6px}.code span{color:#687b83}.case .key{font-size:13px;padding:7px 0 0;line-height:1.6}.case p{font-size:15px;margin-bottom:0}.case .row>input{flex:1;accent-color:var(--ok);min-width:75px}.case .row{font-size:14px}.case a{font-size:14px}.muted{color:var(--muted)}.result{border-top:1px solid var(--faint);padding:13px 0 5px;font-size:16px}table{width:100%;border-collapse:collapse;font-size:15px;margin:15px 0;text-align:right}td,th{border-bottom:1px solid var(--faint);padding:10px 6px}td:first-child,th:first-child{text-align:left}td:last-child{font-weight:700;color:var(--ok)}th{font-size:13px;color:var(--muted)}details{border-top:1px solid var(--faint);padding:14px 0}summary{cursor:pointer;font-weight:bold}details p{margin:13px 0;font-size:15px}.mono{font-family:ui-monospace,monospace}footer{border-top:3px solid var(--ink);padding-top:18px;margin:30px 0 20px}footer div{display:flex;gap:7px 15px;flex-wrap:wrap;max-width:100%}footer a{white-space:nowrap}
+html[lang=en] .zh,html[lang=zh-CN] .en{display:none!important}
+@media(max-width:680px){body{font-size:16px}main{padding:19px 5vw}.intro{font-size:17px}header{font-size:11px}header em{display:none}.panel{padding:19px 16px;margin-inline:-2vw}.chart{gap:2px;grid-template-columns:repeat(40,1fr)}.nums{gap:6px;margin:16px 0}.nums small{font-size:12px}h2{font-size:25px}button,select{padding:8px 10px;font-size:13px}.case{padding:14px}.hexrow{grid-template-columns:1fr;gap:4px}.code{font-size:18px}table{font-size:13px}td,th{padding:8px 3px}.limit{font-size:15px}h1{margin:17px 0}.flag{margin-top:19px}.key{gap:4px}}
+@media(max-width:490px){td,th{font-size:11px;padding:8px 2px}td:first-child,th:first-child{overflow-wrap:anywhere;width:25%}html[lang=en] td:first-child{hyphens:auto}table{letter-spacing:-.01em}#caseinfo{overflow-wrap:anywhere;max-width:100%}.panel .bar small{flex:1 1 55%}.key{font-size:12px;overflow-wrap:anywhere}}
+</style></head><body><main>
+<header><div><b>07</b>GDPVAL &nbsp; / &nbsp; FIELD TEST</div><em>21 DEC 2026 &nbsp; · &nbsp; 01</em><button id="lang">English</button></header>
+<div class="flag">01 &nbsp; / &nbsp; <span class="zh">AI 工作能力评测 · 文件来源实验</span><span class="en">AI AT WORK · FILE ORIGINS</span></div>
+<h1 class="zh">只看第 7 个字节，<br>就能认出哪份是官方样本？</h1>
+<h1 class="en">Can one byte give away the reference file?</h1>
+<p class="intro zh">把 OpenAI 公开的 GDPval 专家样本和第三方交付物两两混排。任务相同、文件格式相同。程序不读正文，只看每个文件的第 7 个字节。在能作出判断的 963 对里，它只错了 1 对。另有 77 对，它分不出来。</p>
+<p class="intro en">Across 1,040 pairs of GDPval files, a rule reading just one byte of each document could pick the public OpenAI reference in 962 pairs. It got one wrong and abstained on 77. Both files in each pair answered the same task in the same format.</p>
+<div class="limit zh">这个字节属于 Office 文件的打包信息。实验区分的是两个公开来源。它无法鉴定谁使用了 AI，也没有证据显示原评委看到了这个信号，或任何模型分数因此改变。</div>
+<div class="limit en">The byte describes how an Office file was packaged. It distinguishes two public sources. It cannot establish authorship. We have no evidence that the original judges saw it or that it changed a model’s score.</div>
+<div class="panel">
+<nav><div class="cap">1,040 <span class="zh">对文件 · 每格一对</span><span class="en">PAIRS · ONE MARK PER PAIR</span></div>
+<div class="seg"><button id="before" aria-pressed="true"><span class="zh">原始文件</span><span class="en">Original</span></button><button id="after" aria-pressed="false"><span class="zh">统一打包后</span><span class="en">Repacked</span></button></div></nav>
+<div class="nums" aria-live="polite"><div><b id="win"></b><small class="zh">选对官方样本</small><small class="en">Correct</small></div><div><b id="loss"></b><small class="zh">选错</small><small class="en">Wrong</small></div><div><b id="tie"></b><small class="zh">无法区分</small><small class="en">Abstained</small></div></div>
+<div class="chart" id="chart" aria-hidden="true"></div>
+<div class="bar"><small><span class="zh">每次弃权按随机二选一计半分</span><span class="en">Half credit per abstention, as for a random choice</span></small><b id="score"></b></div>
+<p id="explain"></p>
+</div>
+<section>
+<div class="cap">02 &nbsp; / &nbsp; <span class="zh">逐对验证</span><span class="en">INSPECT A PAIR</span></div>
+<h2 class="zh">你也能用肉眼做这个判断</h2><h2 class="en">Try it without opening a document</h2>
+<p class="zh">DOCX、XLSX、PPTX 都是 ZIP 容器。前四个字节标记文件头，接着两个字节表示解压所需的版本。第七个字节是通用标志的一部分。只要一边是零、另一边非零，就选非零的那边。其余情况弃权。</p>
+<p class="en">DOCX, XLSX and PPTX use ZIP containers. After a four-byte signature and a two-byte version field comes a flag field. If one seventh byte is zero and the other is nonzero, pick the nonzero side. Otherwise abstain.</p>
+<div class="case">
+<div class="row"><span id="ix" class="mono"></span><input id="seek" type="range" min="1" max="1040" value="1" aria-label="Pair"><button id="error"><span class="zh">看唯一的误判</span><span class="en">The one miss</span></button><button id="skip"><span class="zh">看弃权例子</span><span class="en">A tie</span></button></div>
+<div class="hexrow" id="hex"></div>
+<div class="result" id="answer" aria-live="polite"></div>
+<div class="key"><span id="caseinfo"></span><button id="reset"><span class="zh">返回第一对</span><span class="en">First pair</span></button></div>
+</div>
+<p class="note zh">这里展示原文件前七个字节的十六进制记录。点击“统一打包后”，可查看对照实验的第七个字节。每一对都能跳回两个来源的固定版本。链接需要联网，页面本身离线可用。</p>
+<p class="note en">The display uses the recorded seven-byte prefixes. Switch to Repacked to see the control flag. Each pair links to both originals at fixed revisions. Only source links require an internet connection.</p>
+</section>
+<section>
+<div class="cap">03 &nbsp; / &nbsp; <span class="zh">判别依据</span><span class="en">THE CONTROL</span></div>
+<h2 class="zh">内容没变，线索消失了</h2><h2 class="en">Same contents, no signal</h2>
+<p class="zh">在 146 份官方 Office 文件中，140 份的第七字节非零。第三方验证集正好相反，1,366 份有效文件里有 1,318 份为零。不同程序写入 ZIP 的方式可能不同，发布前的文件处理也可能留下差异。</p>
+<p class="en">In 140 of 146 public reference documents, byte seven was nonzero. In 1,318 of 1,366 eligible third-party validation files it was zero. Different writing tools and publication workflows can leave different flags.</p>
+<p class="zh">我们用同一个 ZIP 写入程序重新打包两边的文档。连同开发样本共检查 1,740 个有效文件、32,530 个内部条目。逐项比对文件名、排列顺序和解压后的字节，全都相同。重新打包后，第七字节全部为零。这个实验只消除了这条线索，其他格式和风格差异仍可能存在。</p>
+<p class="en">We rewrote both sides with the same ZIP writer. Across 1,740 valid packages including the development set, all 32,530 internal entries kept their names, order and exact uncompressed bytes. Every seventh byte became zero. Other differences in format and style can remain.</p>
+<div class="limit zh"><b>同一个来源也会出现相反的信号。</b>官方样本 F0087 和 F0089 来自同一任务，文件格式一致。一个标志为零，一个非零。若强迫程序二选一，它会把一份官方文件错认成第三方提交。</div>
+<div class="limit en"><b>Two references can disagree.</b> Files F0087 and F0089 came from the same official task in the same format. One flag was zero, the other nonzero. Forcing a choice would mislabel one official file as a third-party submission.</div>
+<table>
+<thead><tr><th><span class="zh">验证分组</span><span class="en">Validation</span></th><th><span class="zh">文件对</span><span class="en">Pairs</span></th><th><span class="zh">正确</span><span class="en">Right</span></th><th><span class="zh">错误</span><span class="en">Wrong</span></th><th><span class="zh">弃权</span><span class="en">Ties</span></th><th><span class="zh">得分</span><span class="en">Score</span></th></tr></thead>
+<tbody>
+<tr><td>Word</td><td>399</td><td>350</td><td>1</td><td>48</td><td>93.7%</td></tr>
+<tr><td>Excel</td><td>534</td><td>506</td><td>0</td><td>28</td><td>97.4%</td></tr>
+<tr><td>PowerPoint</td><td>107</td><td>106</td><td>0</td><td>1</td><td>99.5%</td></tr>
+<tr><td><span class="zh">开发样本未覆盖的题</span><span class="en">Tasks outside development pairs</span></td><td>142</td><td>111</td><td>0</td><td>31</td><td>89.1%</td></tr>
+<tr><td><span class="zh">两版附件内容相同</span><span class="en">Unchanged inputs</span></td><td>835</td><td>771</td><td>1</td><td>63</td><td>96.1%</td></tr>
+</tbody></table>
+<p class="note zh">前三行的三种格式合计为完整验证集。最后两行是重叠的复核样本。得分等于正确数加上弃权数的一半，再除以文件对数。严格只算选对的比例为 962 ÷ 1,040，即 92.5%。</p>
+<p class="note en">The three file formats partition the validation set. The last two rows overlap. The score gives half credit for ties. Counting only outright correct decisions gives 962/1,040, or 92.5%.</p>
+</section>
+<section>
+<div class="cap">04 &nbsp; / &nbsp; <span class="zh">怎样理解这项发现</span><span class="en">WHAT IT MEANS</span></div>
+<h2 class="zh">隐藏文件名，能保证盲评吗？</h2><h2 class="en">What does hiding a filename leave behind?</h2>
+<p class="zh">OpenAI 用 GDPval 评估专业工作，曾报告 GPT‑5.2 Thinking 在 70.9% 的比较中追平或胜过专家。这个数字衡量交付质量。我们的实验衡量另一件事，即拿到原始文件的人能否猜出哪份来自官方参考集。两个百分比不能相互换算。</p>
+<p class="en">OpenAI reported that GPT‑5.2 Thinking tied or beat professionals in 70.9% of GDPval comparisons. That score concerned work quality. This experiment asks whether someone with the raw files can recognise the public reference. The percentages measure different things.</p>
+<p class="zh">第三方仓库的文件没有逐一核实作者身份。这些配对也没有复原 OpenAI 原始评分现场。只向评委提供渲染结果的流程不会直接暴露这个字节。若需要交付可编辑文件，评测团队可以先统一两边的打包过程，再用无内容测试检查能否分辨来源，并确认公式、版式和功能仍然正常。</p>
+<p class="en">Authorship was not independently verified in the third-party archives. These pairings do not recreate OpenAI’s original grading environment. Rendered-only views do not expose this byte directly. When editable files matter, evaluation teams can standardise packaging on both sides, retest source predictability and check formulas, layout and functionality.</p>
+<details><summary><span class="zh">样本是怎么选的？</span><span class="en">How were samples selected?</span></summary>
+<p class="zh">先在公开参考文件和两套第三方提交中发现规律，本地写下规则，再从一次公开检索的 100 个数据集里筛选。86 个候选版本早于官方参考文件的公开日，且不属于开发样本或官方账号。22 个仓库符合匹配条件，涉及 14 个账号、39 个职业和 120 道题。开发阶段已看过官方文件，验证的是新提交。没有进行外部预注册。</p>
+<p class="en">We developed the rule on public references and two submission archives and wrote it down locally before collecting validation files. From 100 public search results, 86 snapshots predated the public reference release and came from outside the development and official accounts. Of these, 22 yielded matches, covering 14 accounts, 39 occupations and 120 tasks. The references were already known. The holdout concerns new submissions. No external preregistration took place.</p>
+<p class="zh">要求任务编号、题干和扩展名都一致。每仓库、每题、每种格式只取双方各自列出的第一份。1,047 个候选配对中，7 份首文件不含规定的 ZIP 文件头，未换用下一份。若将这 7 对全算错，得分为 95.6%。同一道题可重复出现，按任务等权重算为 96.7%，按账号等权为 97.1%。只看开发配对没覆盖的 18 道题，得分为 89.1%。</p>
+<p class="en">We matched task ID, prompt and extension. Within repository, task and format we chose the first listed file on each side. Seven of 1,047 first pairs lacked the required ZIP signature. We made no substitutions. Counting all seven as losses gives 95.6%. Tasks recur. Equal weighting by task gives 96.7% and by account 97.1%. On the 18 tasks outside development pairings the score is 89.1%.</p>
+</details>
+<details><summary><span class="zh">另一项复核 · 相同网址能否拿到相同试题？</span><span class="en">A second audit · Can input links drift?</span></summary>
+<p class="zh">我们核对了 2025 年 9 月和 2026 年 2 月两次公开快照。220 条题干全相同，40 道题所列附件的文件内容或组合不同。旧表中 20 道题的 62 条附件路径在新快照里仍然存在，却指向不同字节。仅凭这些差异无法判断难度改变。复现研究时，需要同时固定任务表和附件版本。</p>
+<p class="en">All 220 prompts agree between the September 2025 and February 2026 snapshots. The collection of attachment bytes changed for 40 tasks. For 20 tasks, 62 original paths still existed but pointed to different bytes. Changes alone cannot establish a difference in difficulty. Pin the revision of both the table and its attachments.</p>
+</details>
+</section>
+<footer><strong>GDPVAL / BYTE 07</strong><div><a href="https://openai.com/index/gdpval/">GDPval</a><a href="https://cdn.openai.com/pdf/d5eb7428-c4e9-4a33-bd86-86dd4bcf12ce/GDPval.pdf">Paper</a><a href="https://openai.com/index/introducing-gpt-5-2/">GPT‑5.2</a><a href="https://huggingface.co/datasets/openai/gdpval/tree/a3848a2a812d5d4d0f08003fac3c8eac40805962">Sep 2025</a><a href="https://huggingface.co/datasets/openai/gdpval/tree/11e7900cdcac61bc4daf59e65feb238acda98fbf">Feb 2026</a><a href="https://pkware.cachefly.net/webdocs/casestudies/APPNOTE.TXT">ZIP §4.3.7</a></div></footer>
+</main><script>
+const pairs=__PAIRS__, $=s=>document.getElementById(s);
+let en=true,repacked=false;
+const t=(zh,eng)=>en?eng:zh;
+function val(z){return parseInt(z.slice(-2),16)>0?1:0}
+function diff(p){return repacked?0:val(p[0])-val(p[1])}
+function detail(){
+ const i=+$('seek').value-1,p=pairs[i],v=diff(p),g=p[5],abc=['A','B'];
+ $('ix').textContent=(i+1)+' / 1,040';
+ let el=$('hex');el.replaceChildren();
+ for(let j=0;j<2;j++){
+ const k=j===g?0:1,a=document.createElement('div'),s=repacked?'504b0304140000':p[k];
+ a.innerHTML='<div class="code"><span>'+abc[j]+' &nbsp;'+s.slice(0,-2).toUpperCase().match(/../g).join(' ')+'</span> <b>'+s.slice(-2).toUpperCase()+'</b></div>';
+ const link=document.createElement('a');link.href=p[k+2];link.textContent=(k?t('第三方提交','Submission'):t('官方样本','Public reference'))+' ↗';link.target='_blank';link.rel='noopener noreferrer';a.append(link);el.append(a)
+ }
+ $('answer').textContent=(v===0?t('弃权。两边的标志都为零，或都非零。','Abstain. Both flags are zero, or both are nonzero.'):v>0?t('选对了。非零的 ','Correct. The nonzero flag on ')+abc[g]+t(' 来自官方样本。',' identifies the reference.'):t('误判。非零的是第三方文件，官方样本是 ','Wrong. The submission has the nonzero flag. The reference is ')+abc[g]+t('。','.'));
+ $('caseinfo').textContent=p[4];
+}
+function render(){
+ document.documentElement.lang=en?'en':'zh-CN';$('lang').textContent=t('English','中文');
+ document.title=t('第 7 个字节 · GDPval 文件来源实验','Byte 07 · GDPval source test');
+ $('before').setAttribute('aria-pressed',String(!repacked));$('after').setAttribute('aria-pressed',String(repacked));
+ const scores=pairs.map(diff),w=scores.filter(i=>i>0).length,l=scores.filter(i=>i<0).length,d=scores.length-w-l;
+ $('win').textContent=w;$('loss').textContent=l;$('tie').textContent=d.toLocaleString('en-US');$('score').textContent=((w+d/2)*100/scores.length).toFixed(1)+'%';
+ $('chart').innerHTML=scores.map(v=>'<i class="'+(v>0?'c':v<0?'w':'t')+'"></i>').join('');
+ $('explain').textContent=repacked?t('统一写入 ZIP 后，这条规则对每一对都只能弃权。所有内部条目的内容逐字节相同。','After repacking, the rule abstains on every pair. All internal payloads are byte-identical to their originals.'):t('把弃权也算作失败，仍有 92.5% 的配对选对。切换到“统一打包后”查看对照。','The rule picks the correct source outright in 92.5% of pairs. Switch to Repacked for the control.');
+ detail()
+}
+$('lang').onclick=()=>{en=!en;render()};$('seek').oninput=detail;
+$('before').onclick=()=>{repacked=false;render()};$('after').onclick=()=>{repacked=true;render()};
+function pick(test){repacked=false;$('seek').value=pairs.findIndex(p=>test(diff(p)))+1;render()}
+$('error').onclick=()=>pick(v=>v<0);$('skip').onclick=()=>pick(v=>v===0);$('reset').onclick=()=>pick(()=>true);
+render()
+</script></body></html>

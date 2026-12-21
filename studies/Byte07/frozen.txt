@@ -1,0 +1,3 @@
+Mon Dec 21 16:42:18 UTC 2026
+6a97980f7bd8cc23f9c30822b8a06325a302f3ce48788cc6236dfc0da6be1af1  challenge/protocol.md
+df6e93c0ce5cbe8b04cb1fe4a5ab89786db0f537d4a399da0e009050c85ca621  gdps.raw

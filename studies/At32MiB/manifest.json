@@ -1,0 +1,93 @@
+[
+  {
+    "label": "2026_drum",
+    "revision": "11e7900cdcac61bc4daf59e65feb238acda98fbf",
+    "path": "reference_files/028fb83486152124cfecf2667c3cef37/DRUM REFERENCE TRACK.wav",
+    "length": 33554432,
+    "sha256": "6d290de658f620fccd714a3406601fcf5a296e940f9f1a9f0bc2cee4399ce234"
+  },
+  {
+    "label": "2026_bass",
+    "revision": "11e7900cdcac61bc4daf59e65feb238acda98fbf",
+    "path": "reference_files/073946a18125717bdad58178466039fd/State of Affairs_STEM_BASS.wav",
+    "length": 33554432,
+    "sha256": "157c0500975f01c5256d7b8288d9c29096e69ca3f925b4b274249e57425009fa"
+  },
+  {
+    "label": "2026_guitar",
+    "revision": "11e7900cdcac61bc4daf59e65feb238acda98fbf",
+    "path": "reference_files/48836e54ef271e8fd1a301d3e20ea470/State of Affairs_STEM_ACGTRS.wav",
+    "length": 33554432,
+    "sha256": "151356e97565977d9633140f8165f8c12f06f444f4c8b250716537ac818fb4ef"
+  },
+  {
+    "label": "2025_drum",
+    "revision": "a3848a2a812d5d4d0f08003fac3c8eac40805962",
+    "path": "reference_files/028fb83486152124cfecf2667c3cef37/DRUM REFERENCE TRACK.wav",
+    "length": 39497250,
+    "sha256": "028fb83486152124cfecf2667c3cef376fecd62ddec26d14a177347f9d603286"
+  },
+  {
+    "label": "2025_bass",
+    "revision": "a3848a2a812d5d4d0f08003fac3c8eac40805962",
+    "path": "reference_files/073946a18125717bdad58178466039fd/State of Affairs_STEM_BASS.wav",
+    "length": 17648080,
+    "sha256": "073946a18125717bdad58178466039fdc133d00ff31c439a6ee2163878324c0f"
+  },
+  {
+    "label": "2025_guitar",
+    "revision": "a3848a2a812d5d4d0f08003fac3c8eac40805962",
+    "path": "reference_files/48836e54ef271e8fd1a301d3e20ea470/State of Affairs_STEM_ACGTRS.wav",
+    "length": 3740112,
+    "sha256": "48836e54ef271e8fd1a301d3e20ea4708b0f2db466bb10b657fd7489b897d9e6"
+  },
+  {
+    "label": "2026_rough",
+    "revision": "11e7900cdcac61bc4daf59e65feb238acda98fbf",
+    "path": "reference_files/2adacf89b84661aadd0c80d91a81fb73/State of Affairs_ROUGHMIX.wav",
+    "length": 58752102,
+    "sha256": "2adacf89b84661aadd0c80d91a81fb73b395f037ca251ffd2580b5e3dcb31292"
+  },
+  {
+    "label": "2026_organ",
+    "revision": "11e7900cdcac61bc4daf59e65feb238acda98fbf",
+    "path": "reference_files/88944520f1ce15927dd5a6a08d3ee9b2/State of Affairs_STEM_ORGAN.wav",
+    "length": 58752102,
+    "sha256": "88944520f1ce15927dd5a6a08d3ee9b277c03766a467e7b14722123a0b04486a"
+  },
+  {
+    "label": "2026_mixdrums",
+    "revision": "11e7900cdcac61bc4daf59e65feb238acda98fbf",
+    "path": "reference_files/10844d4ba6b1f18120245109db76f403/State of Affairs_STEM_DRUMS.wav",
+    "length": 58752102,
+    "sha256": "10844d4ba6b1f18120245109db76f4038665ce43cf74534225d346a57f2aa674"
+  },
+  {
+    "label": "edits",
+    "revision": "11e7900cdcac61bc4daf59e65feb238acda98fbf",
+    "path": "reference_files/5940a94634a27388fbbcebb96df50f03/Bass Edit Spots.docx",
+    "length": 6278,
+    "sha256": "5940a94634a27388fbbcebb96df50f0327533d8860327b5b57d9f6623b411768"
+  },
+  {
+    "label": "answer",
+    "revision": "11e7900cdcac61bc4daf59e65feb238acda98fbf",
+    "path": "deliverable_files/d4c1c929e8c81fd561438ee601109c04/DEJA VU  STEMS .zip",
+    "length": 179653840,
+    "sha256": "9184f395a896d68f69641d0404e224ee01fd2b87af9d00b83294f06dbff5956f"
+  },
+  {
+    "label": "2025_task",
+    "revision": "a3848a2a812d5d4d0f08003fac3c8eac40805962",
+    "path": "data/train-00000-of-00001.parquet",
+    "length": 342719,
+    "sha256": "e26aeea5542ece91356d51cfb4d2f46cdb0ac86ab311b825b8d67bc06cbe4d9f"
+  },
+  {
+    "label": "2026_task",
+    "revision": "11e7900cdcac61bc4daf59e65feb238acda98fbf",
+    "path": "data/train-00000-of-00001.parquet",
+    "length": 1913489,
+    "sha256": "f8422fab9b21d90c0ee5f0659842ab666d418cb8940842918f9f4b0df7ae0202"
+  }
+]
