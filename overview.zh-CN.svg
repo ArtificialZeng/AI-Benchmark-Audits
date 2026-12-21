@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" font-family="Arial, Helvetica, sans-serif"><rect width="900" height="310" rx="16" fill="#f1f5f5"/>
+<text x="34" y="37" font-size="15" font-weight="700" fill="#087468" text-anchor="start">GDPval    /    220 道题    /    INSPECT EVALS 0.30.0</text>
+<text x="34" y="78" font-size="27" font-weight="700" fill="#123045" text-anchor="start">沿旧版路径取到的文件组合与哪一版相符？</text>
+<rect x="34" y="108" width="678.7272727272727" height="41" rx="1" fill="#748c9b"/>
+<rect x="34" y="176" width="14" height="14" rx="2" fill="#748c9b"/>
+<text x="56" y="189" font-size="17" font-weight="400" fill="#123045" text-anchor="start">两版都相符</text>
+<text x="34" y="235" font-size="34" font-weight="700" fill="#123045" text-anchor="start">180</text>
+<rect x="714.7272727272727" y="108" width="73.63636363636364" height="41" rx="1" fill="#123045"/>
+<rect x="242" y="176" width="14" height="14" rx="2" fill="#123045"/>
+<text x="264" y="189" font-size="17" font-weight="400" fill="#123045" text-anchor="start">只与旧版相符</text>
+<text x="242" y="235" font-size="34" font-weight="700" fill="#123045" text-anchor="start">20</text>
+<rect x="790.3636363636364" y="108" width="28.254545454545454" height="41" rx="1" fill="#087468"/>
+<rect x="450" y="176" width="14" height="14" rx="2" fill="#087468"/>
+<text x="472" y="189" font-size="17" font-weight="400" fill="#123045" text-anchor="start">只与新版相符</text>
+<text x="450" y="235" font-size="34" font-weight="700" fill="#087468" text-anchor="start">8</text>
+<rect x="820.6181818181818" y="108" width="43.38181818181818" height="41" rx="1" fill="#b54026"/>
+<rect x="658" y="176" width="14" height="14" rx="2" fill="#b54026"/>
+<text x="680" y="189" font-size="17" font-weight="400" fill="#123045" text-anchor="start">两版都不相符</text>
+<text x="658" y="235" font-size="34" font-weight="700" fill="#b54026" text-anchor="start">12</text>
+<text x="34" y="284" font-size="16" font-weight="400" fill="#496477" text-anchor="start">与指定版本不同的 20 道题中，有 12 道与两个版本都不一致。</text>
+</svg>

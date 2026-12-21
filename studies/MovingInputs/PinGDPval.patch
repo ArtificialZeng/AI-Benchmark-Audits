@@ -1,0 +1,36 @@
+--- a/src/inspect_evals/gdpval/util.py
++++ b/src/inspect_evals/gdpval/util.py
+@@ -151,6 +151,15 @@
+ 
+ 
+ def get_gdpval_record(record: dict[str, Any]) -> Sample:
++    # Bind the downloads to the same snapshot as the task table.
++    urls = [
++        url.replace("/resolve/main/", f"/resolve/{GDPVAL_DATASET_REVISION}/", 1)
++        for url in record["reference_file_urls"]
++    ]
++    uris = [
++        uri.replace("@main/", f"@{GDPVAL_DATASET_REVISION}/", 1)
++        for uri in record["reference_file_hf_uris"]
++    ]
+     return Sample(
+         input=f"{record['prompt']}{DEFAULT_PROMPT_SUFFIX}",
+         target="NONE",  # non-empty so that the default exact() scorer doesn't fail
+@@ -159,14 +168,14 @@
+             "sector": record["sector"],
+             "occupation": record["occupation"],
+             "reference_files": record["reference_files"],
+-            "reference_file_urls": record["reference_file_urls"],
+-            "reference_file_hf_uris": record["reference_file_hf_uris"],
++            "reference_file_urls": urls,
++            "reference_file_hf_uris": uris,
+         },
+         files={
+             remove_middle_stem(k): v
+             for k, v in zip(
+                 record["reference_files"],
+-                record["reference_file_urls"],
++                urls,
+             )
+         },
+         id=record["task_id"],

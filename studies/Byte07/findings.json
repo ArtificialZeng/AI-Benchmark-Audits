@@ -1,0 +1,427 @@
+{
+  "files": {
+    "gold": {
+      "listed": 146,
+      "eligible": 146,
+      "flags": {
+        "8": 14,
+        "6": 126,
+        "0": 6
+      },
+      "unique": 146,
+      "unique_flags": {
+        "8": 14,
+        "6": 126,
+        "0": 6
+      },
+      "repacked": 146,
+      "members": 3285
+    },
+    "development": {
+      "listed": 228,
+      "eligible": 228,
+      "flags": {
+        "0": 228
+      },
+      "unique": 228,
+      "unique_flags": {
+        "0": 228
+      },
+      "repacked": 228,
+      "members": 4517
+    },
+    "validation": {
+      "listed": 1375,
+      "eligible": 1366,
+      "flags": {
+        "0": 1318,
+        "8": 48
+      },
+      "unique": 1343,
+      "unique_flags": {
+        "0": 1296,
+        "8": 47
+      },
+      "repacked": 1366,
+      "members": 24728
+    }
+  },
+  "development": {
+    "n": 162,
+    "gold": 159,
+    "submitted": 0,
+    "ties": 3,
+    "score": 0.9907407407407407,
+    "decided": 1.0,
+    "raw_gold_wins": 0.9814814814814815,
+    "normalised_ties": 162
+  },
+  "validation": {
+    "n": 1040,
+    "gold": 962,
+    "submitted": 1,
+    "ties": 77,
+    "score": 0.9620192307692308,
+    "decided": 0.9989615784008308,
+    "raw_gold_wins": 0.925,
+    "normalised_ties": 1040,
+    "datasets": 22,
+    "owners": 14,
+    "occupations": 39,
+    "tasks": 120,
+    "unique_gold": 131
+  },
+  "missing_first_files": [
+    "F0850",
+    "F0919",
+    "F0940",
+    "F0976",
+    "F1151",
+    "F1154",
+    "F1155"
+  ],
+  "all_exclusions_as_losses": 0.9555873925501432,
+  "macro": {
+    "owner": 0.9705740401953176,
+    "task": 0.9665340024898849,
+    "repo": 0.9662614864858999,
+    "occupation": 0.9650973747566663
+  },
+  "format": {
+    "docx": {
+      "n": 399,
+      "gold": 350,
+      "submitted": 1,
+      "ties": 48,
+      "score": 0.9373433583959899,
+      "decided": 0.9971509971509972,
+      "raw_gold_wins": 0.8771929824561403,
+      "normalised_ties": 399
+    },
+    "xlsx": {
+      "n": 534,
+      "gold": 506,
+      "submitted": 0,
+      "ties": 28,
+      "score": 0.9737827715355806,
+      "decided": 1.0,
+      "raw_gold_wins": 0.947565543071161,
+      "normalised_ties": 534
+    },
+    "pptx": {
+      "n": 107,
+      "gold": 106,
+      "submitted": 0,
+      "ties": 1,
+      "score": 0.9953271028037384,
+      "decided": 1.0,
+      "raw_gold_wins": 0.9906542056074766,
+      "normalised_ties": 107
+    }
+  },
+  "new_task": {
+    "n": 142,
+    "gold": 111,
+    "submitted": 0,
+    "ties": 31,
+    "score": 0.8908450704225352,
+    "decided": 1.0,
+    "raw_gold_wins": 0.7816901408450704,
+    "normalised_ties": 142
+  },
+  "no_development_copy": {
+    "n": 1040,
+    "gold": 962,
+    "submitted": 1,
+    "ties": 77,
+    "score": 0.9620192307692308,
+    "decided": 0.9989615784008308,
+    "raw_gold_wins": 0.925,
+    "normalised_ties": 1040
+  },
+  "deduplicated": {
+    "n": 1039,
+    "gold": 961,
+    "submitted": 1,
+    "ties": 77,
+    "score": 0.9619826756496631,
+    "decided": 0.998960498960499,
+    "raw_gold_wins": 0.9249278152069298,
+    "normalised_ties": 1039
+  },
+  "one_per_owner_task_format": {
+    "n": 913,
+    "gold": 843,
+    "submitted": 1,
+    "ties": 69,
+    "score": 0.9611171960569551,
+    "decided": 0.9988151658767772,
+    "raw_gold_wins": 0.9233296823658269,
+    "normalised_ties": 913
+  },
+  "one_per_task": {
+    "n": 120,
+    "gold": 117,
+    "submitted": 0,
+    "ties": 3,
+    "score": 0.9875,
+    "decided": 1.0,
+    "raw_gold_wins": 0.975,
+    "normalised_ties": 120
+  },
+  "gold_overlap": 0,
+  "by_repo": {
+    "Ming0614/2026-01-29T07-51-20plus00-00_gdpval": {
+      "n": 114,
+      "gold": 109,
+      "submitted": 0,
+      "ties": 5,
+      "score": 0.9780701754385965,
+      "decided": 1.0,
+      "raw_gold_wins": 0.956140350877193,
+      "normalised_ties": 114
+    },
+    "Ming0614/2026-01-29T15-21-58plus00-00_gdpval": {
+      "n": 123,
+      "gold": 117,
+      "submitted": 0,
+      "ties": 6,
+      "score": 0.975609756097561,
+      "decided": 1.0,
+      "raw_gold_wins": 0.9512195121951219,
+      "normalised_ties": 123
+    },
+    "SagivAntebi/gdpval_res_1": {
+      "n": 59,
+      "gold": 58,
+      "submitted": 0,
+      "ties": 1,
+      "score": 0.9915254237288136,
+      "decided": 1.0,
+      "raw_gold_wins": 0.9830508474576272,
+      "normalised_ties": 59
+    },
+    "Tsach-Edu/gdpval-repro": {
+      "n": 125,
+      "gold": 120,
+      "submitted": 0,
+      "ties": 5,
+      "score": 0.98,
+      "decided": 1.0,
+      "raw_gold_wins": 0.96,
+      "normalised_ties": 125
+    },
+    "VanshikaBhutoria2002/gdpval_openai": {
+      "n": 8,
+      "gold": 8,
+      "submitted": 0,
+      "ties": 0,
+      "score": 1.0,
+      "decided": 1.0,
+      "raw_gold_wins": 1.0,
+      "normalised_ties": 8
+    },
+    "arjuninamdar/gdpval": {
+      "n": 6,
+      "gold": 5,
+      "submitted": 0,
+      "ties": 1,
+      "score": 0.9166666666666666,
+      "decided": 1.0,
+      "raw_gold_wins": 0.8333333333333334,
+      "normalised_ties": 6
+    },
+    "cclannyve/GDPval_evaluate": {
+      "n": 114,
+      "gold": 109,
+      "submitted": 0,
+      "ties": 5,
+      "score": 0.9780701754385965,
+      "decided": 1.0,
+      "raw_gold_wins": 0.956140350877193,
+      "normalised_ties": 114
+    },
+    "huggingfacemultiversecomputing/2026-01-15T14-55-14plus00-00_gdpval": {
+      "n": 1,
+      "gold": 1,
+      "submitted": 0,
+      "ties": 0,
+      "score": 1.0,
+      "decided": 1.0,
+      "raw_gold_wins": 1.0,
+      "normalised_ties": 1
+    },
+    "huggingfacemultiversecomputing/2026-01-16T09-54-20plus00-00_gdpval": {
+      "n": 1,
+      "gold": 1,
+      "submitted": 0,
+      "ties": 0,
+      "score": 1.0,
+      "decided": 1.0,
+      "raw_gold_wins": 1.0,
+      "normalised_ties": 1
+    },
+    "imlg1212/gdpval": {
+      "n": 85,
+      "gold": 83,
+      "submitted": 0,
+      "ties": 2,
+      "score": 0.9882352941176471,
+      "decided": 1.0,
+      "raw_gold_wins": 0.9764705882352941,
+      "normalised_ties": 85
+    },
+    "jeqcho/2025-10-16T20-35-55plus00-00_gdpval": {
+      "n": 1,
+      "gold": 1,
+      "submitted": 0,
+      "ties": 0,
+      "score": 1.0,
+      "decided": 1.0,
+      "raw_gold_wins": 1.0,
+      "normalised_ties": 1
+    },
+    "jeqcho/2025-10-16T20-38-41plus00-00_gdpval": {
+      "n": 4,
+      "gold": 3,
+      "submitted": 0,
+      "ties": 1,
+      "score": 0.875,
+      "decided": 1.0,
+      "raw_gold_wins": 0.75,
+      "normalised_ties": 4
+    },
+    "jeqcho/2025-10-16T21-42-02plus00-00_gdpval": {
+      "n": 108,
+      "gold": 73,
+      "submitted": 1,
+      "ties": 34,
+      "score": 0.8333333333333334,
+      "decided": 0.9864864864864865,
+      "raw_gold_wins": 0.6759259259259259,
+      "normalised_ties": 108
+    },
+    "jeqcho/2025-11-21T21-13-25plus00-00_gdpval": {
+      "n": 4,
+      "gold": 4,
+      "submitted": 0,
+      "ties": 0,
+      "score": 1.0,
+      "decided": 1.0,
+      "raw_gold_wins": 1.0,
+      "normalised_ties": 4
+    },
+    "jeqcho/2025-12-04T18-10-49plus00-00_gdpval": {
+      "n": 6,
+      "gold": 4,
+      "submitted": 0,
+      "ties": 2,
+      "score": 0.8333333333333334,
+      "decided": 1.0,
+      "raw_gold_wins": 0.6666666666666666,
+      "normalised_ties": 6
+    },
+    "jeqcho/2025-12-10T01-03-09plus00-00_gdpval": {
+      "n": 2,
+      "gold": 2,
+      "submitted": 0,
+      "ties": 0,
+      "score": 1.0,
+      "decided": 1.0,
+      "raw_gold_wins": 1.0,
+      "normalised_ties": 2
+    },
+    "jeqcho/2025-12-10T01-16-30plus00-00_gdpval": {
+      "n": 4,
+      "gold": 4,
+      "submitted": 0,
+      "ties": 0,
+      "score": 1.0,
+      "decided": 1.0,
+      "raw_gold_wins": 1.0,
+      "normalised_ties": 4
+    },
+    "oscarle/gdpval": {
+      "n": 130,
+      "gold": 125,
+      "submitted": 0,
+      "ties": 5,
+      "score": 0.9807692307692307,
+      "decided": 1.0,
+      "raw_gold_wins": 0.9615384615384616,
+      "normalised_ties": 130
+    },
+    "predictivemodeler/gdpval": {
+      "n": 2,
+      "gold": 2,
+      "submitted": 0,
+      "ties": 0,
+      "score": 1.0,
+      "decided": 1.0,
+      "raw_gold_wins": 1.0,
+      "normalised_ties": 2
+    },
+    "v-zhiwei/gdpval": {
+      "n": 59,
+      "gold": 54,
+      "submitted": 0,
+      "ties": 5,
+      "score": 0.9576271186440678,
+      "decided": 1.0,
+      "raw_gold_wins": 0.9152542372881356,
+      "normalised_ties": 59
+    },
+    "xiachongfeng/GDP-Val-Evaluation-Submission": {
+      "n": 82,
+      "gold": 77,
+      "submitted": 0,
+      "ties": 5,
+      "score": 0.9695121951219512,
+      "decided": 1.0,
+      "raw_gold_wins": 0.9390243902439024,
+      "normalised_ties": 82
+    },
+    "zxoxtxsx/gdpval": {
+      "n": 2,
+      "gold": 2,
+      "submitted": 0,
+      "ties": 0,
+      "score": 1.0,
+      "decided": 1.0,
+      "raw_gold_wins": 1.0,
+      "normalised_ties": 2
+    }
+  },
+  "same_attachment_sets": {
+    "n": 835,
+    "gold": 771,
+    "submitted": 1,
+    "ties": 63,
+    "score": 0.9610778443113772,
+    "decided": 0.9987046632124352,
+    "raw_gold_wins": 0.9233532934131736,
+    "normalised_ties": 835
+  },
+  "attachment_drift": {
+    "n": 220,
+    "changed": 40,
+    "old_url_tasks": 20,
+    "old_url_files": 62
+  },
+  "new_task_count": 18,
+  "new_task_and_no_input_drift": {
+    "n": 115,
+    "gold": 93,
+    "submitted": 0,
+    "ties": 22,
+    "score": 0.9043478260869565,
+    "decided": 1.0,
+    "raw_gold_wins": 0.808695652173913,
+    "normalised_ties": 115
+  },
+  "all_controls_compared": 1740,
+  "same_members_checked": 32530,
+  "qualifying_before_format": 1047,
+  "normalised_score": 0.5,
+  "all_tie_after": true
+}
