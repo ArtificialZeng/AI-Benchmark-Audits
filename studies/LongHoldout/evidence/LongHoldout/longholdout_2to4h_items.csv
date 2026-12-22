@@ -1,0 +1,8 @@
+item,family,source,timing,minutes,weight,evaluated_systems,systems_with_nonzero_score,mean_pass_rate_23sys_pct,shares_family_with_ge4h_test
+44,F15,HCAST,estimate,120.0,1.000,23,0/23,0.0000,NO
+90,F29,HCAST,baseline,171.4,0.333,23,11/23,40.2174,YES
+93,F29,HCAST,estimate,180.0,0.333,23,0/23,0.0000,YES
+134,F40,HCAST,baseline,146.5,0.707,23,5/23,12.8623,NO
+160,F52,HCAST,baseline,129.3,0.500,23,9/23,16.8478,NO
+164,F54,HCAST,baseline,137.9,1.000,23,7/23,20.6522,NO
+213,F71,HCAST,estimate,180.0,0.577,23,1/23,0.6211,YES

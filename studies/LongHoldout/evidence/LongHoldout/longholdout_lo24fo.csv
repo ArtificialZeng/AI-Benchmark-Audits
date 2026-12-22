@@ -1,0 +1,15 @@
+mode,dropped_family,items_dropped_per_system,dropped_items_summary,mean_pred_pct,mean_actual_pct,mean_error_pp,median_error_pp,mae_pp,n_positive,n_negative,n_tie
+reference,NONE,0,Full <4h training set (all 7 items in 2-4h kept),21.2190,24.2179,-2.9988,+1.2108,10.8026,15,8,0
+reference,ALL_6_FAMS_IN_2TO4H,7,Drop all 7 items in 2-4h (identical to <2h training),42.8131,24.2179,+18.5952,+21.1797,19.0356,22,1,0
+drop_2to4h_items_of_family,F15,1,"item=44(120.0m,wt=1.000,estimate)",25.6259,24.2179,+1.4080,+1.9593,10.2018,16,7,0
+drop_2to4h_items_of_family,F29,2,"item=90(171.4m,wt=0.333,baseline); item=93(180.0m,wt=0.333,estimate)",22.2250,24.2179,-1.9928,+1.9335,11.2313,15,8,0
+drop_2to4h_items_of_family,F40,1,"item=134(146.5m,wt=0.707,baseline)",22.7745,24.2179,-1.4434,+1.9387,10.5636,15,8,0
+drop_2to4h_items_of_family,F52,1,"item=160(129.3m,wt=0.500,baseline)",22.3403,24.2179,-1.8776,+1.4396,10.6591,15,8,0
+drop_2to4h_items_of_family,F54,1,"item=164(137.9m,wt=1.000,baseline)",22.4795,24.2179,-1.7384,+1.9554,9.9283,15,8,0
+drop_2to4h_items_of_family,F71,1,"item=213(180.0m,wt=0.577,estimate)",23.8134,24.2179,-0.4045,+1.9291,10.4249,15,8,0
+drop_entire_family_from_lt4h,F15,1,"item=44(120.0m,wt=1.000,estimate)",25.6259,24.2179,+1.4080,+1.9593,10.2018,16,7,0
+drop_entire_family_from_lt4h,F29,6,"item=85(43.7m,wt=0.333,baseline); item=86(46.4m,wt=0.333,baseline); item=87(90.5m,wt=0.333,baseline); item=89(58.7m,wt=0.333,baseline); item=90(171.4m,wt=0.333,baseline); item=93(180.0m,wt=0.333,estimate)",21.2508,24.2179,-2.9670,+1.1434,11.1035,15,8,0
+drop_entire_family_from_lt4h,F40,2,"item=133(87.3m,wt=0.707,baseline); item=134(146.5m,wt=0.707,baseline)",22.0821,24.2179,-2.1357,+1.2548,10.6072,15,8,0
+drop_entire_family_from_lt4h,F52,4,"item=158(40.6m,wt=0.500,baseline); item=159(39.2m,wt=0.500,baseline); item=160(129.3m,wt=0.500,baseline); item=161(8.1m,wt=0.500,baseline)",21.8584,24.2179,-2.3595,+1.0349,10.2890,14,9,0
+drop_entire_family_from_lt4h,F54,1,"item=164(137.9m,wt=1.000,baseline)",22.4795,24.2179,-1.7384,+1.9554,9.9283,15,8,0
+drop_entire_family_from_lt4h,F71,1,"item=213(180.0m,wt=0.577,estimate)",23.8134,24.2179,-0.4045,+1.9291,10.4249,15,8,0

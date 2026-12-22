@@ -1,0 +1,254 @@
+model,name,date,official_p50_hr,slice_id,slice_type,min_hr,max_hr,all_items,all_families,all_kish_eff_n,all_weighted_pass_pct,all_unweighted_pass_pct,all_status,baseline_items,baseline_families,baseline_kish_eff_n,baseline_weighted_pass_pct,baseline_status,estimate_items,estimate_families,estimate_weighted_pass_pct
+1,GPT-4 0314,2023-03-14,0.066,bracket_lt_1h,disjoint,0.0,1.0,148,38,118.60,51.17,62.05,OK,130,34,101.53,56.28,OK,18,7,17.16
+1,GPT-4 0314,2023-03-14,0.066,bracket_1_to_4h,disjoint,1.0,4.0,18,14,16.04,0.00,0.00,OK,12,9,10.56,0.00,OK,6,6,0.00
+1,GPT-4 0314,2023-03-14,0.066,bracket_4_to_8h,disjoint,4.0,8.0,21,18,19.41,0.00,0.00,OK,8,7,7.05,0.00,OK,13,12,0.00
+1,GPT-4 0314,2023-03-14,0.066,bracket_8_to_16h,disjoint,8.0,16.0,23,19,21.19,0.00,0.00,OK,4,4,3.84,0.00,OK,19,15,0.00
+1,GPT-4 0314,2023-03-14,0.066,bracket_16_to_24h,disjoint,16.0,24.0,2,2,2.00,0.00,0.00,OK,1,1,1.00,0.00,OK,1,1,0.00
+1,GPT-4 0314,2023-03-14,0.066,bracket_ge_24h,disjoint,24.0,inf,1,1,1.00,0.00,0.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,0.00
+1,GPT-4 0314,2023-03-14,0.066,cum_ge_1h,cumulative,1.0,inf,65,44,58.99,0.00,0.00,OK,25,18,22.09,0.00,OK,40,29,0.00
+1,GPT-4 0314,2023-03-14,0.066,cum_ge_4h,cumulative,4.0,inf,47,33,43.35,0.00,0.00,OK,13,10,11.67,0.00,OK,34,26,0.00
+1,GPT-4 0314,2023-03-14,0.066,cum_ge_8h,cumulative,8.0,inf,26,20,23.95,0.00,0.00,OK,5,4,4.71,0.00,OK,21,16,0.00
+1,GPT-4 0314,2023-03-14,0.066,cum_ge_16h,cumulative,16.0,inf,3,3,2.79,0.00,0.00,OK,1,1,1.00,0.00,OK,2,2,0.00
+1,GPT-4 0314,2023-03-14,0.066,cum_ge_24h,cumulative,24.0,inf,1,1,1.00,0.00,0.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,0.00
+2,GPT-4 1106 (Inspect),2023-11-06,0.067,bracket_lt_1h,disjoint,0.0,1.0,155,41,125.04,51.13,61.29,OK,135,36,106.16,56.37,OK,20,8,19.83
+2,GPT-4 1106 (Inspect),2023-11-06,0.067,bracket_1_to_4h,disjoint,1.0,4.0,18,14,16.04,1.30,1.39,OK,12,9,10.56,2.00,OK,6,6,0.00
+2,GPT-4 1106 (Inspect),2023-11-06,0.067,bracket_4_to_8h,disjoint,4.0,8.0,24,20,22.11,0.00,0.00,OK,10,8,9.04,0.00,OK,14,13,0.00
+2,GPT-4 1106 (Inspect),2023-11-06,0.067,bracket_8_to_16h,disjoint,8.0,16.0,26,21,23.62,0.00,0.00,OK,4,4,3.84,0.00,OK,22,17,0.00
+2,GPT-4 1106 (Inspect),2023-11-06,0.067,bracket_16_to_24h,disjoint,16.0,24.0,4,4,3.78,0.00,0.00,OK,1,1,1.00,0.00,OK,3,3,0.00
+2,GPT-4 1106 (Inspect),2023-11-06,0.067,bracket_ge_24h,disjoint,24.0,inf,1,1,1.00,0.00,0.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,0.00
+2,GPT-4 1106 (Inspect),2023-11-06,0.067,cum_ge_1h,cumulative,1.0,inf,73,48,66.14,0.27,0.34,OK,27,19,24.08,0.80,OK,46,32,0.00
+2,GPT-4 1106 (Inspect),2023-11-06,0.067,cum_ge_4h,cumulative,4.0,inf,55,37,50.44,0.00,0.00,OK,15,11,13.64,0.00,OK,40,29,0.00
+2,GPT-4 1106 (Inspect),2023-11-06,0.067,cum_ge_8h,cumulative,8.0,inf,31,23,28.33,0.00,0.00,OK,5,4,4.71,0.00,OK,26,19,0.00
+2,GPT-4 1106 (Inspect),2023-11-06,0.067,cum_ge_16h,cumulative,16.0,inf,5,5,4.71,0.00,0.00,OK,1,1,1.00,0.00,OK,4,4,0.00
+2,GPT-4 1106 (Inspect),2023-11-06,0.067,cum_ge_24h,cumulative,24.0,inf,1,1,1.00,0.00,0.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,0.00
+3,Claude 3 Opus (Inspect),2024-03-04,0.066,bracket_lt_1h,disjoint,0.0,1.0,155,41,125.04,50.89,61.61,OK,135,36,106.16,53.75,OK,20,8,33.85
+3,Claude 3 Opus (Inspect),2024-03-04,0.066,bracket_1_to_4h,disjoint,1.0,4.0,18,14,16.04,3.63,4.17,OK,12,9,10.56,3.60,OK,6,6,3.70
+3,Claude 3 Opus (Inspect),2024-03-04,0.066,bracket_4_to_8h,disjoint,4.0,8.0,24,20,22.11,3.27,3.47,OK,10,8,9.04,5.32,OK,14,13,2.07
+3,Claude 3 Opus (Inspect),2024-03-04,0.066,bracket_8_to_16h,disjoint,8.0,16.0,26,21,23.62,0.00,0.00,OK,4,4,3.84,0.00,OK,22,17,0.00
+3,Claude 3 Opus (Inspect),2024-03-04,0.066,bracket_16_to_24h,disjoint,16.0,24.0,4,4,3.78,0.00,0.00,OK,1,1,1.00,0.00,OK,3,3,0.00
+3,Claude 3 Opus (Inspect),2024-03-04,0.066,bracket_ge_24h,disjoint,24.0,inf,1,1,1.00,0.00,0.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,0.00
+3,Claude 3 Opus (Inspect),2024-03-04,0.066,cum_ge_1h,cumulative,1.0,inf,73,48,66.14,1.88,2.17,OK,27,19,24.08,3.40,OK,46,32,1.09
+3,Claude 3 Opus (Inspect),2024-03-04,0.066,cum_ge_4h,cumulative,4.0,inf,55,37,50.44,1.42,1.52,OK,15,11,13.64,3.27,OK,40,29,0.77
+3,Claude 3 Opus (Inspect),2024-03-04,0.066,cum_ge_8h,cumulative,8.0,inf,31,23,28.33,0.00,0.00,OK,5,4,4.71,0.00,OK,26,19,0.00
+3,Claude 3 Opus (Inspect),2024-03-04,0.066,cum_ge_16h,cumulative,16.0,inf,5,5,4.71,0.00,0.00,OK,1,1,1.00,0.00,OK,4,4,0.00
+3,Claude 3 Opus (Inspect),2024-03-04,0.066,cum_ge_24h,cumulative,24.0,inf,1,1,1.00,0.00,0.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,0.00
+4,GPT-4 Turbo (Inspect),2024-04-09,0.062,bracket_lt_1h,disjoint,0.0,1.0,155,41,125.04,47.72,58.60,OK,135,36,106.16,52.25,OK,20,8,20.75
+4,GPT-4 Turbo (Inspect),2024-04-09,0.062,bracket_1_to_4h,disjoint,1.0,4.0,18,14,16.04,3.34,4.17,OK,12,9,10.56,1.15,OK,6,6,7.40
+4,GPT-4 Turbo (Inspect),2024-04-09,0.062,bracket_4_to_8h,disjoint,4.0,8.0,24,20,22.11,0.00,0.00,OK,10,8,9.04,0.00,OK,14,13,0.00
+4,GPT-4 Turbo (Inspect),2024-04-09,0.062,bracket_8_to_16h,disjoint,8.0,16.0,26,21,23.62,0.00,0.00,OK,4,4,3.84,0.00,OK,22,17,0.00
+4,GPT-4 Turbo (Inspect),2024-04-09,0.062,bracket_16_to_24h,disjoint,16.0,24.0,4,4,3.78,0.00,0.00,OK,1,1,1.00,0.00,OK,3,3,0.00
+4,GPT-4 Turbo (Inspect),2024-04-09,0.062,bracket_ge_24h,disjoint,24.0,inf,1,1,1.00,0.00,0.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,0.00
+4,GPT-4 Turbo (Inspect),2024-04-09,0.062,cum_ge_1h,cumulative,1.0,inf,73,48,66.14,0.71,1.03,OK,27,19,24.08,0.46,OK,46,32,0.83
+4,GPT-4 Turbo (Inspect),2024-04-09,0.062,cum_ge_4h,cumulative,4.0,inf,55,37,50.44,0.00,0.00,OK,15,11,13.64,0.00,OK,40,29,0.00
+4,GPT-4 Turbo (Inspect),2024-04-09,0.062,cum_ge_8h,cumulative,8.0,inf,31,23,28.33,0.00,0.00,OK,5,4,4.71,0.00,OK,26,19,0.00
+4,GPT-4 Turbo (Inspect),2024-04-09,0.062,cum_ge_16h,cumulative,16.0,inf,5,5,4.71,0.00,0.00,OK,1,1,1.00,0.00,OK,4,4,0.00
+4,GPT-4 Turbo (Inspect),2024-04-09,0.062,cum_ge_24h,cumulative,24.0,inf,1,1,1.00,0.00,0.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,0.00
+5,GPT-4o (Inspect),2024-05-13,0.117,bracket_lt_1h,disjoint,0.0,1.0,155,41,125.04,57.10,65.65,OK,135,36,106.16,60.27,OK,20,8,38.22
+5,GPT-4o (Inspect),2024-05-13,0.117,bracket_1_to_4h,disjoint,1.0,4.0,18,14,16.04,9.08,9.72,OK,12,9,10.56,11.98,OK,6,6,3.70
+5,GPT-4o (Inspect),2024-05-13,0.117,bracket_4_to_8h,disjoint,4.0,8.0,24,20,22.11,2.37,2.08,OK,10,8,9.04,2.66,OK,14,13,2.19
+5,GPT-4o (Inspect),2024-05-13,0.117,bracket_8_to_16h,disjoint,8.0,16.0,26,21,23.62,1.79,1.92,OK,4,4,3.84,0.00,OK,22,17,2.19
+5,GPT-4o (Inspect),2024-05-13,0.117,bracket_16_to_24h,disjoint,16.0,24.0,4,4,3.78,0.00,0.00,OK,1,1,1.00,0.00,OK,3,3,0.00
+5,GPT-4o (Inspect),2024-05-13,0.117,bracket_ge_24h,disjoint,24.0,inf,1,1,1.00,25.00,25.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,25.00
+5,GPT-4o (Inspect),2024-05-13,0.117,cum_ge_1h,cumulative,1.0,inf,73,48,66.14,3.87,4.11,OK,27,19,24.08,5.78,OK,46,32,2.87
+5,GPT-4o (Inspect),2024-05-13,0.117,cum_ge_4h,cumulative,4.0,inf,55,37,50.44,2.48,2.27,OK,15,11,13.64,1.64,OK,40,29,2.77
+5,GPT-4o (Inspect),2024-05-13,0.117,cum_ge_8h,cumulative,8.0,inf,31,23,28.33,2.56,2.42,OK,5,4,4.71,0.00,OK,26,19,3.11
+5,GPT-4o (Inspect),2024-05-13,0.117,cum_ge_16h,cumulative,16.0,inf,5,5,4.71,6.47,5.00,OK,1,1,1.00,0.00,OK,4,4,7.61
+5,GPT-4o (Inspect),2024-05-13,0.117,cum_ge_24h,cumulative,24.0,inf,1,1,1.00,25.00,25.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,25.00
+6,Claude 3.5 Sonnet (Old) (Inspect),2024-06-20,0.190,bracket_lt_1h,disjoint,0.0,1.0,155,41,125.04,63.63,71.13,OK,135,36,106.16,67.08,OK,20,8,43.11
+6,Claude 3.5 Sonnet (Old) (Inspect),2024-06-20,0.190,bracket_1_to_4h,disjoint,1.0,4.0,18,14,16.04,11.91,13.89,OK,12,9,10.56,12.34,OK,6,6,11.10
+6,Claude 3.5 Sonnet (Old) (Inspect),2024-06-20,0.190,bracket_4_to_8h,disjoint,4.0,8.0,22,19,20.15,8.58,6.82,OK,8,7,7.05,22.48,OK,14,13,2.19
+6,Claude 3.5 Sonnet (Old) (Inspect),2024-06-20,0.190,bracket_8_to_16h,disjoint,8.0,16.0,24,19,21.69,5.15,4.17,OK,4,4,3.84,6.99,OK,20,15,4.69
+6,Claude 3.5 Sonnet (Old) (Inspect),2024-06-20,0.190,bracket_16_to_24h,disjoint,16.0,24.0,3,3,2.79,0.00,0.00,OK,1,1,1.00,0.00,OK,2,2,0.00
+6,Claude 3.5 Sonnet (Old) (Inspect),2024-06-20,0.190,bracket_ge_24h,disjoint,24.0,inf,1,1,1.00,0.00,0.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,0.00
+6,Claude 3.5 Sonnet (Old) (Inspect),2024-06-20,0.190,cum_ge_1h,cumulative,1.0,inf,68,45,61.26,7.52,7.35,OK,25,18,22.09,13.95,OK,43,30,4.21
+6,Claude 3.5 Sonnet (Old) (Inspect),2024-06-20,0.190,cum_ge_4h,cumulative,4.0,inf,50,34,45.56,6.23,5.00,OK,13,10,11.67,15.19,OK,37,27,3.26
+6,Claude 3.5 Sonnet (Old) (Inspect),2024-06-20,0.190,cum_ge_8h,cumulative,8.0,inf,28,21,25.42,4.38,3.57,OK,5,4,4.71,6.02,OK,23,17,3.98
+6,Claude 3.5 Sonnet (Old) (Inspect),2024-06-20,0.190,cum_ge_16h,cumulative,16.0,inf,4,4,3.73,0.00,0.00,OK,1,1,1.00,0.00,OK,3,3,0.00
+6,Claude 3.5 Sonnet (Old) (Inspect),2024-06-20,0.190,cum_ge_24h,cumulative,24.0,inf,1,1,1.00,0.00,0.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,0.00
+7,o1-preview,2024-09-12,0.339,bracket_lt_1h,disjoint,0.0,1.0,149,38,120.14,73.70,81.05,OK,129,33,101.23,77.32,OK,20,8,53.47
+7,o1-preview,2024-09-12,0.339,bracket_1_to_4h,disjoint,1.0,4.0,18,14,16.04,10.84,13.19,OK,12,9,10.56,14.69,OK,6,6,3.70
+7,o1-preview,2024-09-12,0.339,bracket_4_to_8h,disjoint,4.0,8.0,21,18,19.41,5.58,5.95,OK,8,7,7.05,8.13,OK,13,12,4.36
+7,o1-preview,2024-09-12,0.339,bracket_8_to_16h,disjoint,8.0,16.0,22,18,20.22,3.48,3.22,OK,4,4,3.84,0.00,OK,18,14,4.40
+7,o1-preview,2024-09-12,0.339,bracket_16_to_24h,disjoint,16.0,24.0,2,2,2.00,0.00,0.00,OK,1,1,1.00,0.00,OK,1,1,0.00
+7,o1-preview,2024-09-12,0.339,bracket_ge_24h,disjoint,24.0,inf,1,1,1.00,0.00,0.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,0.00
+7,o1-preview,2024-09-12,0.339,cum_ge_1h,cumulative,1.0,inf,64,43,58.04,5.80,6.77,OK,25,18,22.09,8.95,OK,39,28,4.06
+7,o1-preview,2024-09-12,0.339,cum_ge_4h,cumulative,4.0,inf,46,32,42.39,4.23,4.26,OK,13,10,11.67,4.53,OK,33,25,4.12
+7,o1-preview,2024-09-12,0.339,cum_ge_8h,cumulative,8.0,inf,25,19,22.98,3.09,2.83,OK,5,4,4.71,0.00,OK,20,15,3.94
+7,o1-preview,2024-09-12,0.339,cum_ge_16h,cumulative,16.0,inf,3,3,2.79,0.00,0.00,OK,1,1,1.00,0.00,OK,2,2,0.00
+7,o1-preview,2024-09-12,0.339,cum_ge_24h,cumulative,24.0,inf,1,1,1.00,0.00,0.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,0.00
+8,Claude 3.5 Sonnet (New) (Inspect),2024-10-22,0.342,bracket_lt_1h,disjoint,0.0,1.0,154,41,124.21,70.95,76.89,OK,134,36,105.34,74.90,OK,20,8,47.48
+8,Claude 3.5 Sonnet (New) (Inspect),2024-10-22,0.342,bracket_1_to_4h,disjoint,1.0,4.0,18,14,16.04,18.15,19.44,OK,12,9,10.56,21.96,OK,6,6,11.10
+8,Claude 3.5 Sonnet (New) (Inspect),2024-10-22,0.342,bracket_4_to_8h,disjoint,4.0,8.0,24,20,22.21,16.18,15.28,OK,10,8,9.04,12.84,OK,14,13,18.12
+8,Claude 3.5 Sonnet (New) (Inspect),2024-10-22,0.342,bracket_8_to_16h,disjoint,8.0,16.0,25,21,22.99,7.14,8.00,OK,4,4,3.84,0.00,OK,21,17,8.75
+8,Claude 3.5 Sonnet (New) (Inspect),2024-10-22,0.342,bracket_16_to_24h,disjoint,16.0,24.0,4,4,3.78,0.00,0.00,OK,1,1,1.00,0.00,OK,3,3,0.00
+8,Claude 3.5 Sonnet (New) (Inspect),2024-10-22,0.342,bracket_ge_24h,disjoint,24.0,inf,1,1,1.00,0.00,0.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,0.00
+8,Claude 3.5 Sonnet (New) (Inspect),2024-10-22,0.342,cum_ge_1h,cumulative,1.0,inf,72,48,65.58,12.07,12.73,OK,27,19,24.08,13.54,OK,45,32,11.30
+8,Claude 3.5 Sonnet (New) (Inspect),2024-10-22,0.342,cum_ge_4h,cumulative,4.0,inf,54,37,49.89,10.43,10.49,OK,15,11,13.64,7.90,OK,39,29,11.33
+8,Claude 3.5 Sonnet (New) (Inspect),2024-10-22,0.342,cum_ge_8h,cumulative,8.0,inf,30,23,27.70,5.95,6.67,OK,5,4,4.71,0.00,OK,25,19,7.25
+8,Claude 3.5 Sonnet (New) (Inspect),2024-10-22,0.342,cum_ge_16h,cumulative,16.0,inf,5,5,4.71,0.00,0.00,OK,1,1,1.00,0.00,OK,4,4,0.00
+8,Claude 3.5 Sonnet (New) (Inspect),2024-10-22,0.342,cum_ge_24h,cumulative,24.0,inf,1,1,1.00,0.00,0.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,0.00
+9,o1 (Inspect),2024-12-05,0.647,bracket_lt_1h,disjoint,0.0,1.0,155,41,125.04,80.27,86.40,OK,135,36,106.16,83.10,OK,20,8,63.45
+9,o1 (Inspect),2024-12-05,0.647,bracket_1_to_4h,disjoint,1.0,4.0,18,14,16.04,27.69,31.94,OK,12,9,10.56,32.21,OK,6,6,19.33
+9,o1 (Inspect),2024-12-05,0.647,bracket_4_to_8h,disjoint,4.0,8.0,24,20,22.11,14.98,14.58,OK,10,8,9.04,16.08,OK,14,13,14.34
+9,o1 (Inspect),2024-12-05,0.647,bracket_8_to_16h,disjoint,8.0,16.0,26,21,23.62,6.50,7.69,OK,4,4,3.84,0.00,OK,22,17,7.94
+9,o1 (Inspect),2024-12-05,0.647,bracket_16_to_24h,disjoint,16.0,24.0,4,4,3.78,0.00,0.00,OK,1,1,1.00,0.00,OK,3,3,0.00
+9,o1 (Inspect),2024-12-05,0.647,bracket_ge_24h,disjoint,24.0,inf,1,1,1.00,0.00,0.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,0.00
+9,o1 (Inspect),2024-12-05,0.647,cum_ge_1h,cumulative,1.0,inf,73,48,66.14,13.40,15.41,OK,27,19,24.08,18.84,OK,46,32,10.57
+9,o1 (Inspect),2024-12-05,0.647,cum_ge_4h,cumulative,4.0,inf,55,37,50.44,9.57,10.00,OK,15,11,13.64,9.89,OK,40,29,9.46
+9,o1 (Inspect),2024-12-05,0.647,cum_ge_8h,cumulative,8.0,inf,31,23,28.33,5.43,6.45,OK,5,4,4.71,0.00,OK,26,19,6.59
+9,o1 (Inspect),2024-12-05,0.647,cum_ge_16h,cumulative,16.0,inf,5,5,4.71,0.00,0.00,OK,1,1,1.00,0.00,OK,4,4,0.00
+9,o1 (Inspect),2024-12-05,0.647,cum_ge_24h,cumulative,24.0,inf,1,1,1.00,0.00,0.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,0.00
+10,Claude 3.7 Sonnet (Inspect),2025-02-24,1.006,bracket_lt_1h,disjoint,0.0,1.0,155,41,125.04,85.52,88.17,OK,135,36,106.16,87.15,OK,20,8,75.79
+10,Claude 3.7 Sonnet (Inspect),2025-02-24,1.006,bracket_1_to_4h,disjoint,1.0,4.0,18,14,16.04,34.92,34.72,OK,12,9,10.56,45.79,OK,6,6,14.80
+10,Claude 3.7 Sonnet (Inspect),2025-02-24,1.006,bracket_4_to_8h,disjoint,4.0,8.0,24,20,22.11,24.79,23.96,OK,10,8,9.04,15.46,OK,14,13,30.24
+10,Claude 3.7 Sonnet (Inspect),2025-02-24,1.006,bracket_8_to_16h,disjoint,8.0,16.0,26,21,23.62,4.56,5.45,OK,4,4,3.84,0.00,OK,22,17,5.57
+10,Claude 3.7 Sonnet (Inspect),2025-02-24,1.006,bracket_16_to_24h,disjoint,16.0,24.0,4,4,3.78,0.00,0.00,OK,1,1,1.00,0.00,OK,3,3,0.00
+10,Claude 3.7 Sonnet (Inspect),2025-02-24,1.006,bracket_ge_24h,disjoint,24.0,inf,1,1,1.00,0.00,0.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,0.00
+10,Claude 3.7 Sonnet (Inspect),2025-02-24,1.006,cum_ge_1h,cumulative,1.0,inf,73,48,66.14,17.55,18.38,OK,27,19,24.08,24.06,OK,46,32,14.17
+10,Claude 3.7 Sonnet (Inspect),2025-02-24,1.006,cum_ge_4h,cumulative,4.0,inf,55,37,50.44,12.91,13.03,OK,15,11,13.64,9.52,OK,40,29,14.10
+10,Claude 3.7 Sonnet (Inspect),2025-02-24,1.006,cum_ge_8h,cumulative,8.0,inf,31,23,28.33,3.81,4.57,OK,5,4,4.71,0.00,OK,26,19,4.63
+10,Claude 3.7 Sonnet (Inspect),2025-02-24,1.006,cum_ge_16h,cumulative,16.0,inf,5,5,4.71,0.00,0.00,OK,1,1,1.00,0.00,OK,4,4,0.00
+10,Claude 3.7 Sonnet (Inspect),2025-02-24,1.006,cum_ge_24h,cumulative,24.0,inf,1,1,1.00,0.00,0.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,0.00
+11,o3 (Inspect),2025-04-16,1.996,bracket_lt_1h,disjoint,0.0,1.0,155,41,125.04,93.50,95.54,OK,135,36,106.16,94.92,OK,20,8,85.06
+11,o3 (Inspect),2025-04-16,1.996,bracket_1_to_4h,disjoint,1.0,4.0,18,14,16.04,36.07,43.06,OK,12,9,10.56,47.55,OK,6,6,14.80
+11,o3 (Inspect),2025-04-16,1.996,bracket_4_to_8h,disjoint,4.0,8.0,24,20,22.11,36.27,36.25,OK,10,8,9.04,38.29,OK,14,13,35.08
+11,o3 (Inspect),2025-04-16,1.996,bracket_8_to_16h,disjoint,8.0,16.0,26,21,23.62,13.67,13.46,OK,4,4,3.84,13.98,OK,22,17,13.60
+11,o3 (Inspect),2025-04-16,1.996,bracket_16_to_24h,disjoint,16.0,24.0,4,4,3.78,0.00,0.00,OK,1,1,1.00,0.00,OK,3,3,0.00
+11,o3 (Inspect),2025-04-16,1.996,bracket_ge_24h,disjoint,24.0,inf,1,1,1.00,0.00,0.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,0.00
+11,o3 (Inspect),2025-04-16,1.996,cum_ge_1h,cumulative,1.0,inf,73,48,66.14,25.13,27.33,OK,27,19,24.08,35.96,OK,46,32,19.50
+11,o3 (Inspect),2025-04-16,1.996,cum_ge_4h,cumulative,4.0,inf,55,37,50.44,22.20,22.18,OK,15,11,13.64,28.20,OK,40,29,20.10
+11,o3 (Inspect),2025-04-16,1.996,cum_ge_8h,cumulative,8.0,inf,31,23,28.33,11.43,11.29,OK,5,4,4.71,12.03,OK,26,19,11.30
+11,o3 (Inspect),2025-04-16,1.996,cum_ge_16h,cumulative,16.0,inf,5,5,4.71,0.00,0.00,OK,1,1,1.00,0.00,OK,4,4,0.00
+11,o3 (Inspect),2025-04-16,1.996,cum_ge_24h,cumulative,24.0,inf,1,1,1.00,0.00,0.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,0.00
+12,Claude 4 Opus (Inspect),2025-05-22,1.673,bracket_lt_1h,disjoint,0.0,1.0,155,41,125.04,90.09,91.75,OK,135,36,106.16,93.38,OK,20,8,70.49
+12,Claude 4 Opus (Inspect),2025-05-22,1.673,bracket_1_to_4h,disjoint,1.0,4.0,18,14,16.04,37.01,40.28,OK,12,9,10.56,47.78,OK,6,6,17.06
+12,Claude 4 Opus (Inspect),2025-05-22,1.673,bracket_4_to_8h,disjoint,4.0,8.0,24,20,22.11,36.13,34.45,OK,10,8,9.04,36.82,OK,14,13,35.72
+12,Claude 4 Opus (Inspect),2025-05-22,1.673,bracket_8_to_16h,disjoint,8.0,16.0,26,21,23.62,11.02,12.43,OK,4,4,3.84,6.99,OK,22,17,11.92
+12,Claude 4 Opus (Inspect),2025-05-22,1.673,bracket_16_to_24h,disjoint,16.0,24.0,4,4,3.78,0.00,0.00,OK,1,1,1.00,0.00,OK,3,3,0.00
+12,Claude 4 Opus (Inspect),2025-05-22,1.673,bracket_ge_24h,disjoint,24.0,inf,1,1,1.00,25.00,25.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,25.00
+12,Claude 4 Opus (Inspect),2025-05-22,1.673,cum_ge_1h,cumulative,1.0,inf,73,48,66.14,24.76,26.03,OK,27,19,24.08,34.12,OK,46,32,19.90
+12,Claude 4 Opus (Inspect),2025-05-22,1.673,cum_ge_4h,cumulative,4.0,inf,55,37,50.44,21.48,21.36,OK,15,11,13.64,24.97,OK,40,29,20.26
+12,Claude 4 Opus (Inspect),2025-05-22,1.673,cum_ge_8h,cumulative,8.0,inf,31,23,28.33,10.28,11.23,OK,5,4,4.71,6.02,OK,26,19,11.19
+12,Claude 4 Opus (Inspect),2025-05-22,1.673,cum_ge_16h,cumulative,16.0,inf,5,5,4.71,6.47,5.00,OK,1,1,1.00,0.00,OK,4,4,7.61
+12,Claude 4 Opus (Inspect),2025-05-22,1.673,cum_ge_24h,cumulative,24.0,inf,1,1,1.00,25.00,25.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,25.00
+13,Claude 4.1 Opus (Inspect),2025-08-05,1.675,bracket_lt_1h,disjoint,0.0,1.0,155,41,125.04,91.82,93.23,OK,135,36,106.16,94.97,OK,20,8,73.02
+13,Claude 4.1 Opus (Inspect),2025-08-05,1.675,bracket_1_to_4h,disjoint,1.0,4.0,18,14,16.04,32.69,34.72,OK,12,9,10.56,39.90,OK,6,6,19.33
+13,Claude 4.1 Opus (Inspect),2025-08-05,1.675,bracket_4_to_8h,disjoint,4.0,8.0,24,20,22.11,34.24,33.33,OK,10,8,9.04,33.58,OK,14,13,34.63
+13,Claude 4.1 Opus (Inspect),2025-08-05,1.675,bracket_8_to_16h,disjoint,8.0,16.0,26,21,23.62,10.67,11.54,OK,4,4,3.84,20.97,OK,22,17,8.39
+13,Claude 4.1 Opus (Inspect),2025-08-05,1.675,bracket_16_to_24h,disjoint,16.0,24.0,4,4,3.78,0.00,0.00,OK,1,1,1.00,0.00,OK,3,3,0.00
+13,Claude 4.1 Opus (Inspect),2025-08-05,1.675,bracket_ge_24h,disjoint,24.0,inf,1,1,1.00,0.00,0.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,0.00
+13,Claude 4.1 Opus (Inspect),2025-08-05,1.675,cum_ge_1h,cumulative,1.0,inf,73,48,66.14,22.60,23.63,OK,27,19,24.08,32.54,OK,46,32,17.44
+13,Claude 4.1 Opus (Inspect),2025-08-05,1.675,cum_ge_4h,cumulative,4.0,inf,55,37,50.44,19.90,20.00,OK,15,11,13.64,27.61,OK,40,29,17.20
+13,Claude 4.1 Opus (Inspect),2025-08-05,1.675,cum_ge_8h,cumulative,8.0,inf,31,23,28.33,8.92,9.68,OK,5,4,4.71,18.05,OK,26,19,6.97
+13,Claude 4.1 Opus (Inspect),2025-08-05,1.675,cum_ge_16h,cumulative,16.0,inf,5,5,4.71,0.00,0.00,OK,1,1,1.00,0.00,OK,4,4,0.00
+13,Claude 4.1 Opus (Inspect),2025-08-05,1.675,cum_ge_24h,cumulative,24.0,inf,1,1,1.00,0.00,0.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,0.00
+14,GPT-5 (Inspect),2025-08-07,3.384,bracket_lt_1h,disjoint,0.0,1.0,155,41,125.04,94.95,95.81,OK,135,36,106.16,96.90,OK,20,8,83.34
+14,GPT-5 (Inspect),2025-08-07,3.384,bracket_1_to_4h,disjoint,1.0,4.0,18,14,16.04,41.92,45.96,OK,12,9,10.56,44.12,OK,6,6,37.86
+14,GPT-5 (Inspect),2025-08-07,3.384,bracket_4_to_8h,disjoint,4.0,8.0,24,20,22.11,42.50,45.00,OK,10,8,9.04,52.17,OK,14,13,36.85
+14,GPT-5 (Inspect),2025-08-07,3.384,bracket_8_to_16h,disjoint,8.0,16.0,26,21,23.62,33.59,34.62,OK,4,4,3.84,55.91,OK,22,17,28.65
+14,GPT-5 (Inspect),2025-08-07,3.384,bracket_16_to_24h,disjoint,16.0,24.0,4,4,3.78,0.00,0.00,OK,1,1,1.00,0.00,OK,3,3,0.00
+14,GPT-5 (Inspect),2025-08-07,3.384,bracket_ge_24h,disjoint,24.0,inf,1,1,1.00,25.00,25.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,25.00
+14,GPT-5 (Inspect),2025-08-07,3.384,cum_ge_1h,cumulative,1.0,inf,73,48,66.14,36.41,38.80,OK,27,19,24.08,48.01,OK,46,32,30.38
+14,GPT-5 (Inspect),2025-08-07,3.384,cum_ge_4h,cumulative,4.0,inf,55,37,50.44,34.94,36.45,OK,15,11,13.64,50.62,OK,40,29,29.44
+14,GPT-5 (Inspect),2025-08-07,3.384,cum_ge_8h,cumulative,8.0,inf,31,23,28.33,29.15,29.84,OK,5,4,4.71,48.14,OK,26,19,25.09
+14,GPT-5 (Inspect),2025-08-07,3.384,cum_ge_16h,cumulative,16.0,inf,5,5,4.71,6.47,5.00,OK,1,1,1.00,0.00,OK,4,4,7.61
+14,GPT-5 (Inspect),2025-08-07,3.384,cum_ge_24h,cumulative,24.0,inf,1,1,1.00,25.00,25.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,25.00
+15,Gemini 3 Pro,2025-11-18,3.739,bracket_lt_1h,disjoint,0.0,1.0,155,41,125.04,96.01,96.72,OK,135,36,106.16,97.05,OK,20,8,89.83
+15,Gemini 3 Pro,2025-11-18,3.739,bracket_1_to_4h,disjoint,1.0,4.0,18,14,16.04,54.91,56.94,OK,12,9,10.56,64.34,OK,6,6,37.45
+15,Gemini 3 Pro,2025-11-18,3.739,bracket_4_to_8h,disjoint,4.0,8.0,24,20,22.11,45.55,46.88,OK,10,8,9.04,40.43,OK,14,13,48.54
+15,Gemini 3 Pro,2025-11-18,3.739,bracket_8_to_16h,disjoint,8.0,16.0,26,21,23.62,25.87,26.92,OK,4,4,3.84,34.94,OK,22,17,23.85
+15,Gemini 3 Pro,2025-11-18,3.739,bracket_16_to_24h,disjoint,16.0,24.0,4,4,3.78,17.47,12.50,OK,1,1,1.00,0.00,OK,3,3,21.89
+15,Gemini 3 Pro,2025-11-18,3.739,bracket_ge_24h,disjoint,24.0,inf,1,1,1.00,50.00,50.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,50.00
+15,Gemini 3 Pro,2025-11-18,3.739,cum_ge_1h,cumulative,1.0,inf,73,48,66.14,38.73,40.41,OK,27,19,24.08,47.63,OK,46,32,34.11
+15,Gemini 3 Pro,2025-11-18,3.739,cum_ge_4h,cumulative,4.0,inf,55,37,50.44,34.40,35.00,OK,15,11,13.64,36.45,OK,40,29,33.69
+15,Gemini 3 Pro,2025-11-18,3.739,cum_ge_8h,cumulative,8.0,inf,31,23,28.33,25.87,25.81,OK,5,4,4.71,30.09,OK,26,19,24.97
+15,Gemini 3 Pro,2025-11-18,3.739,cum_ge_16h,cumulative,16.0,inf,5,5,4.71,25.89,20.00,OK,1,1,1.00,0.00,OK,4,4,30.45
+15,Gemini 3 Pro,2025-11-18,3.739,cum_ge_24h,cumulative,24.0,inf,1,1,1.00,50.00,50.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,50.00
+16,GPT-5.1-Codex-Max (Inspect),2025-11-19,3.729,bracket_lt_1h,disjoint,0.0,1.0,155,41,125.04,95.43,96.67,OK,135,36,106.16,96.61,OK,20,8,88.37
+16,GPT-5.1-Codex-Max (Inspect),2025-11-19,3.729,bracket_1_to_4h,disjoint,1.0,4.0,18,14,16.04,47.90,54.63,OK,12,9,10.56,60.88,OK,6,6,23.86
+16,GPT-5.1-Codex-Max (Inspect),2025-11-19,3.729,bracket_4_to_8h,disjoint,4.0,8.0,24,20,22.11,49.08,50.69,OK,10,8,9.04,68.56,OK,14,13,37.70
+16,GPT-5.1-Codex-Max (Inspect),2025-11-19,3.729,bracket_8_to_16h,disjoint,8.0,16.0,26,21,23.62,32.75,33.33,OK,4,4,3.84,41.93,OK,22,17,30.71
+16,GPT-5.1-Codex-Max (Inspect),2025-11-19,3.729,bracket_16_to_24h,disjoint,16.0,24.0,4,4,3.78,0.00,0.00,OK,1,1,1.00,0.00,OK,3,3,0.00
+16,GPT-5.1-Codex-Max (Inspect),2025-11-19,3.729,bracket_ge_24h,disjoint,24.0,inf,1,1,1.00,0.00,0.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,0.00
+16,GPT-5.1-Codex-Max (Inspect),2025-11-19,3.729,cum_ge_1h,cumulative,1.0,inf,73,48,66.14,39.13,42.01,OK,27,19,24.08,58.00,OK,46,32,29.33
+16,GPT-5.1-Codex-Max (Inspect),2025-11-19,3.729,cum_ge_4h,cumulative,4.0,inf,55,37,50.44,36.79,37.88,OK,15,11,13.64,56.08,OK,40,29,30.02
+16,GPT-5.1-Codex-Max (Inspect),2025-11-19,3.729,cum_ge_8h,cumulative,8.0,inf,31,23,28.33,27.38,27.96,OK,5,4,4.71,36.10,OK,26,19,25.52
+16,GPT-5.1-Codex-Max (Inspect),2025-11-19,3.729,cum_ge_16h,cumulative,16.0,inf,5,5,4.71,0.00,0.00,OK,1,1,1.00,0.00,OK,4,4,0.00
+16,GPT-5.1-Codex-Max (Inspect),2025-11-19,3.729,cum_ge_24h,cumulative,24.0,inf,1,1,1.00,0.00,0.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,0.00
+17,Claude Opus 4.5 (Inspect),2025-11-24,4.883,bracket_lt_1h,disjoint,0.0,1.0,155,41,125.04,95.21,96.08,OK,135,36,106.16,97.29,OK,20,8,82.82
+17,Claude Opus 4.5 (Inspect),2025-11-24,4.883,bracket_1_to_4h,disjoint,1.0,4.0,18,14,16.04,55.23,56.94,OK,12,9,10.56,67.28,OK,6,6,32.92
+17,Claude Opus 4.5 (Inspect),2025-11-24,4.883,bracket_4_to_8h,disjoint,4.0,8.0,24,20,22.11,54.73,56.25,OK,10,8,9.04,58.92,OK,14,13,52.29
+17,Claude Opus 4.5 (Inspect),2025-11-24,4.883,bracket_8_to_16h,disjoint,8.0,16.0,26,21,23.62,33.71,36.54,OK,4,4,3.84,66.93,OK,22,17,26.35
+17,Claude Opus 4.5 (Inspect),2025-11-24,4.883,bracket_16_to_24h,disjoint,16.0,24.0,4,4,3.78,0.00,0.00,OK,1,1,1.00,0.00,OK,3,3,0.00
+17,Claude Opus 4.5 (Inspect),2025-11-24,4.883,bracket_ge_24h,disjoint,24.0,inf,1,1,1.00,75.00,75.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,75.00
+17,Claude Opus 4.5 (Inspect),2025-11-24,4.883,cum_ge_1h,cumulative,1.0,inf,73,48,66.14,44.40,46.58,OK,27,19,24.08,61.97,OK,46,32,35.27
+17,Claude Opus 4.5 (Inspect),2025-11-24,4.883,cum_ge_4h,cumulative,4.0,inf,55,37,50.44,41.50,43.18,OK,15,11,13.64,58.42,OK,40,29,35.56
+17,Claude Opus 4.5 (Inspect),2025-11-24,4.883,cum_ge_8h,cumulative,8.0,inf,31,23,28.33,31.37,33.06,OK,5,4,4.71,57.63,OK,26,19,25.75
+17,Claude Opus 4.5 (Inspect),2025-11-24,4.883,cum_ge_16h,cumulative,16.0,inf,5,5,4.71,19.42,15.00,OK,1,1,1.00,0.00,OK,4,4,22.83
+17,Claude Opus 4.5 (Inspect),2025-11-24,4.883,cum_ge_24h,cumulative,24.0,inf,1,1,1.00,75.00,75.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,75.00
+18,GPT-5.2,2025-12-11,5.871,bracket_lt_1h,disjoint,0.0,1.0,155,41,125.04,96.52,97.34,OK,135,36,106.16,97.59,OK,20,8,90.16
+18,GPT-5.2,2025-12-11,5.871,bracket_1_to_4h,disjoint,1.0,4.0,18,14,16.04,55.54,61.11,OK,12,9,10.56,60.41,OK,6,6,46.51
+18,GPT-5.2,2025-12-11,5.871,bracket_4_to_8h,disjoint,4.0,8.0,24,20,22.11,58.77,62.50,OK,10,8,9.04,61.24,OK,14,13,57.32
+18,GPT-5.2,2025-12-11,5.871,bracket_8_to_16h,disjoint,8.0,16.0,26,21,23.62,39.28,41.35,OK,4,4,3.84,73.92,OK,22,17,31.60
+18,GPT-5.2,2025-12-11,5.871,bracket_16_to_24h,disjoint,16.0,24.0,4,4,3.78,0.00,0.00,OK,1,1,1.00,0.00,OK,3,3,0.00
+18,GPT-5.2,2025-12-11,5.871,bracket_ge_24h,disjoint,24.0,inf,1,1,1.00,75.00,75.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,75.00
+18,GPT-5.2,2025-12-11,5.871,cum_ge_1h,cumulative,1.0,inf,73,48,66.14,47.92,51.37,OK,27,19,24.08,61.46,OK,46,32,40.89
+18,GPT-5.2,2025-12-11,5.871,cum_ge_4h,cumulative,4.0,inf,55,37,50.44,45.89,48.18,OK,15,11,13.64,62.17,OK,40,29,40.18
+18,GPT-5.2,2025-12-11,5.871,cum_ge_8h,cumulative,8.0,inf,31,23,28.33,36.03,37.10,OK,5,4,4.71,63.65,OK,26,19,30.12
+18,GPT-5.2,2025-12-11,5.871,cum_ge_16h,cumulative,16.0,inf,5,5,4.71,19.42,15.00,OK,1,1,1.00,0.00,OK,4,4,22.83
+18,GPT-5.2,2025-12-11,5.871,cum_ge_24h,cumulative,24.0,inf,1,1,1.00,75.00,75.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,75.00
+19,Claude Opus 4.6 (Inspect),2026-02-05,11.980,bracket_lt_1h,disjoint,0.0,1.0,155,41,125.04,94.73,95.70,OK,135,36,106.16,96.62,OK,20,8,83.46
+19,Claude Opus 4.6 (Inspect),2026-02-05,11.980,bracket_1_to_4h,disjoint,1.0,4.0,18,14,16.04,71.78,71.16,OK,12,9,10.56,83.47,OK,6,6,50.13
+19,Claude Opus 4.6 (Inspect),2026-02-05,11.980,bracket_4_to_8h,disjoint,4.0,8.0,24,20,22.11,67.20,69.44,OK,10,8,9.04,74.12,OK,14,13,63.16
+19,Claude Opus 4.6 (Inspect),2026-02-05,11.980,bracket_8_to_16h,disjoint,8.0,16.0,26,21,23.62,48.24,49.36,OK,4,4,3.84,65.23,OK,22,17,44.47
+19,Claude Opus 4.6 (Inspect),2026-02-05,11.980,bracket_16_to_24h,disjoint,16.0,24.0,4,4,3.78,6.72,8.33,OK,1,1,1.00,33.33,OK,3,3,0.00
+19,Claude Opus 4.6 (Inspect),2026-02-05,11.980,bracket_ge_24h,disjoint,24.0,inf,1,1,1.00,100.00,100.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,100.00
+19,Claude Opus 4.6 (Inspect),2026-02-05,11.980,cum_ge_1h,cumulative,1.0,inf,73,48,66.14,58.42,59.78,OK,27,19,24.08,74.80,OK,46,32,49.91
+19,Claude Opus 4.6 (Inspect),2026-02-05,11.980,cum_ge_4h,cumulative,4.0,inf,55,37,50.44,54.85,56.06,OK,15,11,13.64,68.99,OK,40,29,49.89
+19,Claude Opus 4.6 (Inspect),2026-02-05,11.980,cum_ge_8h,cumulative,8.0,inf,31,23,28.33,45.39,45.70,OK,5,4,4.71,60.79,OK,26,19,42.10
+19,Claude Opus 4.6 (Inspect),2026-02-05,11.980,cum_ge_16h,cumulative,16.0,inf,5,5,4.71,30.88,26.67,OK,1,1,1.00,33.33,OK,4,4,30.45
+19,Claude Opus 4.6 (Inspect),2026-02-05,11.980,cum_ge_24h,cumulative,24.0,inf,1,1,1.00,100.00,100.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,100.00
+20,GPT-5.3-Codex,2026-02-05,5.826,bracket_lt_1h,disjoint,0.0,1.0,155,41,125.04,94.05,95.00,OK,135,36,106.16,97.36,OK,20,8,74.30
+20,GPT-5.3-Codex,2026-02-05,5.826,bracket_1_to_4h,disjoint,1.0,4.0,18,14,16.04,75.45,76.85,OK,12,9,10.56,89.85,OK,6,6,48.77
+20,GPT-5.3-Codex,2026-02-05,5.826,bracket_4_to_8h,disjoint,4.0,8.0,24,20,22.11,56.47,60.24,OK,10,8,9.04,58.54,OK,14,13,55.26
+20,GPT-5.3-Codex,2026-02-05,5.826,bracket_8_to_16h,disjoint,8.0,16.0,26,21,23.62,34.66,37.18,OK,4,4,3.84,55.60,OK,22,17,30.01
+20,GPT-5.3-Codex,2026-02-05,5.826,bracket_16_to_24h,disjoint,16.0,24.0,4,4,3.78,5.04,6.25,OK,1,1,1.00,25.00,OK,3,3,0.00
+20,GPT-5.3-Codex,2026-02-05,5.826,bracket_ge_24h,disjoint,24.0,inf,1,1,1.00,50.00,50.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,50.00
+20,GPT-5.3-Codex,2026-02-05,5.826,cum_ge_1h,cumulative,1.0,inf,73,48,66.14,49.41,53.03,OK,27,19,24.08,69.43,OK,46,32,39.01
+20,GPT-5.3-Codex,2026-02-05,5.826,cum_ge_4h,cumulative,4.0,inf,55,37,50.44,42.45,45.23,OK,15,11,13.64,55.77,OK,40,29,37.77
+20,GPT-5.3-Codex,2026-02-05,5.826,cum_ge_8h,cumulative,8.0,inf,31,23,28.33,31.71,33.60,OK,5,4,4.71,51.34,OK,26,19,27.51
+20,GPT-5.3-Codex,2026-02-05,5.826,cum_ge_16h,cumulative,16.0,inf,5,5,4.71,16.68,15.00,OK,1,1,1.00,25.00,OK,4,4,15.22
+20,GPT-5.3-Codex,2026-02-05,5.826,cum_ge_24h,cumulative,24.0,inf,1,1,1.00,50.00,50.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,50.00
+21,Gemini 3.1 Pro,2026-02-19,6.402,bracket_lt_1h,disjoint,0.0,1.0,155,41,125.04,97.34,98.06,OK,135,36,106.16,97.71,OK,20,8,95.12
+21,Gemini 3.1 Pro,2026-02-19,6.402,bracket_1_to_4h,disjoint,1.0,4.0,18,14,16.04,63.45,67.59,OK,12,9,10.56,71.77,OK,6,6,48.02
+21,Gemini 3.1 Pro,2026-02-19,6.402,bracket_4_to_8h,disjoint,4.0,8.0,24,20,22.11,63.38,65.97,OK,10,8,9.04,56.66,OK,14,13,67.31
+21,Gemini 3.1 Pro,2026-02-19,6.402,bracket_8_to_16h,disjoint,8.0,16.0,26,21,23.62,37.20,40.06,OK,4,4,3.84,49.28,OK,22,17,34.52
+21,Gemini 3.1 Pro,2026-02-19,6.402,bracket_16_to_24h,disjoint,16.0,24.0,4,4,3.78,17.47,12.50,OK,1,1,1.00,0.00,OK,3,3,21.89
+21,Gemini 3.1 Pro,2026-02-19,6.402,bracket_ge_24h,disjoint,24.0,inf,1,1,1.00,50.00,50.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,50.00
+21,Gemini 3.1 Pro,2026-02-19,6.402,cum_ge_1h,cumulative,1.0,inf,73,48,66.14,50.87,54.00,OK,27,19,24.08,59.44,OK,46,32,46.42
+21,Gemini 3.1 Pro,2026-02-19,6.402,cum_ge_4h,cumulative,4.0,inf,55,37,50.44,47.50,49.55,OK,15,11,13.64,51.19,OK,40,29,46.21
+21,Gemini 3.1 Pro,2026-02-19,6.402,cum_ge_8h,cumulative,8.0,inf,31,23,28.33,35.35,36.83,OK,5,4,4.71,42.43,OK,26,19,33.83
+21,Gemini 3.1 Pro,2026-02-19,6.402,cum_ge_16h,cumulative,16.0,inf,5,5,4.71,25.89,20.00,OK,1,1,1.00,0.00,OK,4,4,30.45
+21,Gemini 3.1 Pro,2026-02-19,6.402,cum_ge_24h,cumulative,24.0,inf,1,1,1.00,50.00,50.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,50.00
+22,GPT-5.4,2026-03-05,5.696,bracket_lt_1h,disjoint,0.0,1.0,155,41,125.04,95.28,96.45,OK,135,36,106.16,96.38,OK,20,8,88.69
+22,GPT-5.4,2026-03-05,5.696,bracket_1_to_4h,disjoint,1.0,4.0,18,14,16.04,67.52,70.37,OK,12,9,10.56,78.04,OK,6,6,48.02
+22,GPT-5.4,2026-03-05,5.696,bracket_4_to_8h,disjoint,4.0,8.0,24,20,22.11,52.65,55.56,OK,10,8,9.04,47.60,OK,14,13,55.61
+22,GPT-5.4,2026-03-05,5.696,bracket_8_to_16h,disjoint,8.0,16.0,26,21,23.62,35.73,39.10,OK,4,4,3.84,53.94,OK,22,17,31.69
+22,GPT-5.4,2026-03-05,5.696,bracket_16_to_24h,disjoint,16.0,24.0,4,4,3.78,3.36,4.17,OK,1,1,1.00,16.67,OK,3,3,0.00
+22,GPT-5.4,2026-03-05,5.696,bracket_ge_24h,disjoint,24.0,inf,1,1,1.00,83.33,83.33,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,83.33
+22,GPT-5.4,2026-03-05,5.696,cum_ge_1h,cumulative,1.0,inf,73,48,66.14,47.37,50.91,OK,27,19,24.08,60.07,OK,46,32,40.78
+22,GPT-5.4,2026-03-05,5.696,cum_ge_4h,cumulative,4.0,inf,55,37,50.44,41.98,44.55,OK,15,11,13.64,48.04,OK,40,29,39.86
+22,GPT-5.4,2026-03-05,5.696,cum_ge_8h,cumulative,8.0,inf,31,23,28.33,33.82,36.02,OK,5,4,4.71,48.76,OK,26,19,30.62
+22,GPT-5.4,2026-03-05,5.696,cum_ge_16h,cumulative,16.0,inf,5,5,4.71,24.07,20.00,OK,1,1,1.00,16.67,OK,4,4,25.37
+22,GPT-5.4,2026-03-05,5.696,cum_ge_24h,cumulative,24.0,inf,1,1,1.00,83.33,83.33,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,83.33
+23,Claude Mythos Preview (early),2026-04-07,17.413,bracket_lt_1h,disjoint,0.0,1.0,155,41,125.04,98.51,98.82,OK,135,36,106.16,98.96,OK,20,8,95.82
+23,Claude Mythos Preview (early),2026-04-07,17.413,bracket_1_to_4h,disjoint,1.0,4.0,18,14,16.04,76.29,76.39,OK,12,9,10.56,92.37,OK,6,6,46.51
+23,Claude Mythos Preview (early),2026-04-07,17.413,bracket_4_to_8h,disjoint,4.0,8.0,24,20,22.11,72.70,75.35,OK,10,8,9.04,77.66,OK,14,13,69.81
+23,Claude Mythos Preview (early),2026-04-07,17.413,bracket_8_to_16h,disjoint,8.0,16.0,26,21,23.62,63.66,66.41,OK,4,4,3.84,90.68,OK,22,17,57.67
+23,Claude Mythos Preview (early),2026-04-07,17.413,bracket_16_to_24h,disjoint,16.0,24.0,4,4,3.78,26.00,29.17,OK,1,1,1.00,100.00,OK,3,3,7.30
+23,Claude Mythos Preview (early),2026-04-07,17.413,bracket_ge_24h,disjoint,24.0,inf,1,1,1.00,100.00,100.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,100.00
+23,Claude Mythos Preview (early),2026-04-07,17.413,cum_ge_1h,cumulative,1.0,inf,73,48,66.14,68.06,70.23,OK,27,19,24.08,86.85,OK,46,32,58.30
+23,Claude Mythos Preview (early),2026-04-07,17.413,cum_ge_4h,cumulative,4.0,inf,55,37,50.44,65.86,68.21,OK,15,11,13.64,83.16,OK,40,29,59.79
+23,Claude Mythos Preview (early),2026-04-07,17.413,cum_ge_8h,cumulative,8.0,inf,31,23,28.33,60.63,62.69,OK,5,4,4.71,91.98,OK,26,19,53.92
+23,Claude Mythos Preview (early),2026-04-07,17.413,cum_ge_16h,cumulative,16.0,inf,5,5,4.71,45.16,43.33,OK,1,1,1.00,100.00,OK,4,4,35.52
+23,Claude Mythos Preview (early),2026-04-07,17.413,cum_ge_24h,cumulative,24.0,inf,1,1,1.00,100.00,100.00,OK,0,0,0.00,NA,INDETERMINATE_ZERO_ITEMS,1,1,100.00

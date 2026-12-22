@@ -1,0 +1,14 @@
+category,item,status,detail
+input,agents.csv,PASS,bytes=2352 sha256=2b08d1f2b8d9
+input,people.csv,PASS,bytes=1980 sha256=addb6140f441
+input,results.csv,PASS,bytes=211366 sha256=0b967d0ce83f
+input,sources.csv,PASS,bytes=871 sha256=13e332d1d814
+script,analyze_clockcoverage.py,PASS,exit=0 CLOCKCOVERAGE ANALYSIS COMPLETE
+script,build_clockcoverage.py,PASS,"exit=0 Wrote ClockCoverage.html (231,473 bytes)"
+script,test_clockcoverage.py,PASS,exit=0 ALL CLOCKCOVERAGE VERIFICATION CHECKS PASSED
+output,clockcoverage_neighborhood.csv,PASS,bytes=5081 sha256=c556c8121560
+output,clockcoverage_slices.csv,PASS,bytes=33192 sha256=41a20ed7c65a
+output,clockcoverage_sensitivity.csv,PASS,bytes=4388 sha256=7ec4e63efdbc
+output,clockcoverage_lofo.csv,PASS,bytes=100242 sha256=fe94b80a5620
+output,clockcoverage_high_end_items.csv,PASS,bytes=2876 sha256=b6d8d7f1276d
+output,ClockCoverage.html,PASS,bytes=231473 sha256=5e2b4742b23f

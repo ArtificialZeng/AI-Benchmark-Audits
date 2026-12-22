@@ -1,0 +1,14 @@
+rule,size,systems
+any,2,6+23
+any,2,8+23
+any,2,9+23
+any,2,11+23
+any,2,12+23
+any,2,16+23
+any,2,20+23
+any,2,22+23
+half,2,16+23
+majority,4,6+18+19+23
+majority,4,6+19+20+23
+majority,4,16+18+19+23
+majority,4,16+19+20+23

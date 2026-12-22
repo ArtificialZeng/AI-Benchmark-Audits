@@ -1,0 +1,7 @@
+threshold,n_tasks,union_covered,best_single,best_single_code,best_pair,best_pair_ties,min_systems_full,n_minimal_sets,missing_cells
+any,165,165,164,S23,165,8,2,8,18
+half,165,165,163,S23,165,1,2,1,18
+strict,165,165,162,S23,163,5,4,4,18
+two_thirds,165,165,162,S23,163,5,4,4,18
+three_quarters,165,165,161,S23,163,5,4,4,18
+all,165,161,151,S23,158,2,,0,18

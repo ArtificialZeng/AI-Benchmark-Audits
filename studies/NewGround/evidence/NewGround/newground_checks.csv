@@ -1,0 +1,15 @@
+category,item,status,detail
+input,agents.csv,PASS,bytes=2352 sha256=2b08d1f2b8d9
+input,people.csv,PASS,bytes=1980 sha256=addb6140f441
+input,results.csv,PASS,bytes=211366 sha256=0b967d0ce83f
+input,sources.csv,PASS,bytes=871 sha256=13e332d1d814
+script,analyze_newground.py,PASS,exit=0 ANALYSIS COMPLETE
+script,build_newground.py,PASS,"exit=0 Wrote NewGround.html (111,154 bytes)"
+script,test_newground.py,PASS,exit=0 ALL NEWGROUND VERIFICATION CHECKS PASSED
+output,newground_items.csv,PASS,bytes=49866 sha256=83dcca8ea9a0
+output,newground_decomposition.csv,PASS,bytes=11116 sha256=6d65b9bde836
+output,newground_2026_new_coverage.csv,PASS,bytes=2449 sha256=fcee0447e03e
+output,newground_loso.csv,PASS,bytes=3141 sha256=6f8f2cc2cc74
+output,newground_lofo.csv,PASS,bytes=4085 sha256=5acfb5e939d3
+output,newground_date_cutoffs.csv,PASS,bytes=747 sha256=b4b36455cd8f
+output,NewGround.html,PASS,bytes=111154 sha256=8c0e71f4f5ca

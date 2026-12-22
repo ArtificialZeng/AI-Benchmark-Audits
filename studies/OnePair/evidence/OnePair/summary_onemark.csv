@@ -1,0 +1,8 @@
+level,total,unchanged,disappear,non_unique,replaced
+unit_all,4333,4329,2,2,0
+unit_win_to_fail,3248,3246,2,0,0
+unit_fail_to_win,1085,1083,0,2,0
+trial_all,20193,20180,6,7,0
+trial_win_to_fail,16515,16509,6,0,0
+trial_fail_to_win,3678,3671,0,7,0
+loo_ge50,165,163,0,2,0

@@ -1,0 +1,13 @@
+category,group,items,human_pass,human_runs,ai_pass,ai_runs,estimated
+positive,all,165,557,705,16515,20193,3
+positive,agent_pass,165,557,705,16515,20193,3
+positive,no_agent_pass,0,0,0,0,0,0
+attempted_no_pass,all,23,0,68,448,2570,23
+attempted_no_pass,agent_pass,13,0,41,448,1461,13
+attempted_no_pass,no_agent_pass,10,0,27,0,1109,10
+missing,all,40,0,0,2190,4356,40
+missing,agent_pass,37,0,0,2190,4053,37
+missing,no_agent_pass,3,0,0,0,303,3
+all,all,228,557,773,19153,27119,66
+all,agent_pass,215,557,746,19153,25707,53
+all,no_agent_pass,13,0,27,0,1412,13
