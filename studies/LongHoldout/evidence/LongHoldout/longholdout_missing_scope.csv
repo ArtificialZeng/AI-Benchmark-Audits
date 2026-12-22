@@ -1,0 +1,24 @@
+model,name,date,evaluated_total,missing_total,missing_lt_4h,missing_ge_4h,missing_ge_8h,missing_items_detail
+1,GPT-4 0314,2023-03-14,213,15,7,8,5,"item=135(fam=41,960.0m,estimate,HCAST); item=136(fam=41,600.0m,estimate,HCAST); item=143(fam=45,1200.0m,estimate,HCAST); item=144(fam=46,1.8m,baseline,HCAST); item=145(fam=46,4.1m,baseline,HCAST); item=162(fam=53,265.0m,baseline,HCAST); item=163(fam=53,319.5m,baseline,HCAST); item=166(fam=56,480.0m,estimate,HCAST); item=167(fam=56,53.9m,baseline,HCAST); item=168(fam=56,20.7m,baseline,HCAST); item=169(fam=56,25.2m,baseline,HCAST); item=170(fam=56,360.0m,estimate,HCAST); item=171(fam=56,480.0m,estimate,HCAST); item=205(fam=65,30.0m,estimate,HCAST); item=206(fam=65,15.0m,estimate,HCAST)"
+2,GPT-4 1106 (Inspect),2023-11-06,228,0,0,0,0,NONE (full 228-task scope)
+3,Claude 3 Opus (Inspect),2024-03-04,228,0,0,0,0,NONE (full 228-task scope)
+4,GPT-4 Turbo (Inspect),2024-04-09,228,0,0,0,0,NONE (full 228-task scope)
+5,GPT-4o (Inspect),2024-05-13,228,0,0,0,0,NONE (full 228-task scope)
+6,Claude 3.5 Sonnet (Old) (Inspect),2024-06-20,223,5,0,5,3,"item=118(fam=34,600.0m,estimate,HCAST); item=135(fam=41,960.0m,estimate,HCAST); item=136(fam=41,600.0m,estimate,HCAST); item=162(fam=53,265.0m,baseline,HCAST); item=163(fam=53,319.5m,baseline,HCAST)"
+7,o1-preview,2024-09-12,213,15,6,9,6,"item=96(fam=31,480.0m,estimate,HCAST); item=135(fam=41,960.0m,estimate,HCAST); item=136(fam=41,600.0m,estimate,HCAST); item=143(fam=45,1200.0m,estimate,HCAST); item=144(fam=46,1.8m,baseline,HCAST); item=145(fam=46,4.1m,baseline,HCAST); item=162(fam=53,265.0m,baseline,HCAST); item=163(fam=53,319.5m,baseline,HCAST); item=166(fam=56,480.0m,estimate,HCAST); item=167(fam=56,53.9m,baseline,HCAST); item=168(fam=56,20.7m,baseline,HCAST); item=169(fam=56,25.2m,baseline,HCAST); item=170(fam=56,360.0m,estimate,HCAST); item=171(fam=56,480.0m,estimate,HCAST); item=207(fam=66,8.5m,baseline,HCAST)"
+8,Claude 3.5 Sonnet (New) (Inspect),2024-10-22,226,2,1,1,1,"item=167(fam=56,53.9m,baseline,HCAST); item=171(fam=56,480.0m,estimate,HCAST)"
+9,o1 (Inspect),2024-12-05,228,0,0,0,0,NONE (full 228-task scope)
+10,Claude 3.7 Sonnet (Inspect),2025-02-24,228,0,0,0,0,NONE (full 228-task scope)
+11,o3 (Inspect),2025-04-16,228,0,0,0,0,NONE (full 228-task scope)
+12,Claude 4 Opus (Inspect),2025-05-22,228,0,0,0,0,NONE (full 228-task scope)
+13,Claude 4.1 Opus (Inspect),2025-08-05,228,0,0,0,0,NONE (full 228-task scope)
+14,GPT-5 (Inspect),2025-08-07,228,0,0,0,0,NONE (full 228-task scope)
+15,Gemini 3 Pro,2025-11-18,228,0,0,0,0,NONE (full 228-task scope)
+16,GPT-5.1-Codex-Max (Inspect),2025-11-19,228,0,0,0,0,NONE (full 228-task scope)
+17,Claude Opus 4.5 (Inspect),2025-11-24,228,0,0,0,0,NONE (full 228-task scope)
+18,GPT-5.2,2025-12-11,228,0,0,0,0,NONE (full 228-task scope)
+19,Claude Opus 4.6 (Inspect),2026-02-05,228,0,0,0,0,NONE (full 228-task scope)
+20,GPT-5.3-Codex,2026-02-05,228,0,0,0,0,NONE (full 228-task scope)
+21,Gemini 3.1 Pro,2026-02-19,228,0,0,0,0,NONE (full 228-task scope)
+22,GPT-5.4,2026-03-05,228,0,0,0,0,NONE (full 228-task scope)
+23,Claude Mythos Preview (early),2026-04-07,228,0,0,0,0,NONE (full 228-task scope)

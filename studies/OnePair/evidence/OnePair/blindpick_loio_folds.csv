@@ -1,0 +1,331 @@
+rule,scheme,fold_id,n_train,n_test,selected_pair_a,selected_pair_a_name,selected_pair_b,selected_pair_b_name,pair_train_union,pair_train_indiv_sum,pair_test_cov,pair_test_fail_items,pair_tied_top_count,pair_tied_top_ids,pair_tied_test_min,pair_tied_test_max,pair_tied_test_mean,selected_single,selected_single_name,single_train_cov,single_test_cov,single_test_fail_items,single_tied_top_count,single_tied_test_min,single_tied_test_max,single_tied_test_mean
+ge_half,LOIO,1,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,4,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,315,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,5,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,315,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,6,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,315,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,7,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,8,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,9,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,10,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,11,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,12,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,13,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,14,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,15,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,16,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,17,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,18,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,19,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,315,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,20,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,21,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,22,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,23,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,24,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,25,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,26,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,27,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,28,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,29,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,30,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,31,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,32,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,33,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,34,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,35,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,36,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,37,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,38,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,39,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,40,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,41,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,43,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,46,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,47,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,49,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,51,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,52,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,55,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,56,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,57,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,58,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,59,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,60,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,61,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,69,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,70,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,80,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,81,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,82,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,83,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,84,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,85,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,86,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,87,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,88,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,89,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,90,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,92,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,315,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,94,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,95,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,97,164,1,18,GPT-5.2,23,Claude Mythos Preview (early),164,317,0,97,3,16+23;18+23;20+23,0,1,0.333333,23,Claude Mythos Preview (early),163,0,97,1,0,0,0.000000
+ge_half,LOIO,98,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,99,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,100,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,101,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,102,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,103,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,104,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,105,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,106,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,107,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,108,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,109,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,110,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,111,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,112,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,113,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,114,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,115,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,116,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,117,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,122,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,124,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,125,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,126,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,127,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,128,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,129,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,130,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,315,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,131,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,315,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,132,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,315,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,133,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,134,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,315,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,138,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,139,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,140,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,141,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,142,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,144,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,145,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,146,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,147,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,148,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,149,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,154,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,157,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,315,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,158,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,159,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,160,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,315,1,,4,6+23;8+23;16+23;22+23,0,1,0.250000,23,Claude Mythos Preview (early),163,0,160,1,0,0,0.000000
+ge_half,LOIO,161,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,162,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,163,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,164,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,315,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,165,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,167,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,168,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,169,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,172,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,173,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,174,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,175,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,176,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,177,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,178,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,179,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,180,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,181,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,182,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,183,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,184,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,187,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,190,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,191,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,192,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,193,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,194,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,195,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,196,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,197,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,198,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,199,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,200,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,201,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,202,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,207,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,208,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,209,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,210,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,211,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,315,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,216,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,221,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,222,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,223,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,224,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,225,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,227,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOIO,228,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+gt_half,LOIO,1,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,4,164,1,20,GPT-5.3-Codex,23,Claude Mythos Preview (early),162,315,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,5,164,1,18,GPT-5.2,23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,6,164,1,20,GPT-5.3-Codex,23,Claude Mythos Preview (early),163,316,0,6,4,6+23;16+23;18+23;20+23,0,0,0.000000,23,Claude Mythos Preview (early),162,0,6,1,0,0,0.000000
+gt_half,LOIO,7,164,1,20,GPT-5.3-Codex,23,Claude Mythos Preview (early),162,315,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,8,164,1,20,GPT-5.3-Codex,23,Claude Mythos Preview (early),162,315,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,9,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,10,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,11,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,12,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,13,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,14,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,15,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,16,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,17,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,18,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,19,164,1,18,GPT-5.2,23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,20,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,21,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,22,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,23,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,24,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,25,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,26,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,27,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,28,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,29,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,30,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,31,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,32,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,33,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,34,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,35,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,36,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,37,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,38,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,39,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,40,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,41,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,43,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,46,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,47,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,49,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,51,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,315,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,52,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,55,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,56,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,57,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,58,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,59,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,60,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,61,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,69,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,70,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,80,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,81,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,82,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,83,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,84,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,85,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,86,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,87,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,88,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,89,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,90,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,92,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,94,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,95,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,97,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),163,316,0,97,3,18+23;19+23;20+23,0,0,0.000000,23,Claude Mythos Preview (early),162,0,97,1,0,0,0.000000
+gt_half,LOIO,98,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,99,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,100,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,101,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,102,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,103,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,104,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,105,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,106,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,107,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,108,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,109,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,110,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,111,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,112,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,113,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,114,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,115,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,116,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,117,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,122,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,124,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,125,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,126,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,127,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,128,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,129,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,130,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,315,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,131,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,315,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,132,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,315,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,133,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,134,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,315,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,138,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,139,164,1,18,GPT-5.2,23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,140,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,141,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,142,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,144,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,145,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,315,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,146,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,147,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,148,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,149,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,154,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,157,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,315,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,158,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,159,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,160,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),163,316,0,160,3,6+23;16+23;19+23,0,0,0.000000,23,Claude Mythos Preview (early),162,0,160,1,0,0,0.000000
+gt_half,LOIO,161,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,162,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,163,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,164,164,1,18,GPT-5.2,23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,165,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,167,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,168,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,169,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,172,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,173,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,174,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,175,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,176,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,177,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,178,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,179,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,180,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,181,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,182,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,183,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,184,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,187,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,190,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,191,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,192,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,193,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,194,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,195,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,196,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,197,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,198,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,315,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,199,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,200,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,201,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,202,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,207,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,208,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,209,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,210,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,211,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,315,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,216,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,221,164,1,20,GPT-5.3-Codex,23,Claude Mythos Preview (early),162,315,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,222,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,223,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,224,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,225,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,227,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOIO,228,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000

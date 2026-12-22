@@ -2,6 +2,19 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## How to read AI time horizons
+
+**10 studies in this collection** · Six analyses share the METR Time Horizons 1.1 archive. They ask separate questions about the same systems and tasks.
+
+| Study | Finding | Evidence |
+| --- | --- | --- |
+| [How fast did the 50% horizon double?](studies/HorizonPace/README.md) | Across 23 system releases, the fitted horizon doubled every **122 days**. Omitting the earliest release reverses the apparent acceleration after 2025 began. | [CSV](studies/HorizonPace/evidence/HorizonPace/horizonpace_published_trends.csv) · [Offline report](https://github.com/ArtificialZeng/AI-Benchmark-Audits/raw/refs/heads/main/studies/HorizonPace/evidence/HorizonPace/HorizonPace.html) · [Evidence ZIP](https://github.com/ArtificialZeng/AI-Benchmark-Audits/raw/refs/heads/main/studies/HorizonPace/HorizonPace-evidence.zip) |
+| [How many long tasks have measured human times?](studies/ClockCoverage/README.md) | Among 228 tasks, **five** have a measured human reference time of at least eight hours. Only one reaches 16 hours. | [CSV](studies/ClockCoverage/evidence/ClockCoverage/clockcoverage_high_end_items.csv) · [Offline report](https://github.com/ArtificialZeng/AI-Benchmark-Audits/raw/refs/heads/main/studies/ClockCoverage/evidence/ClockCoverage/ClockCoverage.html) · [Evidence ZIP](https://github.com/ArtificialZeng/AI-Benchmark-Audits/raw/refs/heads/main/studies/ClockCoverage/ClockCoverage-evidence.zip) |
+| [Seven tasks changed the long-task forecast](studies/LongHoldout/README.md) | Adding seven examples with two to under four hours of reference time lowered predicted pass rates for **all 23 systems**, by 21.59 percentage points on average. | [CSV](studies/LongHoldout/evidence/LongHoldout/longholdout_fixed_test_summary.csv) · [Offline report](https://github.com/ArtificialZeng/AI-Benchmark-Audits/raw/refs/heads/main/studies/LongHoldout/evidence/LongHoldout/LongHoldout.html) · [Evidence ZIP](https://github.com/ArtificialZeng/AI-Benchmark-Audits/raw/refs/heads/main/studies/LongHoldout/LongHoldout-evidence.zip) |
+| [Where did higher pass rates come from?](studies/NewGround/README.md) | Mean single-attempt success rose **8.76 percentage points** from the 2025 to the 2026 cohort. Nine tasks with no earlier recorded success account for 0.90 points of that gain. | [CSV](studies/NewGround/evidence/NewGround/newground_decomposition.csv) · [Offline report](https://github.com/ArtificialZeng/AI-Benchmark-Audits/raw/refs/heads/main/studies/NewGround/evidence/NewGround/NewGround.html) · [Evidence ZIP](https://github.com/ArtificialZeng/AI-Benchmark-Audits/raw/refs/heads/main/studies/NewGround/NewGround-evidence.zip) |
+| [Which successes did the next cohort miss?](studies/TaskRetention/README.md) | The 2026 cohort passed **214 of 228** tasks at least once, up from 206 in 2025. One task passed in 2025 had no recorded success in the 2026 cohort. | [CSV](studies/TaskRetention/evidence/itemfrontier_regressions.csv) · [Evidence ZIP](https://github.com/ArtificialZeng/AI-Benchmark-Audits/raw/refs/heads/main/studies/TaskRetention/TaskRetention-evidence.zip) |
+| [Two systems or four tries with one?](studies/OnePair/README.md) | With four tries per task, splitting attempts between systems changed expected coverage by **−2.47 or +0.62 tasks** on the same 228 tasks. The difference was which tasks informed selection. | [CSV](studies/OnePair/evidence/OnePair/crossselect_summary.csv) · [Offline report](https://github.com/ArtificialZeng/AI-Benchmark-Audits/raw/refs/heads/main/studies/OnePair/evidence/OnePair/OnePair.html) · [Evidence ZIP](https://github.com/ArtificialZeng/AI-Benchmark-Audits/raw/refs/heads/main/studies/OnePair/OnePair-evidence.zip) |
+
 ## Which files reach a benchmark run?
 
 Follow one task from its pinned table to the downloaded bytes, then compare two separate tests of audio integrity and Office file packaging.
@@ -38,4 +51,4 @@ Download the [complete repository](https://github.com/ArtificialZeng/AI-Benchmar
 (cd studies/Byte07 && python3 check.py && python3 second_count.py && python3 replicate/verify_observations.py)
 ~~~
 
-Independent analysis of public data, collected by 21 December 2026 UTC. Source credits and data terms appear in the individual studies. The original providers have not endorsed these interpretations.
+Independent analysis of public data, with source dates in the study notes. Source credits and data terms appear in the individual studies. The original providers have not endorsed these interpretations.

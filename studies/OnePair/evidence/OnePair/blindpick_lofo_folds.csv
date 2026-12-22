@@ -1,0 +1,105 @@
+rule,scheme,fold_id,n_train,n_test,selected_pair_a,selected_pair_a_name,selected_pair_b,selected_pair_b_name,pair_train_union,pair_train_indiv_sum,pair_test_cov,pair_test_fail_items,pair_tied_top_count,pair_tied_top_ids,pair_tied_test_min,pair_tied_test_max,pair_tied_test_mean,selected_single,selected_single_name,single_train_cov,single_test_cov,single_test_fail_items,single_tied_top_count,single_tied_test_min,single_tied_test_max,single_tied_test_mean
+ge_half,LOFO,1,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOFO,4,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,315,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOFO,5,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,315,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOFO,6,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,315,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOFO,7,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOFO,8,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOFO,9,155,10,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),155,296,10,,1,16+23,10,10,10.000000,23,Claude Mythos Preview (early),153,10,,1,10,10,10.000000
+ge_half,LOFO,10,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,315,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOFO,11,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOFO,12,145,20,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),145,276,20,,1,16+23,20,20,20.000000,23,Claude Mythos Preview (early),143,20,,1,20,20,20.000000
+ge_half,LOFO,13,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOFO,14,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOFO,17,161,4,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),161,308,4,,1,16+23,4,4,4.000000,23,Claude Mythos Preview (early),159,4,,1,4,4,4.000000
+ge_half,LOFO,18,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOFO,20,158,7,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),158,302,7,,1,16+23,7,7,7.000000,23,Claude Mythos Preview (early),156,7,,1,7,7,7.000000
+ge_half,LOFO,23,163,2,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),163,312,2,,1,16+23,2,2,2.000000,23,Claude Mythos Preview (early),161,2,,1,2,2,2.000000
+ge_half,LOFO,27,162,3,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),162,310,3,,1,16+23,3,3,3.000000,23,Claude Mythos Preview (early),160,3,,1,3,3,3.000000
+ge_half,LOFO,28,163,2,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),163,312,2,,1,16+23,2,2,2.000000,23,Claude Mythos Preview (early),161,2,,1,2,2,2.000000
+ge_half,LOFO,29,158,7,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),158,303,7,,1,16+23,7,7,7.000000,23,Claude Mythos Preview (early),156,7,,1,7,7,7.000000
+ge_half,LOFO,30,163,2,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),163,312,2,,1,16+23,2,2,2.000000,23,Claude Mythos Preview (early),161,2,,1,2,2,2.000000
+ge_half,LOFO,32,164,1,18,GPT-5.2,23,Claude Mythos Preview (early),164,317,0,97,3,16+23;18+23;20+23,0,1,0.333333,23,Claude Mythos Preview (early),163,0,97,1,0,0,0.000000
+ge_half,LOFO,33,145,20,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),145,276,20,,1,16+23,20,20,20.000000,23,Claude Mythos Preview (early),143,20,,1,20,20,20.000000
+ge_half,LOFO,36,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOFO,38,159,6,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),159,304,6,,1,16+23,6,6,6.000000,23,Claude Mythos Preview (early),157,6,,1,6,6,6.000000
+ge_half,LOFO,39,162,3,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),162,313,3,,1,16+23,3,3,3.000000,23,Claude Mythos Preview (early),160,3,,1,3,3,3.000000
+ge_half,LOFO,40,163,2,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),163,313,2,,1,16+23,2,2,2.000000,23,Claude Mythos Preview (early),161,2,,1,2,2,2.000000
+ge_half,LOFO,43,163,2,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),163,312,2,,1,16+23,2,2,2.000000,23,Claude Mythos Preview (early),161,2,,1,2,2,2.000000
+ge_half,LOFO,44,162,3,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),162,310,3,,1,16+23,3,3,3.000000,23,Claude Mythos Preview (early),160,3,,1,3,3,3.000000
+ge_half,LOFO,46,163,2,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),163,312,2,,1,16+23,2,2,2.000000,23,Claude Mythos Preview (early),161,2,,1,2,2,2.000000
+ge_half,LOFO,47,162,3,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),162,310,3,,1,16+23,3,3,3.000000,23,Claude Mythos Preview (early),160,3,,1,3,3,3.000000
+ge_half,LOFO,48,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOFO,50,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOFO,51,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,315,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOFO,52,161,4,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),161,309,4,,4,6+23;8+23;16+23;22+23,3,4,3.250000,23,Claude Mythos Preview (early),160,3,160,1,3,3,3.000000
+ge_half,LOFO,53,163,2,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),163,312,2,,1,16+23,2,2,2.000000,23,Claude Mythos Preview (early),161,2,,1,2,2,2.000000
+ge_half,LOFO,54,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,315,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOFO,55,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOFO,56,162,3,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),162,310,3,,1,16+23,3,3,3.000000,23,Claude Mythos Preview (early),160,3,,1,3,3,3.000000
+ge_half,LOFO,57,159,6,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),159,304,6,,1,16+23,6,6,6.000000,23,Claude Mythos Preview (early),157,6,,1,6,6,6.000000
+ge_half,LOFO,58,158,7,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),158,302,7,,1,16+23,7,7,7.000000,23,Claude Mythos Preview (early),156,7,,1,7,7,7.000000
+ge_half,LOFO,60,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOFO,62,156,9,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),156,298,9,,1,16+23,9,9,9.000000,23,Claude Mythos Preview (early),154,9,,1,9,9,9.000000
+ge_half,LOFO,63,161,4,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),161,308,4,,1,16+23,4,4,4.000000,23,Claude Mythos Preview (early),159,4,,1,4,4,4.000000
+ge_half,LOFO,66,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOFO,67,163,2,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),163,312,2,,1,16+23,2,2,2.000000,23,Claude Mythos Preview (early),161,2,,1,2,2,2.000000
+ge_half,LOFO,68,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOFO,69,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,315,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOFO,72,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOFO,76,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOFO,77,162,3,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),162,310,3,,1,16+23,3,3,3.000000,23,Claude Mythos Preview (early),160,3,,1,3,3,3.000000
+ge_half,LOFO,78,164,1,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),164,314,1,,1,16+23,1,1,1.000000,23,Claude Mythos Preview (early),162,1,,1,1,1,1.000000
+ge_half,LOFO,79,163,2,16,GPT-5.1-Codex-Max (Inspect),23,Claude Mythos Preview (early),163,312,2,,1,16+23,2,2,2.000000,23,Claude Mythos Preview (early),161,2,,1,2,2,2.000000
+gt_half,LOFO,1,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOFO,4,164,1,20,GPT-5.3-Codex,23,Claude Mythos Preview (early),162,315,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOFO,5,164,1,18,GPT-5.2,23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOFO,6,164,1,20,GPT-5.3-Codex,23,Claude Mythos Preview (early),163,316,0,6,4,6+23;16+23;18+23;20+23,0,0,0.000000,23,Claude Mythos Preview (early),162,0,6,1,0,0,0.000000
+gt_half,LOFO,7,164,1,20,GPT-5.3-Codex,23,Claude Mythos Preview (early),162,315,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOFO,8,164,1,20,GPT-5.3-Codex,23,Claude Mythos Preview (early),162,315,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOFO,9,155,10,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),153,296,10,,5,6+23;16+23;18+23;19+23;20+23,10,10,10.000000,23,Claude Mythos Preview (early),152,10,,1,10,10,10.000000
+gt_half,LOFO,10,164,1,18,GPT-5.2,23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOFO,11,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOFO,12,145,20,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),143,276,20,,5,6+23;16+23;18+23;19+23;20+23,20,20,20.000000,23,Claude Mythos Preview (early),142,20,,1,20,20,20.000000
+gt_half,LOFO,13,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOFO,14,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOFO,17,161,4,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),159,309,4,,5,6+23;16+23;18+23;19+23;20+23,4,4,4.000000,23,Claude Mythos Preview (early),158,4,,1,4,4,4.000000
+gt_half,LOFO,18,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOFO,20,158,7,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),156,302,7,,5,6+23;16+23;18+23;19+23;20+23,7,7,7.000000,23,Claude Mythos Preview (early),155,7,,1,7,7,7.000000
+gt_half,LOFO,23,163,2,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),161,312,2,,5,6+23;16+23;18+23;19+23;20+23,2,2,2.000000,23,Claude Mythos Preview (early),160,2,,1,2,2,2.000000
+gt_half,LOFO,27,162,3,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),160,310,3,,5,6+23;16+23;18+23;19+23;20+23,3,3,3.000000,23,Claude Mythos Preview (early),159,3,,1,3,3,3.000000
+gt_half,LOFO,28,163,2,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),161,312,2,,5,6+23;16+23;18+23;19+23;20+23,2,2,2.000000,23,Claude Mythos Preview (early),160,2,,1,2,2,2.000000
+gt_half,LOFO,29,158,7,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),156,302,7,,5,6+23;16+23;18+23;19+23;20+23,7,7,7.000000,23,Claude Mythos Preview (early),155,7,,1,7,7,7.000000
+gt_half,LOFO,30,163,2,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),161,312,2,,5,6+23;16+23;18+23;19+23;20+23,2,2,2.000000,23,Claude Mythos Preview (early),160,2,,1,2,2,2.000000
+gt_half,LOFO,32,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),163,316,0,97,3,18+23;19+23;20+23,0,0,0.000000,23,Claude Mythos Preview (early),162,0,97,1,0,0,0.000000
+gt_half,LOFO,33,145,20,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),143,276,20,,5,6+23;16+23;18+23;19+23;20+23,20,20,20.000000,23,Claude Mythos Preview (early),142,20,,1,20,20,20.000000
+gt_half,LOFO,36,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOFO,38,159,6,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),157,304,6,,5,6+23;16+23;18+23;19+23;20+23,6,6,6.000000,23,Claude Mythos Preview (early),156,6,,1,6,6,6.000000
+gt_half,LOFO,39,162,3,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),160,313,3,,6,6+23;16+23;18+23;19+22;19+23;20+23,0,3,2.500000,23,Claude Mythos Preview (early),159,3,,1,3,3,3.000000
+gt_half,LOFO,40,163,2,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),161,313,2,,5,6+23;16+23;18+23;19+23;20+23,2,2,2.000000,23,Claude Mythos Preview (early),160,2,,1,2,2,2.000000
+gt_half,LOFO,43,163,2,18,GPT-5.2,23,Claude Mythos Preview (early),161,312,2,,5,6+23;16+23;18+23;19+23;20+23,2,2,2.000000,23,Claude Mythos Preview (early),160,2,,1,2,2,2.000000
+gt_half,LOFO,44,162,3,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),160,310,3,,5,6+23;16+23;18+23;19+23;20+23,3,3,3.000000,23,Claude Mythos Preview (early),159,3,,1,3,3,3.000000
+gt_half,LOFO,46,163,2,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),161,313,2,,5,6+23;16+23;18+23;19+23;20+23,2,2,2.000000,23,Claude Mythos Preview (early),160,2,,1,2,2,2.000000
+gt_half,LOFO,47,162,3,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),160,310,3,,5,6+23;16+23;18+23;19+23;20+23,3,3,3.000000,23,Claude Mythos Preview (early),159,3,,1,3,3,3.000000
+gt_half,LOFO,48,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOFO,50,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOFO,51,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,315,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOFO,52,161,4,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),160,310,3,160,3,6+23;16+23;19+23,3,3,3.000000,23,Claude Mythos Preview (early),159,3,160,1,3,3,3.000000
+gt_half,LOFO,53,163,2,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),161,312,2,,5,6+23;16+23;18+23;19+23;20+23,2,2,2.000000,23,Claude Mythos Preview (early),160,2,,1,2,2,2.000000
+gt_half,LOFO,54,164,1,18,GPT-5.2,23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOFO,55,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOFO,56,162,3,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),160,310,3,,5,6+23;16+23;18+23;19+23;20+23,3,3,3.000000,23,Claude Mythos Preview (early),159,3,,1,3,3,3.000000
+gt_half,LOFO,57,159,6,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),157,304,6,,5,6+23;16+23;18+23;19+23;20+23,6,6,6.000000,23,Claude Mythos Preview (early),156,6,,1,6,6,6.000000
+gt_half,LOFO,58,158,7,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),156,302,7,,5,6+23;16+23;18+23;19+23;20+23,7,7,7.000000,23,Claude Mythos Preview (early),155,7,,1,7,7,7.000000
+gt_half,LOFO,60,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOFO,62,156,9,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),154,299,9,,5,6+23;16+23;18+23;19+23;20+23,9,9,9.000000,23,Claude Mythos Preview (early),153,9,,1,9,9,9.000000
+gt_half,LOFO,63,161,4,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),159,308,4,,5,6+23;16+23;18+23;19+23;20+23,4,4,4.000000,23,Claude Mythos Preview (early),158,4,,1,4,4,4.000000
+gt_half,LOFO,66,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOFO,67,163,2,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),161,312,2,,5,6+23;16+23;18+23;19+23;20+23,2,2,2.000000,23,Claude Mythos Preview (early),160,2,,1,2,2,2.000000
+gt_half,LOFO,68,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOFO,69,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,315,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOFO,72,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOFO,76,164,1,20,GPT-5.3-Codex,23,Claude Mythos Preview (early),162,315,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOFO,77,162,3,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),160,310,3,,5,6+23;16+23;18+23;19+23;20+23,3,3,3.000000,23,Claude Mythos Preview (early),159,3,,1,3,3,3.000000
+gt_half,LOFO,78,164,1,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),162,314,1,,5,6+23;16+23;18+23;19+23;20+23,1,1,1.000000,23,Claude Mythos Preview (early),161,1,,1,1,1,1.000000
+gt_half,LOFO,79,163,2,19,Claude Opus 4.6 (Inspect),23,Claude Mythos Preview (early),161,312,2,,5,6+23;16+23;18+23;19+23;20+23,2,2,2.000000,23,Claude Mythos Preview (early),160,2,,1,2,2,2.000000

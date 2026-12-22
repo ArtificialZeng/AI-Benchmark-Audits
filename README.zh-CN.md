@@ -2,6 +2,19 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## 如何读懂 AI 任务时长评测
+
+**本仓库共 10 个专题** · 六项分析使用同一份 METR Time Horizons 1.1 档案，分别研究同一批系统和任务的不同问题。
+
+| 研究 | 主要发现 | 证据 |
+| --- | --- | --- |
+| [AI 完成任务的时间跨度多久翻一倍？](studies/HorizonPace/README.zh-CN.md) | 按 23 个系统的发布时间拟合，50% 成功率对应的任务时长约 **122 天翻倍**。去掉最早一个系统，2025 年后的加速就变成了减速。 | [CSV](studies/HorizonPace/evidence/HorizonPace/horizonpace_published_trends.csv) · [离线报告](https://github.com/ArtificialZeng/AI-Benchmark-Audits/raw/refs/heads/main/studies/HorizonPace/evidence/HorizonPace/HorizonPace.html) · [证据包 ZIP](https://github.com/ArtificialZeng/AI-Benchmark-Audits/raw/refs/heads/main/studies/HorizonPace/HorizonPace-evidence.zip) |
+| [长任务里有多少人类实测计时？](studies/ClockCoverage/README.zh-CN.md) | 228 道任务中，人类实测参考时间达到 8 小时的只有 **5 道**，其中仅 1 道达到 16 小时。 | [CSV](studies/ClockCoverage/evidence/ClockCoverage/clockcoverage_high_end_items.csv) · [离线报告](https://github.com/ArtificialZeng/AI-Benchmark-Audits/raw/refs/heads/main/studies/ClockCoverage/evidence/ClockCoverage/ClockCoverage.html) · [证据包 ZIP](https://github.com/ArtificialZeng/AI-Benchmark-Audits/raw/refs/heads/main/studies/ClockCoverage/ClockCoverage-evidence.zip) |
+| [七道任务改变了长任务预测](studies/LongHoldout/README.zh-CN.md) | 把参考时长 2 至不足 4 小时的七道任务纳入拟合后，**23 个系统**的预测成功率全部下降，平均下降 21.59 个百分点。 | [CSV](studies/LongHoldout/evidence/LongHoldout/longholdout_fixed_test_summary.csv) · [离线报告](https://github.com/ArtificialZeng/AI-Benchmark-Audits/raw/refs/heads/main/studies/LongHoldout/evidence/LongHoldout/LongHoldout.html) · [证据包 ZIP](https://github.com/ArtificialZeng/AI-Benchmark-Audits/raw/refs/heads/main/studies/LongHoldout/LongHoldout-evidence.zip) |
+| [成功率的增量从哪里来？](studies/NewGround/README.zh-CN.md) | 2025 至 2026 两批系统的平均单次成功率提高 **8.76 个百分点**，其中 0.90 个百分点来自此前没有成功记录的 9 道任务。 | [CSV](studies/NewGround/evidence/NewGround/newground_decomposition.csv) · [离线报告](https://github.com/ArtificialZeng/AI-Benchmark-Audits/raw/refs/heads/main/studies/NewGround/evidence/NewGround/NewGround.html) · [证据包 ZIP](https://github.com/ArtificialZeng/AI-Benchmark-Audits/raw/refs/heads/main/studies/NewGround/NewGround-evidence.zip) |
+| [上一批系统做过的题，下一批都能做吗？](studies/TaskRetention/README.zh-CN.md) | 至少成功一次的任务从 2025 年的 206 道增加到 2026 年的 **214 道**，共 228 道。其中有 1 道题在 2025 年有通过记录，2026 年这一批却无人通过。 | [CSV](studies/TaskRetention/evidence/itemfrontier_regressions.csv) · [证据包 ZIP](https://github.com/ArtificialZeng/AI-Benchmark-Audits/raw/refs/heads/main/studies/TaskRetention/TaskRetention-evidence.zip) |
+| [试四次，换系统还是继续重试？](studies/OnePair/README.zh-CN.md) | 每题共试四次，把尝试分给两个系统，在同一批 228 题上的预期覆盖变化分别为 **−2.47 题和 +0.62 题**。区别在于用哪些任务挑选系统。 | [CSV](studies/OnePair/evidence/OnePair/crossselect_summary.csv) · [离线报告](https://github.com/ArtificialZeng/AI-Benchmark-Audits/raw/refs/heads/main/studies/OnePair/evidence/OnePair/OnePair.html) · [证据包 ZIP](https://github.com/ArtificialZeng/AI-Benchmark-Audits/raw/refs/heads/main/studies/OnePair/OnePair-evidence.zip) |
+
 ## 评测实际拿到了哪些文件？
 
 从任务表追到真实下载内容，再看音轨完整性和 Office 打包方式如何影响复现。
@@ -38,4 +51,4 @@
 (cd studies/Byte07 && python3 check.py && python3 second_count.py && python3 replicate/verify_observations.py)
 ~~~
 
-独立分析使用截至 2026 年 12 月 21 日 UTC 采集的公开数据。署名与数据许可见各专题。结论由本项目负责。
+独立分析使用公开数据，采集日期见各专题。署名与数据许可见各专题。结论由本项目负责。

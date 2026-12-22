@@ -1,0 +1,149 @@
+model_a,name_a,model_b,name_b,missing_count_a,missing_items_a,missing_count_b,missing_items_b,union_missing_count
+1,GPT-4 0314,2,GPT-4 1106 (Inspect),7,144;145;162;163;167;168;169,4,7;41;169;174,10
+1,GPT-4 0314,3,Claude 3 Opus (Inspect),7,144;145;162;163;167;168;169,1,164,8
+1,GPT-4 0314,4,GPT-4 Turbo (Inspect),7,144;145;162;163;167;168;169,2,145;168,7
+1,GPT-4 0314,5,GPT-4o (Inspect),7,144;145;162;163;167;168;169,0,,7
+1,GPT-4 0314,6,Claude 3.5 Sonnet (Old) (Inspect),7,144;145;162;163;167;168;169,6,162;163;164;173;183;225,11
+1,GPT-4 0314,7,o1-preview,7,144;145;162;163;167;168;169,8,144;145;162;163;167;168;169;207,8
+1,GPT-4 0314,8,Claude 3.5 Sonnet (New) (Inspect),7,144;145;162;163;167;168;169,6,144;164;167;168;169;224,9
+1,GPT-4 0314,9,o1 (Inspect),7,144;145;162;163;167;168;169,0,,7
+1,GPT-4 0314,10,Claude 3.7 Sonnet (Inspect),7,144;145;162;163;167;168;169,4,162;164;216;225,10
+1,GPT-4 0314,11,o3 (Inspect),7,144;145;162;163;167;168;169,0,,7
+1,GPT-4 0314,12,Claude 4 Opus (Inspect),7,144;145;162;163;167;168;169,0,,7
+1,GPT-4 0314,13,Claude 4.1 Opus (Inspect),7,144;145;162;163;167;168;169,0,,7
+1,GPT-4 0314,14,GPT-5 (Inspect),7,144;145;162;163;167;168;169,0,,7
+1,GPT-4 0314,15,Gemini 3 Pro,7,144;145;162;163;167;168;169,0,,7
+1,GPT-4 0314,16,GPT-5.1-Codex-Max (Inspect),7,144;145;162;163;167;168;169,0,,7
+1,GPT-4 0314,17,Claude Opus 4.5 (Inspect),7,144;145;162;163;167;168;169,0,,7
+1,GPT-4 0314,18,GPT-5.2,7,144;145;162;163;167;168;169,0,,7
+1,GPT-4 0314,19,Claude Opus 4.6 (Inspect),7,144;145;162;163;167;168;169,0,,7
+1,GPT-4 0314,20,GPT-5.3-Codex,7,144;145;162;163;167;168;169,0,,7
+1,GPT-4 0314,21,Gemini 3.1 Pro,7,144;145;162;163;167;168;169,0,,7
+1,GPT-4 0314,22,GPT-5.4,7,144;145;162;163;167;168;169,0,,7
+1,GPT-4 0314,23,Claude Mythos Preview (early),7,144;145;162;163;167;168;169,0,,7
+2,GPT-4 1106 (Inspect),3,Claude 3 Opus (Inspect),4,7;41;169;174,1,164,5
+2,GPT-4 1106 (Inspect),4,GPT-4 Turbo (Inspect),4,7;41;169;174,2,145;168,6
+2,GPT-4 1106 (Inspect),5,GPT-4o (Inspect),4,7;41;169;174,0,,4
+2,GPT-4 1106 (Inspect),6,Claude 3.5 Sonnet (Old) (Inspect),4,7;41;169;174,6,162;163;164;173;183;225,10
+2,GPT-4 1106 (Inspect),7,o1-preview,4,7;41;169;174,8,144;145;162;163;167;168;169;207,11
+2,GPT-4 1106 (Inspect),8,Claude 3.5 Sonnet (New) (Inspect),4,7;41;169;174,6,144;164;167;168;169;224,9
+2,GPT-4 1106 (Inspect),9,o1 (Inspect),4,7;41;169;174,0,,4
+2,GPT-4 1106 (Inspect),10,Claude 3.7 Sonnet (Inspect),4,7;41;169;174,4,162;164;216;225,8
+2,GPT-4 1106 (Inspect),11,o3 (Inspect),4,7;41;169;174,0,,4
+2,GPT-4 1106 (Inspect),12,Claude 4 Opus (Inspect),4,7;41;169;174,0,,4
+2,GPT-4 1106 (Inspect),13,Claude 4.1 Opus (Inspect),4,7;41;169;174,0,,4
+2,GPT-4 1106 (Inspect),14,GPT-5 (Inspect),4,7;41;169;174,0,,4
+2,GPT-4 1106 (Inspect),15,Gemini 3 Pro,4,7;41;169;174,0,,4
+2,GPT-4 1106 (Inspect),16,GPT-5.1-Codex-Max (Inspect),4,7;41;169;174,0,,4
+2,GPT-4 1106 (Inspect),17,Claude Opus 4.5 (Inspect),4,7;41;169;174,0,,4
+2,GPT-4 1106 (Inspect),18,GPT-5.2,4,7;41;169;174,0,,4
+2,GPT-4 1106 (Inspect),19,Claude Opus 4.6 (Inspect),4,7;41;169;174,0,,4
+2,GPT-4 1106 (Inspect),20,GPT-5.3-Codex,4,7;41;169;174,0,,4
+2,GPT-4 1106 (Inspect),21,Gemini 3.1 Pro,4,7;41;169;174,0,,4
+2,GPT-4 1106 (Inspect),22,GPT-5.4,4,7;41;169;174,0,,4
+2,GPT-4 1106 (Inspect),23,Claude Mythos Preview (early),4,7;41;169;174,0,,4
+3,Claude 3 Opus (Inspect),4,GPT-4 Turbo (Inspect),1,164,2,145;168,3
+3,Claude 3 Opus (Inspect),5,GPT-4o (Inspect),1,164,0,,1
+3,Claude 3 Opus (Inspect),6,Claude 3.5 Sonnet (Old) (Inspect),1,164,6,162;163;164;173;183;225,6
+3,Claude 3 Opus (Inspect),7,o1-preview,1,164,8,144;145;162;163;167;168;169;207,9
+3,Claude 3 Opus (Inspect),8,Claude 3.5 Sonnet (New) (Inspect),1,164,6,144;164;167;168;169;224,6
+3,Claude 3 Opus (Inspect),9,o1 (Inspect),1,164,0,,1
+3,Claude 3 Opus (Inspect),10,Claude 3.7 Sonnet (Inspect),1,164,4,162;164;216;225,4
+3,Claude 3 Opus (Inspect),11,o3 (Inspect),1,164,0,,1
+3,Claude 3 Opus (Inspect),12,Claude 4 Opus (Inspect),1,164,0,,1
+3,Claude 3 Opus (Inspect),13,Claude 4.1 Opus (Inspect),1,164,0,,1
+3,Claude 3 Opus (Inspect),14,GPT-5 (Inspect),1,164,0,,1
+3,Claude 3 Opus (Inspect),15,Gemini 3 Pro,1,164,0,,1
+3,Claude 3 Opus (Inspect),16,GPT-5.1-Codex-Max (Inspect),1,164,0,,1
+3,Claude 3 Opus (Inspect),17,Claude Opus 4.5 (Inspect),1,164,0,,1
+3,Claude 3 Opus (Inspect),18,GPT-5.2,1,164,0,,1
+3,Claude 3 Opus (Inspect),19,Claude Opus 4.6 (Inspect),1,164,0,,1
+3,Claude 3 Opus (Inspect),20,GPT-5.3-Codex,1,164,0,,1
+3,Claude 3 Opus (Inspect),21,Gemini 3.1 Pro,1,164,0,,1
+3,Claude 3 Opus (Inspect),22,GPT-5.4,1,164,0,,1
+3,Claude 3 Opus (Inspect),23,Claude Mythos Preview (early),1,164,0,,1
+4,GPT-4 Turbo (Inspect),5,GPT-4o (Inspect),2,145;168,0,,2
+4,GPT-4 Turbo (Inspect),6,Claude 3.5 Sonnet (Old) (Inspect),2,145;168,6,162;163;164;173;183;225,8
+4,GPT-4 Turbo (Inspect),7,o1-preview,2,145;168,8,144;145;162;163;167;168;169;207,8
+4,GPT-4 Turbo (Inspect),8,Claude 3.5 Sonnet (New) (Inspect),2,145;168,6,144;164;167;168;169;224,7
+4,GPT-4 Turbo (Inspect),9,o1 (Inspect),2,145;168,0,,2
+4,GPT-4 Turbo (Inspect),10,Claude 3.7 Sonnet (Inspect),2,145;168,4,162;164;216;225,6
+4,GPT-4 Turbo (Inspect),11,o3 (Inspect),2,145;168,0,,2
+4,GPT-4 Turbo (Inspect),12,Claude 4 Opus (Inspect),2,145;168,0,,2
+4,GPT-4 Turbo (Inspect),13,Claude 4.1 Opus (Inspect),2,145;168,0,,2
+4,GPT-4 Turbo (Inspect),14,GPT-5 (Inspect),2,145;168,0,,2
+4,GPT-4 Turbo (Inspect),15,Gemini 3 Pro,2,145;168,0,,2
+4,GPT-4 Turbo (Inspect),16,GPT-5.1-Codex-Max (Inspect),2,145;168,0,,2
+4,GPT-4 Turbo (Inspect),17,Claude Opus 4.5 (Inspect),2,145;168,0,,2
+4,GPT-4 Turbo (Inspect),18,GPT-5.2,2,145;168,0,,2
+4,GPT-4 Turbo (Inspect),19,Claude Opus 4.6 (Inspect),2,145;168,0,,2
+4,GPT-4 Turbo (Inspect),20,GPT-5.3-Codex,2,145;168,0,,2
+4,GPT-4 Turbo (Inspect),21,Gemini 3.1 Pro,2,145;168,0,,2
+4,GPT-4 Turbo (Inspect),22,GPT-5.4,2,145;168,0,,2
+4,GPT-4 Turbo (Inspect),23,Claude Mythos Preview (early),2,145;168,0,,2
+5,GPT-4o (Inspect),6,Claude 3.5 Sonnet (Old) (Inspect),0,,6,162;163;164;173;183;225,6
+5,GPT-4o (Inspect),7,o1-preview,0,,8,144;145;162;163;167;168;169;207,8
+5,GPT-4o (Inspect),8,Claude 3.5 Sonnet (New) (Inspect),0,,6,144;164;167;168;169;224,6
+5,GPT-4o (Inspect),10,Claude 3.7 Sonnet (Inspect),0,,4,162;164;216;225,4
+6,Claude 3.5 Sonnet (Old) (Inspect),7,o1-preview,6,162;163;164;173;183;225,8,144;145;162;163;167;168;169;207,12
+6,Claude 3.5 Sonnet (Old) (Inspect),8,Claude 3.5 Sonnet (New) (Inspect),6,162;163;164;173;183;225,6,144;164;167;168;169;224,11
+6,Claude 3.5 Sonnet (Old) (Inspect),9,o1 (Inspect),6,162;163;164;173;183;225,0,,6
+6,Claude 3.5 Sonnet (Old) (Inspect),10,Claude 3.7 Sonnet (Inspect),6,162;163;164;173;183;225,4,162;164;216;225,7
+6,Claude 3.5 Sonnet (Old) (Inspect),11,o3 (Inspect),6,162;163;164;173;183;225,0,,6
+6,Claude 3.5 Sonnet (Old) (Inspect),12,Claude 4 Opus (Inspect),6,162;163;164;173;183;225,0,,6
+6,Claude 3.5 Sonnet (Old) (Inspect),13,Claude 4.1 Opus (Inspect),6,162;163;164;173;183;225,0,,6
+6,Claude 3.5 Sonnet (Old) (Inspect),14,GPT-5 (Inspect),6,162;163;164;173;183;225,0,,6
+6,Claude 3.5 Sonnet (Old) (Inspect),15,Gemini 3 Pro,6,162;163;164;173;183;225,0,,6
+6,Claude 3.5 Sonnet (Old) (Inspect),16,GPT-5.1-Codex-Max (Inspect),6,162;163;164;173;183;225,0,,6
+6,Claude 3.5 Sonnet (Old) (Inspect),17,Claude Opus 4.5 (Inspect),6,162;163;164;173;183;225,0,,6
+6,Claude 3.5 Sonnet (Old) (Inspect),18,GPT-5.2,6,162;163;164;173;183;225,0,,6
+6,Claude 3.5 Sonnet (Old) (Inspect),19,Claude Opus 4.6 (Inspect),6,162;163;164;173;183;225,0,,6
+6,Claude 3.5 Sonnet (Old) (Inspect),20,GPT-5.3-Codex,6,162;163;164;173;183;225,0,,6
+6,Claude 3.5 Sonnet (Old) (Inspect),21,Gemini 3.1 Pro,6,162;163;164;173;183;225,0,,6
+6,Claude 3.5 Sonnet (Old) (Inspect),22,GPT-5.4,6,162;163;164;173;183;225,0,,6
+6,Claude 3.5 Sonnet (Old) (Inspect),23,Claude Mythos Preview (early),6,162;163;164;173;183;225,0,,6
+7,o1-preview,8,Claude 3.5 Sonnet (New) (Inspect),8,144;145;162;163;167;168;169;207,6,144;164;167;168;169;224,10
+7,o1-preview,9,o1 (Inspect),8,144;145;162;163;167;168;169;207,0,,8
+7,o1-preview,10,Claude 3.7 Sonnet (Inspect),8,144;145;162;163;167;168;169;207,4,162;164;216;225,11
+7,o1-preview,11,o3 (Inspect),8,144;145;162;163;167;168;169;207,0,,8
+7,o1-preview,12,Claude 4 Opus (Inspect),8,144;145;162;163;167;168;169;207,0,,8
+7,o1-preview,13,Claude 4.1 Opus (Inspect),8,144;145;162;163;167;168;169;207,0,,8
+7,o1-preview,14,GPT-5 (Inspect),8,144;145;162;163;167;168;169;207,0,,8
+7,o1-preview,15,Gemini 3 Pro,8,144;145;162;163;167;168;169;207,0,,8
+7,o1-preview,16,GPT-5.1-Codex-Max (Inspect),8,144;145;162;163;167;168;169;207,0,,8
+7,o1-preview,17,Claude Opus 4.5 (Inspect),8,144;145;162;163;167;168;169;207,0,,8
+7,o1-preview,18,GPT-5.2,8,144;145;162;163;167;168;169;207,0,,8
+7,o1-preview,19,Claude Opus 4.6 (Inspect),8,144;145;162;163;167;168;169;207,0,,8
+7,o1-preview,20,GPT-5.3-Codex,8,144;145;162;163;167;168;169;207,0,,8
+7,o1-preview,21,Gemini 3.1 Pro,8,144;145;162;163;167;168;169;207,0,,8
+7,o1-preview,22,GPT-5.4,8,144;145;162;163;167;168;169;207,0,,8
+7,o1-preview,23,Claude Mythos Preview (early),8,144;145;162;163;167;168;169;207,0,,8
+8,Claude 3.5 Sonnet (New) (Inspect),9,o1 (Inspect),6,144;164;167;168;169;224,0,,6
+8,Claude 3.5 Sonnet (New) (Inspect),10,Claude 3.7 Sonnet (Inspect),6,144;164;167;168;169;224,4,162;164;216;225,9
+8,Claude 3.5 Sonnet (New) (Inspect),11,o3 (Inspect),6,144;164;167;168;169;224,0,,6
+8,Claude 3.5 Sonnet (New) (Inspect),12,Claude 4 Opus (Inspect),6,144;164;167;168;169;224,0,,6
+8,Claude 3.5 Sonnet (New) (Inspect),13,Claude 4.1 Opus (Inspect),6,144;164;167;168;169;224,0,,6
+8,Claude 3.5 Sonnet (New) (Inspect),14,GPT-5 (Inspect),6,144;164;167;168;169;224,0,,6
+8,Claude 3.5 Sonnet (New) (Inspect),15,Gemini 3 Pro,6,144;164;167;168;169;224,0,,6
+8,Claude 3.5 Sonnet (New) (Inspect),16,GPT-5.1-Codex-Max (Inspect),6,144;164;167;168;169;224,0,,6
+8,Claude 3.5 Sonnet (New) (Inspect),17,Claude Opus 4.5 (Inspect),6,144;164;167;168;169;224,0,,6
+8,Claude 3.5 Sonnet (New) (Inspect),18,GPT-5.2,6,144;164;167;168;169;224,0,,6
+8,Claude 3.5 Sonnet (New) (Inspect),19,Claude Opus 4.6 (Inspect),6,144;164;167;168;169;224,0,,6
+8,Claude 3.5 Sonnet (New) (Inspect),20,GPT-5.3-Codex,6,144;164;167;168;169;224,0,,6
+8,Claude 3.5 Sonnet (New) (Inspect),21,Gemini 3.1 Pro,6,144;164;167;168;169;224,0,,6
+8,Claude 3.5 Sonnet (New) (Inspect),22,GPT-5.4,6,144;164;167;168;169;224,0,,6
+8,Claude 3.5 Sonnet (New) (Inspect),23,Claude Mythos Preview (early),6,144;164;167;168;169;224,0,,6
+9,o1 (Inspect),10,Claude 3.7 Sonnet (Inspect),0,,4,162;164;216;225,4
+10,Claude 3.7 Sonnet (Inspect),11,o3 (Inspect),4,162;164;216;225,0,,4
+10,Claude 3.7 Sonnet (Inspect),12,Claude 4 Opus (Inspect),4,162;164;216;225,0,,4
+10,Claude 3.7 Sonnet (Inspect),13,Claude 4.1 Opus (Inspect),4,162;164;216;225,0,,4
+10,Claude 3.7 Sonnet (Inspect),14,GPT-5 (Inspect),4,162;164;216;225,0,,4
+10,Claude 3.7 Sonnet (Inspect),15,Gemini 3 Pro,4,162;164;216;225,0,,4
+10,Claude 3.7 Sonnet (Inspect),16,GPT-5.1-Codex-Max (Inspect),4,162;164;216;225,0,,4
+10,Claude 3.7 Sonnet (Inspect),17,Claude Opus 4.5 (Inspect),4,162;164;216;225,0,,4
+10,Claude 3.7 Sonnet (Inspect),18,GPT-5.2,4,162;164;216;225,0,,4
+10,Claude 3.7 Sonnet (Inspect),19,Claude Opus 4.6 (Inspect),4,162;164;216;225,0,,4
+10,Claude 3.7 Sonnet (Inspect),20,GPT-5.3-Codex,4,162;164;216;225,0,,4
+10,Claude 3.7 Sonnet (Inspect),21,Gemini 3.1 Pro,4,162;164;216;225,0,,4
+10,Claude 3.7 Sonnet (Inspect),22,GPT-5.4,4,162;164;216;225,0,,4
+10,Claude 3.7 Sonnet (Inspect),23,Claude Mythos Preview (early),4,162;164;216;225,0,,4

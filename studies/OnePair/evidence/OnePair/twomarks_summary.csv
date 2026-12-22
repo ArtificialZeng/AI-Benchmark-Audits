@@ -1,0 +1,5 @@
+experiment,n_pairs,flip_tie_break,flip_tie_conservative_all,flip_tie_any,top_changed_fams
+add2_all_1953,1953,62,62,62,
+add2_excl_71_1891,1891,0,0,0,
+rem2_all_1953,1953,120,120,120,
+rem2_excl_71_220_1830,1830,0,0,0,
