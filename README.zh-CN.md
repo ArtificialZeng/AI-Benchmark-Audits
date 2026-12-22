@@ -8,7 +8,13 @@
 
 ![AI 评测复现](overview.zh-CN.svg)
 
-## 研究结果
+## 多项选择题文本
+
+| 专题 | 主要发现 | 证据 |
+| --- | --- | --- |
+| [MMMLU 选项](studies/ChoiceAudit/README.zh-CN.md) | MMMLU 的 14 份语言文件共 196,588 行，**244 行**的标注答案与另一选项文字完全相同。仅凭重复无法推断分数变化。 | [数据](studies/ChoiceAudit/collisions.csv) |
+
+## GDPval 文件
 
 | 专题 | 主要发现 | 证据 |
 | --- | --- | --- |

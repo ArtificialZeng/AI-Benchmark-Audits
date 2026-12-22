@@ -1,0 +1,15 @@
+file,url,rows,sha256
+mmlu_AR-XY.csv,https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_AR-XY.csv,14042,3c60bb57926cc33dc58d57f70884c8199142944b971659753edfab54b90e51d4
+mmlu_BN-BD.csv,https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_BN-BD.csv,14042,c2054362b43ca2d2a2d4544ee0c64c6eb1fae5d461d0a460c8e40aaefda4bbbf
+mmlu_DE-DE.csv,https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_DE-DE.csv,14042,819cb422a3bcae4fabc302d3a938f1fd17be368770c8cb1d6cd299784a0f80c1
+mmlu_ES-LA.csv,https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_ES-LA.csv,14042,7026c2120f3a4b68641f725818e47f35529f61c094f280c52fa019fadb060071
+mmlu_FR-FR.csv,https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_FR-FR.csv,14042,9e306e122e61513f2f0cdfae7eaceaaebac86e5bfa1ddbe63ec4e8562729ca50
+mmlu_HI-IN.csv,https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_HI-IN.csv,14042,2901b1633e80d66c47ea3fc5d38fcb5c545d00d741b7c7d7705a559227143109
+mmlu_ID-ID.csv,https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_ID-ID.csv,14042,4270643b50bfde7812db5d5c26c273e773d4cbc32868d001195caab0217120e1
+mmlu_IT-IT.csv,https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_IT-IT.csv,14042,42c59e0902f0915b0e172aaa7d2e8f3bbf91f469983e900bba7441082d859996
+mmlu_JA-JP.csv,https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_JA-JP.csv,14042,b2daf62034489b88411af91ad955e8ec513bd7d3129c9eb0319036160bd18032
+mmlu_KO-KR.csv,https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_KO-KR.csv,14042,432e06531c26ca68374ba3fc460e5889e5add58341d179bc19ea6cb46b14aaa5
+mmlu_PT-BR.csv,https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_PT-BR.csv,14042,926107573af1491c0e77df2bd6815c521f2203dd4a4a5b54fad5ea1733ce9c9c
+mmlu_SW-KE.csv,https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_SW-KE.csv,14042,41bd52c6cc68e07afab298a3611e08d4745f18d884fd635b72faab55f769fb53
+mmlu_YO-NG.csv,https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_YO-NG.csv,14042,0193d8dcb83e1f443a7459bc2a1f171e951781256c83611c64468e9ee8407711
+mmlu_ZH-CN.csv,https://huggingface.co/datasets/openai/MMMLU/resolve/325a01dc3e173cac1578df94120499aaca2e2504/test/mmlu_ZH-CN.csv,14042,cb4354776463e0414597a4685588d72eb5cb6a1d79caf3efa0c9e0c2764786f1
