@@ -8,7 +8,13 @@ Follow one task from its pinned table to the downloaded bytes, then compare two 
 
 ![AI benchmark audits](overview.svg)
 
-## Explore the results
+## Multiple-choice text
+
+| Study | Finding | Evidence |
+| --- | --- | --- |
+| [MMMLU choices](studies/ChoiceAudit/README.md) | Across 14 MMMLU language files, the labeled answer text matched another option in **244 of 196,588 rows**. A repeated string alone cannot establish a score change. | [Data](studies/ChoiceAudit/collisions.csv) |
+
+## GDPval files
 
 | Study | Finding | Evidence |
 | --- | --- | --- |
