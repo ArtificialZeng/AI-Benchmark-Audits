@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## Vending-Bench 3
+
+[Does the valuation lead survive a different closing date?](studies/VendingSettlement/README.md) · Astra’s mean stayed ahead of Opus 5.6 across the final 90 days in the reported test. A fixed pairing can still produce just 50% wins. Replication pending.
+
 ## ARC-AGI-3 provider adapters
 
 [Same model and effort](studies/AdapterPairs/README.md) · 26 of 27 pairs above the Standard score cutoff improved on both score and cost. Across all pairs, 55 of 78 did. Replication pending.
