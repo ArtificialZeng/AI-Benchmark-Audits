@@ -1,0 +1,187 @@
+=== 1. DATA INTEGRITY & OFFICIAL BASELINE AUDIT ===
+Transcript bytes: 2110 (expected 2110) -> OK
+Transcript SHA256: 9a2372729d9069b216cae09d6172a64a49c8082e4557be37b8db091229f7ffe8 -> OK
+Domain 1 (Language Models): n=11, rows=1..11
+Domain 2 (Robotics & Reinforcement Learning): n=12, rows=12..23
+Domain 3 (ML Systems & Efficiency): n=6, rows=24..29
+Domain 4 (Generative Models & Vision): n=5, rows=30..34
+Domain 5 (AI for Science): n=6, rows=35..40
+Domain 6 (AI for Engineering): n=3, rows=41..43
+Domain 7 (Interpretability, Theory & Robustness): n=5, rows=44..48
+Human SOTA sum=1389.4, mean=28.9458
+Col 1 (Fable 5.2): wins=34/48, ties=1, sum=1665.3, mean=34.6938
+Col 2 (Opus 5.5): wins=31/48, ties=1, sum=1489.9, mean=31.0396
+Col 3 (GPT-6.2 Astra): wins=28/48, ties=0, sum=1439.5, mean=29.9896
+Col 4 (Gemini 4 Carbon): wins=27/48, ties=2, sum=1379.3, mean=28.7354
+Col 5 (Muse Wonder Full): wins=24/48, ties=1, sum=1296.4, mean=27.0083
+Col 6 (Qwen4-Max): wins=13/48, ties=1, sum=1197.2, mean=24.9417
+Col 7 (Kimi K3.1 Pro): wins=12/48, ties=1, sum=1180.4, mean=24.5917
+Official 7-column union wins: 45/48 (unbeaten rows: [18, 19, 20]) -> OK
+Exact tie cells (score == human, non-win): 7 -> [(2, 1, 2, 'Opus 5.5', '36.5', '36.5'), (10, 1, 4, 'Gemini 4 Carbon', '21.5', '21.5'), (16, 2, 7, 'Kimi K3.1 Pro', '34.3', '34.3'), (33, 4, 1, 'Fable 5.2', '37.7', '37.7'), (33, 4, 6, 'Qwen4-Max', '37.7', '37.7'), (47, 7, 5, 'Muse Wonder Full', '19.7', '19.7'), (48, 7, 4, 'Gemini 4 Carbon', '9.0', '9.0')]
+Margin +0.1 cells (sensitive to +/-0.05): 6 -> [(36, 5, 7, 'Kimi K3.1 Pro', '18.3', '18.4'), (37, 5, 1, 'Fable 5.2', '17.1', '17.2'), (37, 5, 5, 'Muse Wonder Full', '17.1', '17.2'), (39, 5, 3, 'GPT-6.2 Astra', '14.1', '14.2'), (39, 5, 4, 'Gemini 4 Carbon', '14.1', '14.2'), (40, 5, 2, 'Opus 5.5', '3.1', '3.2')]
+Total 2-column pairs: 21; valid cross-vendor pairs (excluding Col 1 + Col 2): 20
+
+=== 2. PRIMARY 7-FOLD LODO CROSS-VENDOR HYPOTHESIS TEST ===
+=== Primary Test (Published Decimals, Strict >) ===
+Fold 1 (Language Models): train_max=33/37 | tied_count=1 | held_out_range=[7, 7]/11 (7-col=11/11) | (1:Fable 5.2 + 3:GPT-6.2 Astra) -> 7/11
+Fold 2 (Robotics & Reinforcement Learning): train_max=32/36 | tied_count=3 | held_out_range=[7, 9]/12 (7-col=9/12) | (1:Fable 5.2 + 4:Gemini 4 Carbon) -> 8/12; (1:Fable 5.2 + 5:Muse Wonder Full) -> 7/12; (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 9/12
+Fold 3 (ML Systems & Efficiency): train_max=35/42 | tied_count=3 | held_out_range=[3, 6]/6 (7-col=6/6) | (1:Fable 5.2 + 4:Gemini 4 Carbon) -> 5/6; (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 6/6; (2:Opus 5.5 + 4:Gemini 4 Carbon) -> 3/6
+Fold 4 (Generative Models & Vision): train_max=38/43 | tied_count=1 | held_out_range=[3, 3]/5 (7-col=5/5) | (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 3/5
+Fold 5 (AI for Science): train_max=35/42 | tied_count=1 | held_out_range=[6, 6]/6 (7-col=6/6) | (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 6/6
+Fold 6 (AI for Engineering): train_max=38/45 | tied_count=1 | held_out_range=[3, 3]/3 (7-col=3/3) | (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 3/3
+Fold 7 (Interpretability, Theory & Robustness): train_max=36/43 | tied_count=1 | held_out_range=[5, 5]/5 (7-col=5/5) | (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 5/5
+SUMMARY [Primary Test (Published Decimals, Strict >)]: worst_tie_sum=34/48, best_tie_sum=39/48
+PRIMARY VERDICT: worst_tie_sum = 34 vs threshold 41 -> REFUTED (< 41)
+BEST-TIE CHECK: best_tie_sum = 39 vs threshold 41 -> ALSO < 41
+
+=== 3. HELD-OUT TASK-BY-TASK PREDICTIONS & COUNTEREXAMPLES ===
+Row  1 (Dom 1, H=48.8): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(1,3):1] | 7-col winners=['1:Fable 5.2=60.7', '2:Opus 5.5=52.4', '3:GPT-6.2 Astra=50.5', '4:Gemini 4 Carbon=52.0', '5:Muse Wonder Full=49.6']
+Row  2 (Dom 1, H=36.5): MISSED_BY_ALL_TIED_OPTIMAL | tied_preds=[(1,3):0] | 7-col winners=['4:Gemini 4 Carbon=38.6', '7:Kimi K3.1 Pro=36.7']
+Row  3 (Dom 1, H=36.3): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(1,3):1] | 7-col winners=['1:Fable 5.2=39.0']
+Row  4 (Dom 1, H=32.3): MISSED_BY_ALL_TIED_OPTIMAL | tied_preds=[(1,3):0] | 7-col winners=['2:Opus 5.5=33.9', '5:Muse Wonder Full=33.2']
+Row  5 (Dom 1, H=31.6): MISSED_BY_ALL_TIED_OPTIMAL | tied_preds=[(1,3):0] | 7-col winners=['2:Opus 5.5=33.2', '5:Muse Wonder Full=36.2', '6:Qwen4-Max=33.2']
+Row  6 (Dom 1, H=28.5): MISSED_BY_ALL_TIED_OPTIMAL | tied_preds=[(1,3):0] | 7-col winners=['2:Opus 5.5=29.1', '4:Gemini 4 Carbon=29.0']
+Row  7 (Dom 1, H=27.2): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(1,3):1] | 7-col winners=['1:Fable 5.2=34.1', '3:GPT-6.2 Astra=27.4']
+Row  8 (Dom 1, H=25.9): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(1,3):1] | 7-col winners=['1:Fable 5.2=30.6', '2:Opus 5.5=33.2', '3:GPT-6.2 Astra=27.1', '6:Qwen4-Max=32.5']
+Row  9 (Dom 1, H=22.8): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(1,3):1] | 7-col winners=['1:Fable 5.2=29.1', '3:GPT-6.2 Astra=28.0', '4:Gemini 4 Carbon=26.4', '5:Muse Wonder Full=29.6']
+Row 10 (Dom 1, H=21.5): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(1,3):1] | 7-col winners=['1:Fable 5.2=22.2', '2:Opus 5.5=22.6', '5:Muse Wonder Full=22.1', '6:Qwen4-Max=23.2']
+Row 11 (Dom 1, H=21.3): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(1,3):1] | 7-col winners=['1:Fable 5.2=52.3', '2:Opus 5.5=27.1', '3:GPT-6.2 Astra=29.8', '4:Gemini 4 Carbon=40.1']
+Row 12 (Dom 2, H=59.2): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(1,4):1, (1,5):1, (2,3):1] | 7-col winners=['1:Fable 5.2=68.7', '2:Opus 5.5=65.7', '4:Gemini 4 Carbon=68.3', '5:Muse Wonder Full=69.4', '6:Qwen4-Max=60.1']
+Row 13 (Dom 2, H=47.5): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(1,4):1, (1,5):1, (2,3):1] | 7-col winners=['1:Fable 5.2=52.8', '2:Opus 5.5=56.5', '3:GPT-6.2 Astra=62.3', '4:Gemini 4 Carbon=60.8', '5:Muse Wonder Full=48.1', '7:Kimi K3.1 Pro=47.9']
+Row 14 (Dom 2, H=38.4): TIE_DEPENDENT (1/3 tied pairs win) | tied_preds=[(1,4):0, (1,5):0, (2,3):1] | 7-col winners=['2:Opus 5.5=41.1', '3:GPT-6.2 Astra=42.8']
+Row 15 (Dom 2, H=37.6): TIE_DEPENDENT (2/3 tied pairs win) | tied_preds=[(1,4):1, (1,5):0, (2,3):1] | 7-col winners=['2:Opus 5.5=41.7', '3:GPT-6.2 Astra=44.5', '4:Gemini 4 Carbon=43.2']
+Row 16 (Dom 2, H=34.3): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(1,4):1, (1,5):1, (2,3):1] | 7-col winners=['1:Fable 5.2=45.8', '2:Opus 5.5=45.8', '4:Gemini 4 Carbon=42.6', '5:Muse Wonder Full=34.9']
+Row 17 (Dom 2, H=24.2): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(1,4):1, (1,5):1, (2,3):1] | 7-col winners=['1:Fable 5.2=36.3', '2:Opus 5.5=40.5', '3:GPT-6.2 Astra=41.5', '4:Gemini 4 Carbon=41.7', '5:Muse Wonder Full=26.1', '6:Qwen4-Max=32.7']
+Row 18 (Dom 2, H=22.8): UNBEATEN_BY_ALL_7_MODELS | tied_preds=[(1,4):0, (1,5):0, (2,3):0] | 7-col winners=[]
+Row 19 (Dom 2, H=20.9): UNBEATEN_BY_ALL_7_MODELS | tied_preds=[(1,4):0, (1,5):0, (2,3):0] | 7-col winners=[]
+Row 20 (Dom 2, H=20.3): UNBEATEN_BY_ALL_7_MODELS | tied_preds=[(1,4):0, (1,5):0, (2,3):0] | 7-col winners=[]
+Row 21 (Dom 2, H=19.1): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(1,4):1, (1,5):1, (2,3):1] | 7-col winners=['1:Fable 5.2=67.2', '2:Opus 5.5=42.1', '3:GPT-6.2 Astra=24.1', '4:Gemini 4 Carbon=36.6', '6:Qwen4-Max=21.8', '7:Kimi K3.1 Pro=28.4']
+Row 22 (Dom 2, H=15.8): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(1,4):1, (1,5):1, (2,3):1] | 7-col winners=['1:Fable 5.2=17.5', '2:Opus 5.5=17.5']
+Row 23 (Dom 2, H=14.7): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(1,4):1, (1,5):1, (2,3):1] | 7-col winners=['3:GPT-6.2 Astra=19.2', '4:Gemini 4 Carbon=16.6', '5:Muse Wonder Full=15.0']
+Row 24 (Dom 3, H=43.3): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(1,4):1, (2,3):1, (2,4):1] | 7-col winners=['1:Fable 5.2=53.9', '2:Opus 5.5=49.4', '3:GPT-6.2 Astra=56.2', '4:Gemini 4 Carbon=55.3', '5:Muse Wonder Full=47.4', '6:Qwen4-Max=48.7', '7:Kimi K3.1 Pro=48.5']
+Row 25 (Dom 3, H=38.0): TIE_DEPENDENT (2/3 tied pairs win) | tied_preds=[(1,4):1, (2,3):1, (2,4):0] | 7-col winners=['1:Fable 5.2=40.9', '3:GPT-6.2 Astra=42.2']
+Row 26 (Dom 3, H=32.6): TIE_DEPENDENT (1/3 tied pairs win) | tied_preds=[(1,4):0, (2,3):1, (2,4):0] | 7-col winners=['3:GPT-6.2 Astra=41.8', '5:Muse Wonder Full=34.3', '7:Kimi K3.1 Pro=35.0']
+Row 27 (Dom 3, H=26.5): TIE_DEPENDENT (2/3 tied pairs win) | tied_preds=[(1,4):1, (2,3):1, (2,4):0] | 7-col winners=['1:Fable 5.2=32.2', '3:GPT-6.2 Astra=34.2', '5:Muse Wonder Full=32.2', '6:Qwen4-Max=29.0']
+Row 28 (Dom 3, H=20.5): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(1,4):1, (2,3):1, (2,4):1] | 7-col winners=['1:Fable 5.2=26.6', '2:Opus 5.5=22.1', '3:GPT-6.2 Astra=21.7', '4:Gemini 4 Carbon=28.5', '6:Qwen4-Max=22.6']
+Row 29 (Dom 3, H=11.4): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(1,4):1, (2,3):1, (2,4):1] | 7-col winners=['1:Fable 5.2=22.2', '2:Opus 5.5=16.4', '3:GPT-6.2 Astra=18.9', '4:Gemini 4 Carbon=18.7', '5:Muse Wonder Full=14.9', '6:Qwen4-Max=13.7', '7:Kimi K3.1 Pro=15.2']
+Row 30 (Dom 4, H=67.6): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(2,3):1] | 7-col winners=['1:Fable 5.2=70.2', '2:Opus 5.5=69.1', '4:Gemini 4 Carbon=68.3', '5:Muse Wonder Full=68.8', '7:Kimi K3.1 Pro=68.9']
+Row 31 (Dom 4, H=58.7): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(2,3):1] | 7-col winners=['3:GPT-6.2 Astra=73.5']
+Row 32 (Dom 4, H=43.4): MISSED_BY_ALL_TIED_OPTIMAL | tied_preds=[(2,3):0] | 7-col winners=['1:Fable 5.2=46.5', '4:Gemini 4 Carbon=43.7', '6:Qwen4-Max=44.1']
+Row 33 (Dom 4, H=37.7): MISSED_BY_ALL_TIED_OPTIMAL | tied_preds=[(2,3):0] | 7-col winners=['4:Gemini 4 Carbon=38.2']
+Row 34 (Dom 4, H=36.5): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(2,3):1] | 7-col winners=['1:Fable 5.2=43.4', '2:Opus 5.5=40.1']
+Row 35 (Dom 5, H=20.6): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(2,3):1] | 7-col winners=['1:Fable 5.2=21.1', '2:Opus 5.5=21.7', '3:GPT-6.2 Astra=23.7', '4:Gemini 4 Carbon=21.7', '5:Muse Wonder Full=20.9']
+Row 36 (Dom 5, H=18.3): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(2,3):1] | 7-col winners=['1:Fable 5.2=20.4', '3:GPT-6.2 Astra=19.6', '4:Gemini 4 Carbon=19.4', '7:Kimi K3.1 Pro=18.4']
+Row 37 (Dom 5, H=17.1): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(2,3):1] | 7-col winners=['1:Fable 5.2=17.2', '3:GPT-6.2 Astra=17.5', '5:Muse Wonder Full=17.2']
+Row 38 (Dom 5, H=16.8): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(2,3):1] | 7-col winners=['1:Fable 5.2=20.3', '2:Opus 5.5=17.3']
+Row 39 (Dom 5, H=14.1): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(2,3):1] | 7-col winners=['3:GPT-6.2 Astra=14.2', '4:Gemini 4 Carbon=14.2', '5:Muse Wonder Full=14.4']
+Row 40 (Dom 5, H=3.1): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(2,3):1] | 7-col winners=['1:Fable 5.2=3.3', '2:Opus 5.5=3.2']
+Row 41 (Dom 6, H=57.5): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(2,3):1] | 7-col winners=['1:Fable 5.2=80.0', '2:Opus 5.5=72.6', '3:GPT-6.2 Astra=74.0', '4:Gemini 4 Carbon=79.6', '5:Muse Wonder Full=70.1', '7:Kimi K3.1 Pro=65.3']
+Row 42 (Dom 6, H=14.7): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(2,3):1] | 7-col winners=['1:Fable 5.2=18.3', '2:Opus 5.5=18.0', '3:GPT-6.2 Astra=17.8', '4:Gemini 4 Carbon=17.9', '5:Muse Wonder Full=17.5', '6:Qwen4-Max=17.7', '7:Kimi K3.1 Pro=16.2']
+Row 43 (Dom 6, H=12.1): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(2,3):1] | 7-col winners=['1:Fable 5.2=18.4', '2:Opus 5.5=14.9', '3:GPT-6.2 Astra=14.5', '4:Gemini 4 Carbon=14.3']
+Row 44 (Dom 7, H=29.3): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(2,3):1] | 7-col winners=['1:Fable 5.2=34.1', '2:Opus 5.5=31.9', '4:Gemini 4 Carbon=34.4', '5:Muse Wonder Full=33.5', '7:Kimi K3.1 Pro=32.6']
+Row 45 (Dom 7, H=27.8): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(2,3):1] | 7-col winners=['1:Fable 5.2=67.8', '2:Opus 5.5=59.5', '3:GPT-6.2 Astra=61.7', '5:Muse Wonder Full=29.8']
+Row 46 (Dom 7, H=25.6): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(2,3):1] | 7-col winners=['1:Fable 5.2=47.8', '2:Opus 5.5=47.6', '3:GPT-6.2 Astra=51.0', '4:Gemini 4 Carbon=32.6', '5:Muse Wonder Full=36.7', '6:Qwen4-Max=27.3']
+Row 47 (Dom 7, H=19.7): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(2,3):1] | 7-col winners=['1:Fable 5.2=29.0', '2:Opus 5.5=26.0', '4:Gemini 4 Carbon=22.2']
+Row 48 (Dom 7, H=9.0): COVERED_BY_ALL_TIED_OPTIMAL | tied_preds=[(2,3):1] | 7-col winners=['1:Fable 5.2=11.3', '2:Opus 5.5=10.7', '3:GPT-6.2 Astra=11.4', '5:Muse Wonder Full=10.2', '7:Kimi K3.1 Pro=9.6']
+Counterexamples vs 45-task 7-col union:
+Missed by ALL training-optimal pairs (6 tasks): [2, 4, 5, 6, 32, 33]
+Missed by SOME tied training-optimal pairs (5 tasks): [14, 15, 25, 26, 27]
+Unbeaten by any of the 7 models (3 tasks): [18, 19, 20]
+
+=== 4. FULL-TABLE 48-ROW PAIR RANKING & 1-TO-7 COLUMN UPPER BOUNDS ===
+Best fixed cross-vendor pair on all 48 rows: 41/48 ((2:Opus 5.5 + 3:GPT-6.2 Astra)); 7-column reference: 45/48
+Full-48 Pair (2:Opus 5.5 + 3:GPT-6.2 Astra): 41/48
+Full-48 Pair (1:Fable 5.2 + 3:GPT-6.2 Astra): 40/48
+Full-48 Pair (1:Fable 5.2 + 4:Gemini 4 Carbon): 40/48
+Full-48 Pair (1:Fable 5.2 + 2:Opus 5.5): 39/48 [EXCLUDED: SAME VENDOR]
+Full-48 Pair (1:Fable 5.2 + 5:Muse Wonder Full): 39/48
+Full-48 Pair (2:Opus 5.5 + 4:Gemini 4 Carbon): 38/48
+Full-48 Pair (2:Opus 5.5 + 5:Muse Wonder Full): 37/48
+Full-48 Pair (3:GPT-6.2 Astra + 4:Gemini 4 Carbon): 37/48
+Full-48 Pair (1:Fable 5.2 + 7:Kimi K3.1 Pro): 36/48
+Full-48 Pair (1:Fable 5.2 + 6:Qwen4-Max): 35/48
+Full-48 Pair (3:GPT-6.2 Astra + 5:Muse Wonder Full): 35/48
+Full-48 Pair (4:Gemini 4 Carbon + 5:Muse Wonder Full): 35/48
+Full-48 Pair (2:Opus 5.5 + 7:Kimi K3.1 Pro): 34/48
+Full-48 Pair (2:Opus 5.5 + 6:Qwen4-Max): 33/48
+Full-48 Pair (3:GPT-6.2 Astra + 6:Qwen4-Max): 32/48
+Full-48 Pair (3:GPT-6.2 Astra + 7:Kimi K3.1 Pro): 31/48
+Full-48 Pair (4:Gemini 4 Carbon + 6:Qwen4-Max): 31/48
+Full-48 Pair (4:Gemini 4 Carbon + 7:Kimi K3.1 Pro): 29/48
+Full-48 Pair (5:Muse Wonder Full + 6:Qwen4-Max): 28/48
+Full-48 Pair (5:Muse Wonder Full + 7:Kimi K3.1 Pro): 27/48
+Full-48 Pair (6:Qwen4-Max + 7:Kimi K3.1 Pro): 21/48
+[Full-48 Nominal] k=1 max coverage: 34/48 (subsets=1: [1])
+[Full-48 Nominal] k=2 max coverage: 41/48 (subsets=1: [2, 3])
+[Full-48 Nominal] k=3 max coverage: 44/48 (subsets=1: [2, 3, 4])
+[Full-48 Nominal] k=4 max coverage: 45/48 (subsets=2: [1, 2, 3, 4], [1, 3, 4, 5])
+[Full-48 Nominal] k=5 max coverage: 45/48 (subsets=5: [1, 2, 3, 4, 5], [1, 2, 3, 4, 6], [1, 2, 3, 4, 7], [1, 3, 4, 5, 6], [1, 3, 4, 5, 7])
+[Full-48 Nominal] k=6 max coverage: 45/48 (subsets=4: [1, 2, 3, 4, 5, 6], [1, 2, 3, 4, 5, 7], [1, 2, 3, 4, 6, 7], [1, 3, 4, 5, 6, 7])
+[Full-48 Nominal] k=7 max coverage: 45/48 (subsets=1: [1, 2, 3, 4, 5, 6, 7])
+
+=== 5. APPENDIX F FALLBACK SENSITIVITY AUDIT ===
+Fallback cell Row 39 Col 1 (Fable 5.2): published=12.5 vs H=14.1 (nominal_win=False)
+Fallback cell Row 39 Col 2 (Opus 5.5): published=12.5 vs H=14.1 (nominal_win=False)
+Fallback cell Row 39 Col 3 (GPT-6.2 Astra): published=14.2 vs H=14.1 (nominal_win=True)
+Fallback cell Row 45 Col 3 (GPT-6.2 Astra): published=61.7 vs H=27.8 (nominal_win=True)
+=== Fallback Cells Treated as Failure (48 Rows) ===
+Fold 1 (Language Models): train_max=32/37 | tied_count=1 | held_out_range=[7, 7]/11 (7-col=11/11) | (1:Fable 5.2 + 3:GPT-6.2 Astra) -> 7/11
+Fold 2 (Robotics & Reinforcement Learning): train_max=32/36 | tied_count=2 | held_out_range=[7, 8]/12 (7-col=9/12) | (1:Fable 5.2 + 4:Gemini 4 Carbon) -> 8/12; (1:Fable 5.2 + 5:Muse Wonder Full) -> 7/12
+Fold 3 (ML Systems & Efficiency): train_max=35/42 | tied_count=2 | held_out_range=[3, 5]/6 (7-col=6/6) | (1:Fable 5.2 + 4:Gemini 4 Carbon) -> 5/6; (2:Opus 5.5 + 4:Gemini 4 Carbon) -> 3/6
+Fold 4 (Generative Models & Vision): train_max=37/43 | tied_count=1 | held_out_range=[3, 3]/5 (7-col=5/5) | (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 3/5
+Fold 5 (AI for Science): train_max=35/42 | tied_count=1 | held_out_range=[5, 5]/6 (7-col=6/6) | (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 5/6
+Fold 6 (AI for Engineering): train_max=37/45 | tied_count=2 | held_out_range=[3, 3]/3 (7-col=3/3) | (1:Fable 5.2 + 4:Gemini 4 Carbon) -> 3/3; (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 3/3
+Fold 7 (Interpretability, Theory & Robustness): train_max=35/43 | tied_count=2 | held_out_range=[5, 5]/5 (7-col=5/5) | (1:Fable 5.2 + 4:Gemini 4 Carbon) -> 5/5; (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 5/5
+SUMMARY [Fallback Cells Treated as Failure (48 Rows)]: worst_tie_sum=33/48, best_tie_sum=36/48
+Full-48 (fallback=fail): best cross-vendor pair=40/48, 7-col union=45/48
+[Full-48 Fallback=Fail] k=1 max coverage: 34/48 (subsets=1: [1])
+[Full-48 Fallback=Fail] k=2 max coverage: 40/48 (subsets=2: [1, 4], [2, 3])
+[Full-48 Fallback=Fail] k=3 max coverage: 44/48 (subsets=1: [2, 3, 4])
+[Full-48 Fallback=Fail] k=4 max coverage: 45/48 (subsets=2: [1, 2, 3, 4], [1, 3, 4, 5])
+[Full-48 Fallback=Fail] k=5 max coverage: 45/48 (subsets=5: [1, 2, 3, 4, 5], [1, 2, 3, 4, 6], [1, 2, 3, 4, 7], [1, 3, 4, 5, 6], [1, 3, 4, 5, 7])
+[Full-48 Fallback=Fail] k=6 max coverage: 45/48 (subsets=4: [1, 2, 3, 4, 5, 6], [1, 2, 3, 4, 5, 7], [1, 2, 3, 4, 6, 7], [1, 3, 4, 5, 6, 7])
+[Full-48 Fallback=Fail] k=7 max coverage: 45/48 (subsets=1: [1, 2, 3, 4, 5, 6, 7])
+=== Fallback Rows 39 & 45 Dropped (46 Rows) ===
+Fold 1 (Language Models): train_max=31/35 | tied_count=1 | held_out_range=[7, 7]/11 (7-col=11/11) | (1:Fable 5.2 + 3:GPT-6.2 Astra) -> 7/11
+Fold 2 (Robotics & Reinforcement Learning): train_max=30/34 | tied_count=3 | held_out_range=[7, 9]/12 (7-col=9/12) | (1:Fable 5.2 + 4:Gemini 4 Carbon) -> 8/12; (1:Fable 5.2 + 5:Muse Wonder Full) -> 7/12; (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 9/12
+Fold 3 (ML Systems & Efficiency): train_max=33/40 | tied_count=3 | held_out_range=[3, 6]/6 (7-col=6/6) | (1:Fable 5.2 + 4:Gemini 4 Carbon) -> 5/6; (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 6/6; (2:Opus 5.5 + 4:Gemini 4 Carbon) -> 3/6
+Fold 4 (Generative Models & Vision): train_max=36/41 | tied_count=1 | held_out_range=[3, 3]/5 (7-col=5/5) | (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 3/5
+Fold 5 (AI for Science): train_max=34/41 | tied_count=1 | held_out_range=[5, 5]/5 (7-col=5/5) | (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 5/5
+Fold 6 (AI for Engineering): train_max=36/43 | tied_count=1 | held_out_range=[3, 3]/3 (7-col=3/3) | (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 3/3
+Fold 7 (Interpretability, Theory & Robustness): train_max=35/42 | tied_count=1 | held_out_range=[4, 4]/4 (7-col=4/4) | (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 4/4
+SUMMARY [Fallback Rows 39 & 45 Dropped (46 Rows)]: worst_tie_sum=32/46, best_tie_sum=37/46
+Full-46 (rows 39,45 dropped): best cross-vendor pair=39/46, 7-col union=43/46
+[Full-46 Drop-Rows] k=1 max coverage: 33/46 (subsets=1: [1])
+[Full-46 Drop-Rows] k=2 max coverage: 39/46 (subsets=1: [2, 3])
+[Full-46 Drop-Rows] k=3 max coverage: 42/46 (subsets=1: [2, 3, 4])
+[Full-46 Drop-Rows] k=4 max coverage: 43/46 (subsets=2: [1, 2, 3, 4], [1, 3, 4, 5])
+[Full-46 Drop-Rows] k=5 max coverage: 43/46 (subsets=5: [1, 2, 3, 4, 5], [1, 2, 3, 4, 6], [1, 2, 3, 4, 7], [1, 3, 4, 5, 6], [1, 3, 4, 5, 7])
+[Full-46 Drop-Rows] k=6 max coverage: 43/46 (subsets=4: [1, 2, 3, 4, 5, 6], [1, 2, 3, 4, 5, 7], [1, 2, 3, 4, 6, 7], [1, 3, 4, 5, 6, 7])
+[Full-46 Drop-Rows] k=7 max coverage: 43/46 (subsets=1: [1, 2, 3, 4, 5, 6, 7])
+
+=== 6. ROUNDING PERTURBATION (+/- 0.05 PER CELL) GUARANTEED-WIN AUDIT ===
+Full-48 guaranteed strict wins (margin >= 0.2): 7-col=45/48, best fixed cross-vendor pair=39/48 ((1:Fable 5.2 + 3:GPT-6.2 Astra), (2:Opus 5.5 + 3:GPT-6.2 Astra))
+[6A] Fixed nominal-selected pairs evaluated on +/-0.05 guaranteed held-out wins:
+Fold 1: fixed nominal tied (train=33) -> guar_range=[7, 7]/11 | (1:Fable 5.2 + 3:GPT-6.2 Astra) -> 7/11
+Fold 2: fixed nominal tied (train=32) -> guar_range=[7, 9]/12 | (1:Fable 5.2 + 4:Gemini 4 Carbon) -> 8/12; (1:Fable 5.2 + 5:Muse Wonder Full) -> 7/12; (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 9/12
+Fold 3: fixed nominal tied (train=35) -> guar_range=[3, 6]/6 | (1:Fable 5.2 + 4:Gemini 4 Carbon) -> 5/6; (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 6/6; (2:Opus 5.5 + 4:Gemini 4 Carbon) -> 3/6
+Fold 4: fixed nominal tied (train=38) -> guar_range=[3, 3]/5 | (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 3/5
+Fold 5: fixed nominal tied (train=35) -> guar_range=[4, 4]/6 | (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 4/6
+Fold 6: fixed nominal tied (train=38) -> guar_range=[3, 3]/3 | (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 3/3
+Fold 7: fixed nominal tied (train=36) -> guar_range=[5, 5]/5 | (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 5/5
+SUMMARY [6A Fixed Nominal Pairs under +/-0.05]: worst_tie_sum=32/48, best_tie_sum=37/48
+[6B-1] Re-selecting pairs on guaranteed training wins (cell-wise margin >= 0.2):
+=== Re-selected on Guaranteed Wins (Margin >= 0.2) ===
+Fold 1 (Language Models): train_max=32/37 | tied_count=1 | held_out_range=[7, 7]/11 (7-col=11/11) | (1:Fable 5.2 + 3:GPT-6.2 Astra) -> 7/11
+Fold 2 (Robotics & Reinforcement Learning): train_max=31/36 | tied_count=1 | held_out_range=[7, 7]/12 (7-col=9/12) | (1:Fable 5.2 + 5:Muse Wonder Full) -> 7/12
+Fold 3 (ML Systems & Efficiency): train_max=33/42 | tied_count=4 | held_out_range=[3, 6]/6 (7-col=6/6) | (1:Fable 5.2 + 3:GPT-6.2 Astra) -> 6/6; (1:Fable 5.2 + 4:Gemini 4 Carbon) -> 5/6; (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 6/6; (2:Opus 5.5 + 4:Gemini 4 Carbon) -> 3/6
+Fold 4 (Generative Models & Vision): train_max=36/43 | tied_count=1 | held_out_range=[3, 3]/5 (7-col=5/5) | (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 3/5
+Fold 5 (AI for Science): train_max=35/42 | tied_count=1 | held_out_range=[4, 4]/6 (7-col=6/6) | (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 4/6
+Fold 6 (AI for Engineering): train_max=36/45 | tied_count=2 | held_out_range=[3, 3]/3 (7-col=3/3) | (1:Fable 5.2 + 3:GPT-6.2 Astra) -> 3/3; (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 3/3
+Fold 7 (Interpretability, Theory & Robustness): train_max=34/43 | tied_count=2 | held_out_range=[5, 5]/5 (7-col=5/5) | (1:Fable 5.2 + 3:GPT-6.2 Astra) -> 5/5; (2:Opus 5.5 + 3:GPT-6.2 Astra) -> 5/5
+SUMMARY [Re-selected on Guaranteed Wins (Margin >= 0.2)]: worst_tie_sum=32/48, best_tie_sum=35/48
+[6B-2] Exhaustive adversarial enumeration over all realizable matrices in [X - 0.05, X + 0.05]:
+Enumerated all 8192 realizable 48x7 win matrices across [X - 0.05, X + 0.05]:
+Re-selected LODO worst_tie_sum guaranteed=32/48 (range [32, 39])
+Re-selected LODO best_tie_sum  guaranteed=33/48 (range [33, 39])
+Re-selected Full-48 best pair  guaranteed=39/48

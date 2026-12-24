@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## FantasticML
+
+[Can two models retain 41 of 45 research wins in held-out fields?](studies/FantasticMLHoldout/README.md) · The best pair in hindsight covered 41 tasks. Selection on six other fields gave 34–39 across the seven holdouts.
+
 ## Vending-Bench 3
 
 [Does the valuation lead survive a different closing date?](studies/VendingSettlement/README.md) · Astra’s mean stayed ahead of Opus 5.6 across the final 90 days in the reported test. A fixed pairing can still produce just 50% wins. Replication pending.
