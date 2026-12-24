@@ -1,0 +1,91 @@
+=== 1. FROZEN TRANSCRIPT & DATA INTEGRITY AUDIT ===
+Transcript ASCII bytes : 2258 (expected 2258) -> MATCH
+Transcript SHA256      : 639ca9b181a07905a4e848e1af9d16ee9034738ddc105987600aa20fa7ff55c3
+Total papers           : 30
+Total primary ckpts    : 1603
+Matrix cells (30x8=240): OK=201, X=38, PR=1, 0<=M<=R<=100 violations=0
+
+--- Table 2 System-Level Macro Summary Reconciliation ---
+Astra | Fin=30/30 (PR=0, X= 0) | 30-Study Macro R= 80.67%, M=18.70% | Submitted Macro R= 80.67%, M=18.70%
+Sol | Fin=30/30 (PR=0, X= 0) | 30-Study Macro R= 71.98%, M=15.51% | Submitted Macro R= 71.98%, M=15.51%
+Opus | Fin=29/30 (PR=0, X= 1) | 30-Study Macro R= 62.39%, M= 7.88% | Submitted Macro R= 64.54%, M= 8.16%
+Neon | Fin=30/30 (PR=0, X= 0) | 30-Study Macro R= 58.68%, M= 4.82% | Submitted Macro R= 58.68%, M= 4.82%
+MMax | Fin= 8/30 (PR=0, X=22) | 30-Study Macro R=  8.29%, M= 0.75% | Submitted Macro R= 31.09%, M= 2.81%
+Kimi | Fin=30/30 (PR=0, X= 0) | 30-Study Macro R= 31.50%, M= 2.12% | Submitted Macro R= 31.50%, M= 2.12%
+GLM | Fin=29/30 (PR=1, X=0) | 29-Study Macro R= 12.15%, M= 0.48% | 30-Study R bounds=[12.54%, 12.62%]
+DS | Fin=15/30 (PR=0, X=15) | 30-Study Macro R=  5.53%, M= 0.03% | Submitted Macro R= 11.05%, M= 0.06%
+
+Paper 024 GLM PR [23.8, 26.3] can tie/exceed max R (Astra 91.8)? False
+
+=== 2. PER-PAPER SELECTION TABLE (ALL 8 SYSTEMS, PESSIMISTIC MIN-M TIE-BREAK) ===
+PID JNL  CKP | Astra(R:M) | Chosen   Sel(R:M) | R-Ties | dR     dM | OracleM(Sys)  dM_Ora | LOO_dM | Missing(X/PR)
+
+001 AER  117 | 70.2:11.5 | Astra   70.2:11.5 | Astra | +0.0   +0.0 | 11.5(Astra)   +0.0 | +1.0000 | DS:X
+002 RES   33 | 80.1:13.1 | Astra   80.1:13.1 | Astra | +0.0   +0.0 | 19.6(Sol  )   +6.5 | +1.0000 | -
+003 AER   44 | 59.1:18.2 | Astra   59.1:18.2 | Astra | +0.0   +0.0 | 18.2(Astra)   +0.0 | +1.0000 | -
+004 RES   50 | 71.1:13.7 | Astra   71.1:13.7 | Astra | +0.0   +0.0 | 13.7(Astra)   +0.0 | +1.0000 | Opus:X,MMax:X
+005 RES   49 | 79.6:18.5 | Astra   79.6:18.5 | Astra | +0.0   +0.0 | 21.9(Sol  )   +3.4 | +1.0000 | MMax:X,DS:X
+006 AER   67 | 81.9: 7.6 | Astra   81.9: 7.6 | Astra | +0.0   +0.0 | 7.6(Astra)   +0.0 | +1.0000 | MMax:X,DS:X
+007 AER   60 | 62.2:13.8 | Sol     64.1:17.8 | Sol | +1.9   +4.0 | 17.8(Sol  )   +4.0 | +0.8621 | MMax:X
+008 AER   69 | 69.3:14.2 | Astra   69.3:14.2 | Astra | +0.0   +0.0 | 14.2(Astra)   +0.0 | +1.0000 | MMax:X,DS:X
+009 AER   52 | 70.2: 5.7 | Astra   70.2: 5.7 | Astra | +0.0   +0.0 | 7.1(Sol  )   +1.4 | +1.0000 | -
+010 ECMA  25 | 88.5:14.6 | Sol     97.8:29.9 | Sol | +9.3  +15.3 | 29.9(Sol  )  +15.3 | +0.4724 | MMax:X
+011 ECMA  47 | 81.0:13.6 | Astra   81.0:13.6 | Astra | +0.0   +0.0 | 24.2(Sol  )  +10.6 | +1.0000 | MMax:X,DS:X
+012 ECMA  44 | 74.0: 6.7 | Astra   74.0: 6.7 | Astra | +0.0   +0.0 | 10.0(Sol  )   +3.3 | +1.0000 | MMax:X,DS:X
+013 ECMA  57 | 86.9:10.5 | Astra   86.9:10.5 | Astra | +0.0   +0.0 | 10.5(Astra)   +0.0 | +1.0000 | MMax:X
+014 QJE   44 | 59.0: 8.2 | Astra   59.0: 8.2 | Astra | +0.0   +0.0 | 8.2(Astra)   +0.0 | +1.0000 | MMax:X,DS:X
+015 QJE   55 | 93.1:12.8 | Astra   93.1:12.8 | Astra | +0.0   +0.0 | 22.6(Sol  )   +9.8 | +1.0000 | -
+016 QJE   46 | 95.3:13.3 | Astra   95.3:13.3 | Astra | +0.0   +0.0 | 18.5(Sol  )   +5.2 | +1.0000 | MMax:X,DS:X
+017 QJE   45 | 91.2:18.0 | Sol     96.9:30.8 | Sol | +5.7  +12.8 | 30.8(Sol  )  +12.8 | +0.5586 | DS:X
+018 QJE   42 | 94.2:17.0 | Astra   94.2:17.0 | Astra | +0.0   +0.0 | 17.0(Astra)   +0.0 | +1.0000 | MMax:X
+019 QJE   55 | 98.6:11.2 | Astra   98.6:11.2 | Astra | +0.0   +0.0 | 24.8(Sol  )  +13.6 | +1.0000 | MMax:X
+020 RES   43 | 95.0:52.1 | Astra   95.0:52.1 | Astra | +0.0   +0.0 | 52.1(Astra)   +0.0 | +1.0000 | MMax:X,DS:X
+021 RES   55 | 97.8:39.4 | Astra   97.8:39.4 | Astra | +0.0   +0.0 | 41.1(Sol  )   +1.7 | +1.0000 | MMax:X,DS:X
+022 RES   52 | 91.2:17.4 | Astra   91.2:17.4 | Astra | +0.0   +0.0 | 17.4(Astra)   +0.0 | +1.0000 | MMax:X
+023 RES   56 | 72.8: 9.0 | Sol     85.3:11.5 | Sol | +12.5   +2.5 | 11.5(Sol  )   +2.5 | +0.9138 | -
+024 RES   59 | 91.8:40.1 | Astra   91.8:40.1 | Astra | +0.0   +0.0 | 40.1(Astra)   +0.0 | +1.0000 | MMax:X,GLM:PR
+025 RES   73 | 77.5:11.3 | Sol     79.5: 5.7 | Sol | +2.0   -5.6 | 11.3(Astra)   +0.0 | +1.1931 | MMax:X,DS:X
+026 RES   49 | 89.0:38.3 | Astra   89.0:38.3 | Astra | +0.0   +0.0 | 38.3(Astra)   +0.0 | +1.0000 | MMax:X,DS:X
+027 RES   57 | 75.6: 8.5 | Astra   75.6: 8.5 | Astra | +0.0   +0.0 | 14.5(Sol  )   +6.0 | +1.0000 | MMax:X
+028 JPE   55 | 73.2:32.8 | Astra   73.2:32.8 | Astra | +0.0   +0.0 | 32.8(Astra)   +0.0 | +1.0000 | MMax:X,DS:X
+029 JPE   37 | 75.5:42.8 | Astra   75.5:42.8 | Astra | +0.0   +0.0 | 42.8(Astra)   +0.0 | +1.0000 | MMax:X,DS:X
+030 JPE   66 | 75.1:27.0 | Astra   75.1:27.0 | Astra | +0.0   +0.0 | 27.0(Astra)   +0.0 | +1.0000 | -
+
+=== 3. PRIMARY PRE-FROZEN HYPOTHESIS TEST & DECOMPOSITION ===
+Mean Astra R vs Selected R : 80.6667% vs 81.7133% (mean dR = +1.0467 pp, sum = +31.4 pp)
+Mean Astra M vs Selected M : 18.6967% vs 19.6633% (mean dM = +0.966667 pp = 29/30 pp, sum = +29.0 pp)
+Exact R-ties across 30 pprs: 0
+dM Gain/Loss distribution  : +4 positive (gross +34.6 pp), 25 zero (0.0 pp), -1 negative (-5.6 pp)
+Oracle M upper bound       : 21.9000% (mean Oracle dM = +3.203333 pp, sum = +96.1 pp)
+Oracle M gain captured     : 29.0 / 96.1 = 30.18%
+LOO 29-paper mean dM range : min = +0.472414 pp (drop 010 ECMA), max = +1.193103 pp (drop 025 RES)
+All 31 checks strictly > 0 : True -> PRE-FROZEN HYPOTHESIS PASSES (NOT REFUTED)
+Concentration check        : Top-2 papers (010, 017) contribute +28.1 / +29.0 pp (96.90% of net gain); remaining 28 mean = +0.032143 pp; dropping Top-3 (010, 017, 007) leaves -0.114815 pp
+Checkpoint-weighted mean dM: +0.579975 pp (across 1,603 primary checkpoints)
+
+--- Journal Breakdown ---
+AER  (n= 6, ckpts=409) | Astra_M=11.83% | Sel_M=12.50% | dR=+0.32 | dM=+0.6667 (sum= +4.0) | Oracle_dM=+0.9000 (sum= +5.4) | Capture= 74.07% | Switches=1
+RES  (n=11, ckpts=576) | Astra_M=23.76% | Sel_M=23.48% | dR=+1.32 | dM=-0.2818 (sum= -3.1) | Oracle_dM=+1.8273 (sum=+20.1) | Capture=-15.42% | Switches=2
+ECMA (n= 4, ckpts=173) | Astra_M=11.35% | Sel_M=15.18% | dR=+2.33 | dM=+3.8250 (sum=+15.3) | Oracle_dM=+7.3000 (sum=+29.2) | Capture= 52.40% | Switches=1
+QJE  (n= 6, ckpts=287) | Astra_M=13.42% | Sel_M=15.55% | dR=+0.95 | dM=+2.1333 (sum=+12.8) | Oracle_dM=+6.9000 (sum=+41.4) | Capture= 30.92% | Switches=1
+JPE  (n= 3, ckpts=158) | Astra_M=34.20% | Sel_M=34.20% | dR=+0.00 | dM=+0.0000 (sum= +0.0) | Oracle_dM=+0.0000 (sum= +0.0) | Capture=   N/A | Switches=0
+
+=== 4. THREE SPECIFIED DIAGNOSTICS ===
+[Diagnostic 1: Top-4 Systems (Astra, Sol, Opus, Neon)] Mean dM = +0.966667 pp (sum=+29.0), Min LOO = +0.472414 pp, Oracle Capture = 30.18%
+[Diagnostic 2: Drop All Papers with Any X or PR] Surviving papers = 6 (002,003,009,015,023,030)
+6-paper Mean dM = +0.416667 pp (sum=+2.5), Oracle dM = +3.366667 pp (Capture=12.38%)
+6-paper LOO means: drop 002:+0.5000, drop 003:+0.5000, drop 009:+0.5000, drop 015:+0.5000, drop 023:+0.0000, drop 030:+0.5000
+[Diagnostic 3: +-0.05 pp Display-Rounding Perturbation (0<=M<=R<=100, Shared Astra, Re-selection)]
+PR interval treatment invariant ([23.80,26.30] vs [23.75,26.35]): True
+30-paper Full-Sample Mean dM bounds : [+0.950000 pp, +0.983333 pp] (sum [+28.50, +29.50] pp)
+Worst-case 29-paper LOO Mean dM     : +0.458621 pp (drop 010, sum=+13.30 pp)
+Best-case  29-paper LOO Mean dM     : +1.206897 pp (drop 025, sum=+35.00 pp)
+Active multi-contender / non-zero papers under +-0.05 pp & exact extremal realizations (other 23 papers: Astra unique max-R, shared dM=0.00):
+Paper 007 (AER): contenders=Sol | dM=[+3.90, +4.10] | min: Sol R=64.15:M=17.75 vs Astra R=62.15:M=13.85 | max: Sol R=64.15:M=17.85 vs Astra R=62.15:M=13.75
+Paper 010 (ECMA): contenders=Sol | dM=[+15.20, +15.40] | min: Sol R=97.85:M=29.85 vs Astra R=88.45:M=14.65 | max: Sol R=97.85:M=29.95 vs Astra R=88.45:M=14.55
+Paper 011 (ECMA): contenders=Astra,Sol | dM=[+0.00, +0.00] | min: Astra strict R=81.05 > 80.85 | max: Astra strict R=81.05 > 80.85 | Boundary tie R=80.95 (Astra M<=13.65 < Sol M>=24.15) -> min-M picks Astra (dM=0.00)
+Paper 017 (QJE): contenders=Sol | dM=[+12.70, +12.90] | min: Sol R=96.95:M=30.75 vs Astra R=91.15:M=18.05 | max: Sol R=96.95:M=30.85 vs Astra R=91.15:M=17.95
+Paper 019 (QJE): contenders=Astra,Sol | dM=[+0.00, +0.00] | min: Astra strict R=98.65 > 98.45 | max: Astra strict R=98.65 > 98.45 | Boundary tie R=98.55 (Astra M<=11.25 < Sol M>=24.75) -> min-M picks Astra (dM=0.00)
+Paper 023 (RES): contenders=Sol | dM=[+2.40, +2.60] | min: Sol R=85.35:M=11.45 vs Astra R=72.75:M=9.05 | max: Sol R=85.35:M=11.55 vs Astra R=72.75:M=8.95
+Paper 025 (RES): contenders=Sol | dM=[-5.70, -5.50] | min: Sol R=79.55:M=5.65 vs Astra R=77.45:M=11.35 | max: Sol R=79.55:M=5.75 vs Astra R=77.45:M=11.25
+[Supplementary Beyond-Rounding Stress Scan] delta=+-0.30 pp -> min Mean30=+0.053333, min LOO=-0.451724 (021 Opus tie/flip); delta=+-0.50 pp -> min Mean30=-0.200000, min LOO=-0.700000 (006 Sol + 021 Opus)
