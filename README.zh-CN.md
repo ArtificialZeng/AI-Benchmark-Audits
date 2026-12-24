@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## FrontierEcon
+
+[按严谨性选稿，为什么几乎全部净增益都来自两篇论文？](studies/FrontierEconSelection/README.zh-CN.md) · 30 篇论文的严格评分平均提高 0.97 个百分点，两篇贡献 96.9% 的净增益。源码校验有差异，待复核。
+
 ## FantasticML
 
 [转到未见领域，两款模型能保住 45 项胜出中的 41 项吗？](studies/FantasticMLHoldout/README.zh-CN.md) · 看完全表再选能覆盖 41 项。每次用其他六个领域选模型，七轮留出合计覆盖 34 至 39 项。

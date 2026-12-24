@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## FrontierEcon
+
+[Two papers account for nearly all the gain from selecting by rigor](studies/FrontierEconSelection/README.md) · The reported strict score rises by 0.97 percentage points across 30 papers. Two papers supply 96.9% of the net gain. The source digest differs.
+
 ## FantasticML
 
 [Can two models retain 41 of 45 research wins in held-out fields?](studies/FantasticMLHoldout/README.md) · The best pair in hindsight covered 41 tasks. Selection on six other fields gave 34–39 across the seven holdouts.
