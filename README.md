@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## ARC-AGI-3 provider adapters
+
+[Same model and effort](studies/AdapterPairs/README.md) · 26 of 27 pairs above the Standard score cutoff improved on both score and cost. Across all pairs, 55 of 78 did. Replication pending.
+
 ## ForecastBench across two releases
 
 [ForecastBench across two releases](studies/ForecastRoster/README.md) · Only new entries exceeded the December superforecaster median. A returning team crossed it with a different entry. Replication pending.
@@ -12,7 +16,7 @@
 
 ## How to read AI time horizons
 
-**12 studies in this collection** · Six analyses share the METR Time Horizons 1.1 archive. They ask separate questions about the same systems and tasks.
+**13 studies in this collection** · Six analyses share the METR Time Horizons 1.1 archive. They ask separate questions about the same systems and tasks.
 
 | Study | Finding | Evidence |
 | --- | --- | --- |

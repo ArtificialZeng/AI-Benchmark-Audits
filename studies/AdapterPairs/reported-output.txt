@@ -1,0 +1,114 @@
+=== 1. INPUT INTEGRITY & LABEL AUDIT ===
+UTF-8 byte length : 13304 (expected 13304)
+SHA256 digest     : 2c68158cd2a144c82af1e80025b36862e1f8d2cacf0be777f5ccc8087eba63ac
+Integrity match   : True
+Total data rows   : 189 (display=True: 189)
+Duplicate IDs     : 0 | Duplicate (score,cost): 0
+Shared exact score: {'1': 6} | Shared exact cost: {'10000': 3}
+Standard entries  : 105 | Adapter entries: 84
+Naming exceptions : 10
+row  72: thinky-inkling-2-small-xhigh                  [prefix_slug_thinky->Thinking_Machines]
+row  73: thinky-inkling-2-small-xhigh-provider-adapter [prefix_slug_thinky->Thinking_Machines]
+row  78: meta-muse-spark-open-xhigh                    [prefix_slug_meta->Meta_AI]
+row  79: meta-muse-spark-open-xhigh-provider-adapter   [prefix_slug_meta->Meta_AI]
+row 183: anthropic-opus-4-8-high                       [omits_claude_token]
+row 185: anthropic-opus-4-7-high                       [omits_claude_token]
+row 186: gpt-5-4-high                                  [missing_provider_prefix->OpenAI]
+row 187: xai-grok-4-20-beta-0309-reasoning             [non_standard_tier_suffix:reasoning]
+row 188: google-gemini-3-1-pro-preview                 [non_standard_tier_suffix:preview]
+row 189: anthropic-opus-4-6-max-effort                 [omits_claude_token,non_standard_tier_suffix:effort]
+=== 2. PAIRING & MISSINGNESS AUDIT ===
+Complete exact-tier pairs             : 78
+Unpaired Standard (total / >=0.5)     : 27 / 0
+Highest unpaired Standard             : anthropic-claude-opus-5-high (score=0.30156538387155934, cost=20657.36924)
+Unpaired Provider Adapter (one-sided) : 6
+row  33: google-gemini-4-neon-xhigh-provider-adapter   score=0.9832698074933772 cost=7189.121817
+row  34: google-gemini-4-neon-high-provider-adapter    score=0.9740739621807138 cost=7015.742895
+row  35: google-gemini-4-neon-medium-provider-adapter  score=0.9431370744447376 cost=9170.439417
+row  36: google-gemini-4-neon-low-provider-adapter     score=0.9006292967506553 cost=10183.949499
+row  57: google-gemini-4-carbon-high-provider-adapter  score=0.968534347820933 cost=4350.030428
+row  80: google-gemini-4-argon-high-provider-adapter   score=0.9730432688837198 cost=4625.84128
+=== 3. PRIMARY HYPOTHESIS TEST (STANDARD SCORE >= 0.5) ===
+Distinct providers in primary sample  : 3 ['Anthropic', 'Google', 'OpenAI']
+
+1. anthropic-claude-opus-5-6-max | Anthropic | s=0.814168->a=1.000000 (ds=+0.185832) | sc=  9104.568->ac=  7696.779 (dc=  -1407.789, k_i=1.182906) | WIN
+
+2. anthropic-claude-opus-5-6-xhigh | Anthropic | s=0.865639->a=1.000000 (ds=+0.134361) | sc= 12008.189->ac=  7612.661 (dc=  -4395.529, k_i=1.577397) | WIN
+
+3. anthropic-claude-opus-5-6-high | Anthropic | s=0.808103->a=0.986868 (ds=+0.178765) | sc= 12190.119->ac=  7636.128 (dc=  -4553.991, k_i=1.596374) | WIN
+
+4. anthropic-claude-opus-5-6-medium | Anthropic | s=0.793121->a=0.978094 (ds=+0.184972) | sc= 12181.873->ac=  7838.996 (dc=  -4342.877, k_i=1.554009) | WIN
+
+5. anthropic-claude-opus-5-6-low | Anthropic | s=0.766385->a=0.991312 (ds=+0.224928) | sc= 15108.565->ac=  8683.969 (dc=  -6424.596, k_i=1.739822) | WIN
+
+6. anthropic-claude-sonnet-5-6-max | Anthropic | s=0.637250->a=0.907178 (ds=+0.269928) | sc=  5448.823->ac=  5403.651 (dc=    -45.172, k_i=1.008359) | WIN
+
+7. anthropic-claude-sonnet-5-6-xhigh | Anthropic | s=0.706972->a=0.927573 (ds=+0.220601) | sc=  7231.418->ac=  5823.276 (dc=  -1408.142, k_i=1.241813) | WIN
+
+8. anthropic-claude-sonnet-5-6-high | Anthropic | s=0.638684->a=0.858863 (ds=+0.220179) | sc=  8174.979->ac=  6562.189 (dc=  -1612.790, k_i=1.245770) | WIN
+
+9. openai-gpt-6-3-astra-max | OpenAI | s=0.829581->a=1.000000 (ds=+0.170419) | sc= 22137.868->ac= 12994.460 (dc=  -9143.408, k_i=1.703639) | WIN
+
+10. openai-gpt-6-3-astra-xhigh | OpenAI | s=0.734044->a=1.000000 (ds=+0.265956) | sc= 32541.768->ac= 12862.642 (dc= -19679.126, k_i=2.529944) | WIN
+
+11. openai-gpt-6-3-astra-high | OpenAI | s=0.706759->a=1.000000 (ds=+0.293241) | sc= 29788.174->ac= 13461.281 (dc= -16326.893, k_i=2.212878) | WIN
+
+12. openai-gpt-6-3-astra-medium | OpenAI | s=0.613780->a=0.987523 (ds=+0.373743) | sc= 33314.236->ac= 16232.111 (dc= -17082.124, k_i=2.052366) | WIN
+
+13. openai-gpt-6-2-astra-max | OpenAI | s=0.703061->a=0.998041 (ds=+0.294980) | sc= 29505.917->ac= 12978.126 (dc= -16527.791, k_i=2.273511) | WIN
+
+14. openai-gpt-6-2-astra-xhigh | OpenAI | s=0.565133->a=1.000000 (ds=+0.434867) | sc= 35382.148->ac= 13357.552 (dc= -22024.596, k_i=2.648850) | WIN
+
+15. openai-gpt-6-2-astra-high | OpenAI | s=0.579969->a=0.997975 (ds=+0.418007) | sc= 37525.414->ac= 14019.118 (dc= -23506.296, k_i=2.676731) | WIN
+
+16. openai-gpt-6-2-sol-max | OpenAI | s=0.549267->a=0.982088 (ds=+0.432821) | sc=  6597.556->ac=  4565.145 (dc=  -2032.412, k_i=1.445202) | WIN
+
+17. google-gemini-4-carbon-medium | Google | s=0.638551->a=0.990861 (ds=+0.352310) | sc=  7179.739->ac=  4559.505 (dc=  -2620.234, k_i=1.574675) | WIN
+
+18. google-gemini-4-carbon-low | Google | s=0.651244->a=0.976756 (ds=+0.325513) | sc=  7244.278->ac=  4350.874 (dc=  -2893.405, k_i=1.665017) | WIN
+
+19. anthropic-claude-fable-5-2-max | Anthropic | s=0.656632->a=0.949029 (ds=+0.292398) | sc= 17140.981->ac= 17875.843 (dc=   +734.862, k_i=0.958891) | FAIL
+
+20. anthropic-claude-fable-5-2-xhigh | Anthropic | s=0.811674->a=0.972650 (ds=+0.160977) | sc= 21948.827->ac= 18251.684 (dc=  -3697.143, k_i=1.202565) | WIN
+
+21. anthropic-claude-fable-5-2-high | Anthropic | s=0.792632->a=0.977224 (ds=+0.184591) | sc= 25173.937->ac= 18624.910 (dc=  -6549.026, k_i=1.351627) | WIN
+
+22. anthropic-claude-fable-5-2-medium | Anthropic | s=0.733179->a=0.967880 (ds=+0.234701) | sc= 29034.483->ac= 21662.290 (dc=  -7372.192, k_i=1.340324) | WIN
+
+23. anthropic-claude-fable-5-2-low | Anthropic | s=0.520000->a=0.923113 (ds=+0.403113) | sc= 34906.927->ac= 27377.330 (dc=  -7529.597, k_i=1.275030) | WIN
+
+24. openai-gpt-6-1-sol-max | OpenAI | s=0.527290->a=0.961774 (ds=+0.434484) | sc=  7632.480->ac=  3816.796 (dc=  -3815.684, k_i=1.999709) | WIN
+
+25. openai-gpt-6-astra-max | OpenAI | s=0.627475->a=0.985507 (ds=+0.358032) | sc= 27045.652->ac= 17331.953 (dc=  -9713.699, k_i=1.560450) | WIN
+
+26. openai-gpt-6-astra-xhigh | OpenAI | s=0.593430->a=0.984416 (ds=+0.390986) | sc= 37317.388->ac= 18147.191 (dc= -19170.197, k_i=2.056373) | WIN
+
+27. openai-gpt-6-astra-high | OpenAI | s=0.548191->a=0.999457 (ds=+0.451267) | sc= 40704.723->ac= 18816.631 (dc= -21888.091, k_i=2.163231) | WIN
+Full sample strict win-win            : 26/27 = 0.962963 (>=0.75: True)
+Leave-one-out (drop Anthropic)        : 14/14 = 1.000000 (>=0.75: True)
+Leave-one-out (drop Google   )        : 24/25 = 0.960000 (>=0.75: True)
+Leave-one-out (drop OpenAI   )        : 14/15 = 0.933333 (>=0.75: True)
+Weakest leave-one-provider-out        : drop OpenAI -> 14/15 = 0.933333
+Primary hypothesis verdict            : SUPPORTED
+=== 4. COUNTEREXAMPLES & SECONDARY ROBUSTNESS CHECKS ===
+Primary counterexamples               : 1 -> anthropic-claude-fable-5-2-max (ds=+0.292398, dc=+734.862368)
+All-pairs score non-improvements      : 0/78
+All-pairs cost increases              : 23/78 (max dc: anthropic-claude-sonnet-5-5-high +4756.904 USD, ratio=1.866905)
+Missing-adapter lower bound (std>=0.5): 26/27 = 0.962963 (worst LOPO drop OpenAI: 14/15 = 0.933333)
+Bidirectional stress (+6 adapter-only): full=26/33 (0.787879), drop_Anthropic=14/20 (0.700000), drop_Google=24/25 (0.960000), drop_OpenAI=14/21 (0.666667)
+Equal-weight per model (9 models >=0.5): 44/45 = 0.977778 (strict all-tiers/model: 8/9 = 0.888889)
+Equal-weight LOPO (drop Anthropic)  : 1 = 1.000000 (6 models)
+Equal-weight LOPO (drop Google   )  : 39/40 = 0.975000 (8 models)
+Equal-weight LOPO (drop OpenAI   )  : 19/20 = 0.950000 (4 models)
+Equal-weight per model (all 22 models): 851/1320 = 0.644697
+Threshold >=0                         : full=55/78 (0.705128), unp_std=27 (lb=55/105), provs=8, drop_Anthropic=42/58(0.7241), drop_DeepSeek=54/72(0.7500), drop_Google=51/71(0.7183), drop_Inception=54/77(0.7013), drop_Meta AI=54/77(0.7013), drop_OpenAI=21/40(0.5250), drop_Thinking Machines=54/77(0.7013), drop_xAI=55/74(0.7432) -> REFUTED
+Threshold >=0.25                      : full=38/39 (0.974359), unp_std=1 (lb=38/40), provs=3, drop_Anthropic=25/25(1.0000), drop_Google=34/35(0.9714), drop_OpenAI=17/18(0.9444) -> SUPPORTED
+Threshold >=0.5                       : full=26/27 (0.962963), unp_std=0 (lb=26/27), provs=3, drop_Anthropic=14/14(1.0000), drop_Google=24/25(0.9600), drop_OpenAI=14/15(0.9333) -> SUPPORTED
+Threshold >=0.75                      : full=8/8 (1.000000), unp_std=0 (lb=8/8), provs=2, drop_Anthropic=1/1(1.0000), drop_OpenAI=7/7(1.0000) -> UNDETERMINED(<3_providers)
+Best-Std-score tier/model (s>=0.5)    : 9/9 = 1.000000 (all 22 models: 14/22 = 0.636364)
+Top-nominal-effort tier/model (9 mod) : 8/9 = 0.888889
+=== 5. UNIFORM ADAPTER COST MULTIPLIER TIPPING POINT ===
+Primary conclusion first fails at k*  : 685900853/570365121 (~ 1.202564511304)
+Triggering pair                     : anthropic-claude-fable-5-2-xhigh (s_cost=21948.827296, a_cost=18251.683872)
+Counts at k*                        : full=23/27 (0.851852), failed_LOPO=['drop_OpenAI=11/15(0.733333)']
+Full-sample-only (>=21/27) fails at k : 4363365901/3422166268 (~ 1.275030363604) via anthropic-claude-fable-5-2-low (full=20/27 = 0.740741)

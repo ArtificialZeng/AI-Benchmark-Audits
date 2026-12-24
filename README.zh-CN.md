@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## ARC-AGI-3 厂商适配器
+
+[同模型同档位比较](studies/AdapterPairs/README.zh-CN.md) · 标准分至少 0.50 的 27 对中 26 对提分且省钱，全部样本则为 78 对中 55 对。待复现。
+
 ## 两期 ForecastBench 对照
 
 [两期 ForecastBench 对照](studies/ForecastRoster/README.zh-CN.md) · 超过十二月超级预测员中位数的都是新增条目。其中有七月已经参赛的团队。待复现。
@@ -12,7 +16,7 @@
 
 ## 如何读懂 AI 任务时长评测
 
-**本仓库共 12 个专题** · 六项分析使用同一份 METR Time Horizons 1.1 档案，分别研究同一批系统和任务的不同问题。
+**本仓库共 13 个专题** · 六项分析使用同一份 METR Time Horizons 1.1 档案，分别研究同一批系统和任务的不同问题。
 
 | 研究 | 主要发现 | 证据 |
 | --- | --- | --- |
