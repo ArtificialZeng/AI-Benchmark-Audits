@@ -1,0 +1,89 @@
+HL01 EXACT RATIONAL MINIMAX AUDIT LOG
+
+1. INPUT PRECISION & HALF-ULP INTERVALS (v4 Table 2, 7 models)
+Gemini3-pro | RF=40.42(+-0.005) CF=48.2(+-0.050) RE=18.99(+-0.005) CE=48.93(+-0.005) | dF=[7.725, 7.835] dE=[29.930, 29.950]
+GPT-5.2-High | RF=33.35(+-0.005) CF=43.3(+-0.050) RE=14.44(+-0.005) CE=52.48(+-0.005) | dF=[9.895, 10.005] dE=[38.030, 38.050]
+Claude-Opus4.5 | RF=30.00(+-0.005) CF=38.8(+-0.050) RE=14.20(+-0.005) CE=48.16(+-0.005) | dF=[8.745, 8.855] dE=[33.950, 33.970]
+Grok-4.1-fast-reasoning | RF=19.94(+-0.005) CF=29.0(+-0.050) RE=8.25(+-0.005) CE=43.07(+-0.005) | dF=[9.005, 9.115] dE=[34.810, 34.830]
+Claude-Opus4.6 | RF=38.95(+-0.005) CF=46.8(+-0.050) RE=20.03(+-0.005) CE=50.16(+-0.005) | dF=[7.795, 7.905] dE=[30.120, 30.140]
+Deepseek-V3.2 | RF=24.90(+-0.005) CF=36.4(+-0.050) RE=7.87(+-0.005) CE=47.45(+-0.005) | dF=[11.445, 11.555] dE=[39.570, 39.590]
+Qwen3-Max-Thinking | RF=30.00(+-0.005) CF=38.2(+-0.050) RE=14.2(+-0.050) CE=48.48(+-0.005) | dF=[8.145, 8.255] dE=[34.225, 34.335]
+
+2. MAIN CONDITIONAL HYPOTHESIS TEST (4 accuracy cols, display half-ULP)
+Optimal common proportion p_opt : [3940/14763 (0.26688342), 3940/14763 (0.26688342)]
+Global minimax residual R_star  : 70151/79800 (0.87908521)
+Excess over 0.5 pp threshold    : 30251/79800 (0.37908521)
+Verdict                         : SUPPORTED (> 0.5 pp)
+Dual active certificate         : down=Deepseek-V3.2 (w=185/399), up=Qwen3-Max-Thinking (w=214/399), bound=70151/79800 (0.87908521)
+
+3. FEASIBLE PROPORTION INTERVAL CERTIFICATE AT TOLERANCE = 0.5 PP
+Gemini3-pro              : [289/1198 (0.24123539), 1667/5986 (0.27848313)]
+GPT-5.2-High             : [1879/7610 (0.24691196), 2101/7606 (0.27622929)]
+Claude-Opus4.5           : [1649/6794 (0.24271416), 1871/6790 (0.27555228)]
+Grok-4.1-fast-reasoning  : [21/86 (0.24418605), 1923/6962 (0.27621373)]
+Claude-Opus4.6           : [1459/6028 (0.24203716), 1681/6024 (0.27905046)]
+Deepseek-V3.2            : [2189/7918 (0.27645870), 2411/7914 (0.30464999)]
+Qwen3-Max-Thinking       : [1529/6867 (0.22265909), 1751/6845 (0.25580716)]
+Intersection check: max(p_min)=2189/7918 (0.27645870) > min(p_max)=1751/6845 (0.25580716) -> EMPTY
+
+4. ALL PAIRWISE CONTRADICTIONS STRICTLY EXCEEDING 0.5 PP (MAIN TEST)
+Pair 1: (GPT-5.2-High, Deepseek-V3.2) -> R_pair=195777/388100 (0.50444988) at p=2145/7762 (0.27634630)
+Pair 2: (Claude-Opus4.5, Deepseek-V3.2) -> R_pair=379883/735400 (0.51656649) at p=1015/3677 (0.27604025)
+Pair 3: (Grok-4.1-fast-reasoning, Deepseek-V3.2) -> R_pair=23461/46500 (0.50453763) at p=257/930 (0.27634409)
+Pair 4: (Deepseek-V3.2, Qwen3-Max-Thinking) -> R_pair=70151/79800 (0.87908521) at p=3940/14763 (0.26688342)
+
+5. OPTIMAL ROUNDING WITNESS CONSTRUCTION AT p_star = 3940/14763
+Gemini3-pro | RF=40.415 (8083/200) CF=48.250 (193/4) RE=18.995 (3799/200) CE=48.925 (1957/40) | res=451219/2952600 (0.152821)
+GPT-5.2-High | RF=33.345 (6669/200) CF=43.350 (867/20) RE=14.445 (2889/200) CE=52.475 (2099/40) | res=426877/2952600 (0.144577)
+Claude-Opus4.5 | RF=29.995 (5999/200) CF=38.850 (777/20) RE=14.205 (2841/200) CE=48.155 (9631/200) | res=86761/421800 (0.205692)
+Grok-4.1-fast-reasoning | RF=19.935 (3987/200) CF=29.050 (581/20) RE=8.255 (1651/200) CE=43.065 (8613/200) | res=517331/2952600 (0.175212)
+Claude-Opus4.6 | RF=38.945 (7789/200) CF=46.850 (937/20) RE=20.035 (4007/200) CE=50.155 (10031/200) | res=131419/984200 (0.133529)
+Deepseek-V3.2 | RF=24.905 (4981/200) CF=36.350 (727/20) RE=7.865 (1573/200) CE=47.455 (9491/200) | res=70151/79800 (0.879085)
+Qwen3-Max-Thinking | RF=29.995 (5999/200) CF=38.250 (153/4) RE=14.250 (57/4) CE=48.475 (1939/40) | res=70151/79800 (0.879085)
+
+6. LEAVE-ONE-OUT ROBUSTNESS (DROP EACH MODEL ONE BY ONE)
+Drop Gemini3-pro | R_star=70151/79800 (0.879085) | p_opt=[3940/14763, 3940/14763] (0.266883) | active=(Deepseek-V3.2 w=185/399 vs Qwen3-Max-Thinking w=214/399) | SUPPORTED (> 0.5 pp)
+Drop GPT-5.2-High | R_star=70151/79800 (0.879085) | p_opt=[3940/14763, 3940/14763] (0.266883) | active=(Deepseek-V3.2 w=185/399 vs Qwen3-Max-Thinking w=214/399) | SUPPORTED (> 0.5 pp)
+Drop Claude-Opus4.5 | R_star=70151/79800 (0.879085) | p_opt=[3940/14763, 3940/14763] (0.266883) | active=(Deepseek-V3.2 w=185/399 vs Qwen3-Max-Thinking w=214/399) | SUPPORTED (> 0.5 pp)
+Drop Grok-4.1-fast-reasoning | R_star=70151/79800 (0.879085) | p_opt=[3940/14763, 3940/14763] (0.266883) | active=(Deepseek-V3.2 w=185/399 vs Qwen3-Max-Thinking w=214/399) | SUPPORTED (> 0.5 pp)
+Drop Claude-Opus4.6 | R_star=70151/79800 (0.879085) | p_opt=[3940/14763, 3940/14763] (0.266883) | active=(Deepseek-V3.2 w=185/399 vs Qwen3-Max-Thinking w=214/399) | SUPPORTED (> 0.5 pp)
+Drop Deepseek-V3.2 | R_star=196429/578200 (0.339725) | p_opt=[726/2891, 726/2891] (0.251124) | active=(GPT-5.2-High w=1369/2891 vs Qwen3-Max-Thinking w=1522/2891) | REFUTED / NOT SUPPORTED (<= 0.5 pp)
+Gemini3-pro | RF=40.425 (1617/40) CF=48.150 (963/20) RE=18.985 (3797/200) CE=48.935 (9787/200) | res=23571/115640 (0.203831)
+GPT-5.2-High | RF=33.355 (6671/200) CF=43.250 (173/4) RE=14.435 (2887/200) CE=52.485 (10497/200) | res=196429/578200 (0.339725)
+Claude-Opus4.5 | RF=30.005 (6001/200) CF=38.750 (155/4) RE=14.195 (2839/200) CE=48.165 (9633/200) | res=24783/115640 (0.214312)
+Grok-4.1-fast-reasoning | RF=19.945 (3989/200) CF=28.950 (579/20) RE=8.245 (1649/200) CE=43.075 (1723/40) | res=5975/23128 (0.258345)
+Claude-Opus4.6 | RF=38.955 (7791/200) CF=46.750 (187/4) RE=20.025 (801/40) CE=50.165 (10033/200) | res=130741/578200 (0.226117)
+Qwen3-Max-Thinking | RF=29.995 (5999/200) CF=38.250 (153/4) RE=14.250 (57/4) CE=48.475 (1939/40) | res=196429/578200 (0.339725)
+Drop Qwen3-Max-Thinking | R_star=379883/735400 (0.516566) | p_opt=[1015/3677, 1015/3677] (0.276040) | active=(Deepseek-V3.2 w=3395/7354 vs Claude-Opus4.5 w=3959/7354) | SUPPORTED (> 0.5 pp)
+Gemini3-pro | RF=40.415 (8083/200) CF=48.250 (193/4) RE=18.995 (3799/200) CE=48.925 (1957/40) | res=313931/735400 (0.426885)
+GPT-5.2-High | RF=33.345 (6669/200) CF=43.350 (867/20) RE=14.445 (2889/200) CE=52.475 (2099/40) | res=362413/735400 (0.492811)
+Claude-Opus4.5 | RF=29.995 (5999/200) CF=38.850 (777/20) RE=14.205 (2841/200) CE=48.155 (9631/200) | res=379883/735400 (0.516566)
+Grok-4.1-fast-reasoning | RF=19.935 (3987/200) CF=29.050 (581/20) RE=8.255 (1651/200) CE=43.065 (8613/200) | res=363259/735400 (0.493961)
+Claude-Opus4.6 | RF=38.945 (7789/200) CF=46.850 (937/20) RE=20.035 (4007/200) CE=50.155 (10031/200) | res=301023/735400 (0.409332)
+Deepseek-V3.2 | RF=24.905 (4981/200) CF=36.350 (727/20) RE=7.865 (1573/200) CE=47.455 (9491/200) | res=379883/735400 (0.516566)
+
+7. SECONDARY CONTROLS
+Control A (4 cols +-0.05): R_star=15077/18465 (0.816518), p=985/3693 (0.266721) -> SUPPORTED (> 0.5 pp)
+Control B (printed deltas, half-ULP +-0.005): R_star=115327/123100 (0.936856), p=985/3693 (0.266721) -> SUPPORTED (> 0.5 pp)
+Control B (printed deltas, exact +-0): R_star=17416/18465 (0.943190), p=985/3693 (0.266721) -> SUPPORTED (> 0.5 pp)
+Control B (printed deltas, uniform +-0.05): R_star=10831/12310 (0.879854), p=985/3693 (0.266721) -> SUPPORTED (> 0.5 pp)
+Control C (prose 6 paired, half-ULP +-0.005): R_star=8217/25280 (0.325040), p=167/632 (0.264241) -> REFUTED / NOT SUPPORTED (<= 0.5 pp)
+Control C (prose 6 paired, exact +-0): R_star=10471/31600 (0.331361), p=167/632 (0.264241) -> REFUTED / NOT SUPPORTED (<= 0.5 pp)
+Control C (prose 6 paired, uniform +-0.05): R_star=16947/63200 (0.268149), p=167/632 (0.264241) -> REFUTED / NOT SUPPORTED (<= 0.5 pp)
+Control C sensitivity (7 models w/ Table 2 34.28, +-0.005): R_star=8217/25280 (0.325040), p=167/632 (0.264241) -> REFUTED / NOT SUPPORTED (<= 0.5 pp)
+
+8. BODY-TEXT (SECTION 5.2) VS TABLE 2 DISCREPANCY AUDIT
+Gemini3-pro | Full: prose=7.58 vs table=7.78 (diff=-0.20 pp) | Edited: prose=29.94 vs table=29.94 (diff=+0.00 pp)
+GPT-5.2-High | Full: prose=9.95 vs table=9.95 (diff=+0.00 pp) | Edited: prose=38.04 vs table=38.04 (diff=+0.00 pp)
+Claude-Opus4.5 | Full: prose=8.68 vs table=8.80 (diff=-0.12 pp) | Edited: prose=32.94 vs table=33.96 (diff=-1.02 pp)
+Grok-4.1-fast-reasoning | Full: prose=9.26 vs table=9.06 (diff=+0.20 pp) | Edited: prose=34.82 vs table=34.82 (diff=+0.00 pp)
+Claude-Opus4.6 | Full: prose=7.75 vs table=7.85 (diff=-0.10 pp) | Edited: prose=30.13 vs table=30.13 (diff=+0.00 pp)
+Deepseek-V3.2 | Full: prose=10.79 vs table=11.50 (diff=-0.71 pp) | Edited: prose=39.58 vs table=39.58 (diff=+0.00 pp)
+Qwen3-Max-Thinking | Full: prose=8.92 vs table=8.20 (diff=+0.72 pp) | Edited: OMITTED in prose (table=34.28)
+
+9. ILLUSTRATIVE 5-ROLLOUT (AVG5) UNEDITED RESAMPLING SD BENCHMARK
+N_full=1500 (N_unedit=1100) -> single-model unedited shift SD: 0.5594 pp (var=0.16) to 0.6992 pp (max var=0.25)
+N_full=1811 (N_unedit=1328) -> single-model unedited shift SD: 0.5091 pp (var=0.16) to 0.6363 pp (max var=0.25)
+N_full=2158 (N_unedit=1582) -> single-model unedited shift SD: 0.4663 pp (var=0.16) to 0.5828 pp (max var=0.25)
+
+ALL SELF-CHECKS PASSED.
