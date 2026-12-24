@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## Vending-Bench 3
+
+[换个结算日，领先还能保持吗？](studies/VendingSettlement/README.zh-CN.md) · 报告显示，Astra 在最后 90 日均保持均值领先，但一种固定配对下的胜率仅为五成。待独立复算。
+
 ## ARC-AGI-3 厂商适配器
 
 [同模型同档位比较](studies/AdapterPairs/README.zh-CN.md) · 标准分至少 0.50 的 27 对中 26 对提分且省钱，全部样本则为 78 对中 55 对。待复现。
