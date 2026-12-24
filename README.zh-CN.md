@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## FantasticML
+
+[转到未见领域，两款模型能保住 45 项胜出中的 41 项吗？](studies/FantasticMLHoldout/README.zh-CN.md) · 看完全表再选能覆盖 41 项。每次用其他六个领域选模型，七轮留出合计覆盖 34 至 39 项。
+
 ## Vending-Bench 3
 
 [换个结算日，领先还能保持吗？](studies/VendingSettlement/README.zh-CN.md) · 报告显示，Astra 在最后 90 日均保持均值领先，但一种固定配对下的胜率仅为五成。待独立复算。
