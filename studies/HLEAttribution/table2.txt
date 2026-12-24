@@ -1,0 +1,10 @@
+BEGIN HL01
+model raw_full corrected_full printed_full_delta raw_edited corrected_edited printed_edited_delta
+Gemini3-pro 40.42 48.2 7.78 18.99 48.93 29.94
+GPT-5.2-High 33.35 43.3 9.95 14.44 52.48 38.04
+Claude-Opus4.5 30.00 38.8 8.80 14.20 48.16 33.96
+Grok-4.1-fast-reasoning 19.94 29.0 9.06 8.25 43.07 34.82
+Claude-Opus4.6 38.95 46.8 7.85 20.03 50.16 30.13
+Deepseek-V3.2 24.90 36.4 11.50 7.87 47.45 39.58
+Qwen3-Max-Thinking 30.00 38.2 8.20 14.2 48.48 34.28
+END HL01
