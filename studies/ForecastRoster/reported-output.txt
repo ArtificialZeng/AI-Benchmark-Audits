@@ -1,0 +1,69 @@
+=== FB01 OFFLINE AUDIT LOG ===
+Attribution: Source CSVs from Karger et al., ForecastBench datasets, CC BY-SA 4.0.
+Input bytes: 43556 (expected 43556, match=True)
+Input SHA256: 21540a469d8a5cbfb9dcfcf50fbe501416482674cb92d88bbfeb3ca58e787b4e
+SHA256 match: True
+Total rows: J=241, D=679, Unique K=762
+All K split: Both=158, Only_J=83, Only_D=521
+Competitors (X+A): J=239, D=677, Retained=156, Dropped=83, New=521
+J_all: n=241, groups={'S': 1, 'X': 219, 'A': 20, 'P': 1}, blank_rank=0 ({})
+D_all: n=679, groups={'X': 548, 'A': 129, 'S': 1, 'P': 1}, blank_rank=266 ({'A': 129, 'X': 137})
+D_ret_comp: n=156, groups={'X': 136, 'A': 20}, blank_rank=61 ({'X': 41, 'A': 20})
+D_new_comp: n=521, groups={'X': 412, 'A': 109}, blank_rank=205 ({'A': 109, 'X': 96})
+--- CONTROLS & STRONGEST COUNTEREXAMPLES / BOUNDARY ROWS ---
+K=1 (T=1,M=1,G=S): J=J_row=1(rk=1,DS=637[521],MK=759[56],OV=692,BDS=132,BMK=58,BOV=95) | D=D_row=8(rk=3,DS=633[521],MK=722[57],OV=674,BDS=135,BMK=77,BOV=106)
+K=87 (T=1,M=86,G=P): J=J_row=87(rk=86,DS=593[521],MK=690[56],OV=638,BDS=166,BMK=96,BOV=131) | D=D_row=451(rk=253,DS=589[521],MK=661[57],OV=623,BDS=169,BMK=115,BOV=142)
+K=242 (T=24,M=239,G=X): J=None | D=D_row=1(rk=1,DS=623[490],MK=758[153],OV=684,BDS=142,BMK=58,BOV=100)
+K=243 (T=24,M=240,G=X): J=None | D=D_row=2(rk=2,DS=647[490],MK=720[154],OV=681,BDS=125,BMK=78,BOV=102)
+K=244 (T=25,M=241,G=A): J=None | D=D_row=3(rk=-,DS=629[490],MK=743[153],OV=681,BDS=138,BMK=66,BOV=102)
+K=245 (T=25,M=242,G=A): J=None | D=D_row=4(rk=-,DS=652[730],MK=700[129],OV=676,BDS=121,BMK=90,BOV=105)
+K=246 (T=4,M=243,G=X): J=None | D=D_row=5(rk=-,DS=630[963],MK=727[150],OV=675,BDS=137,BMK=74,BOV=106)
+K=247 (T=4,M=244,G=X): J=None | D=D_row=6(rk=3,DS=642[963],MK=710[150],OV=674,BDS=128,BMK=84,BOV=106)
+K=248 (T=24,M=245,G=X): J=None | D=D_row=7(rk=-,DS=654[730],MK=695[129],OV=674,BDS=120,BMK=93,BOV=106)
+K=2 (T=2,M=2,G=X): J=J_row=2(rk=2,DS=621[492],MK=777[92],OV=689,BDS=143,BMK=50,BOV=97) | D=D_row=17(rk=-,DS=618[979],MK=728[141],OV=668,BDS=146,BMK=74,BOV=110)
+K=3 (T=3,M=3,G=X): J=J_row=3(rk=3,DS=634[629],MK=737[106],OV=681,BDS=134,BMK=69,BOV=102) | D=D_row=26(rk=-,DS=626[926],MK=704[151],OV=663,BDS=140,BMK=87,BOV=114)
+K=4 (T=3,M=4,G=X): J=J_row=4(rk=3,DS=633[629],MK=737[106],OV=681,BDS=135,BMK=69,BOV=102) | D=D_row=28(rk=-,DS=625[926],MK=704[151],OV=662,BDS=141,BMK=87,BOV=114)
+K=5 (T=4,M=5,G=X): J=J_row=5(rk=5,DS=643[724],MK=710[138],OV=675,BDS=128,BMK=84,BOV=106) | D=D_row=65(rk=-,DS=634[967],MK=678[161],OV=655,BDS=134,BMK=103,BOV=119)
+K=11 (T=4,M=11,G=X): J=J_row=11(rk=11,DS=614[973],MK=731[182],OV=668,BDS=149,BMK=72,BOV=111) | D=D_row=37(rk=8,DS=628[3412],MK=695[557],OV=660,BDS=138,BMK=93,BOV=115)
+K=16 (T=6,M=16,G=A): J=J_row=16(rk=14,DS=582[492],MK=773[92],OV=664,BDS=175,BMK=51,BOV=113) | D=D_row=104(rk=-,DS=593[979],MK=722[141],OV=652,BDS=165,BMK=77,BOV=121)
+--- PRIMARY TEST (D Overall Index x10) ---
+Best New: K=242, D_row=1, OV=684 | Best Ret: K=2, D_row=17, OV=668 | S: D_row=8, OV=674
+Primary Verdicts -> Printed_Point: SUPPORT | Rounding_+-0.05: SUPPORT
+--- NON-CAUSAL DRIFT DECOMPOSITION (x10 index units) ---
+S drift (D-J): -18 | Best_Ret drift (D-J): -21
+Best_Ret - S: J=-3 -> D=-6 (delta=-3)
+D New addition over Best_Ret: +16 -> Top_Comp_D - S_D = +10
+156 Retained raw shift sum=-2138 (mean=-1.37 pts); rel-to-S improved=130, tied=5, worsened=21
+--- STEP-BY-STEP LEADER DELETION IN D ---
+del=0: max_new=684, max_ret=668, S=674 -> Point=SUPPORT, Rounding=SUPPORT
+del=1: max_new=681, max_ret=668, S=674 -> Point=SUPPORT, Rounding=SUPPORT
+del=2: max_new=681, max_ret=668, S=674 -> Point=SUPPORT, Rounding=SUPPORT
+del=3: max_new=676, max_ret=668, S=674 -> Point=SUPPORT, Rounding=SUPPORT
+del=4: max_new=675, max_ret=668, S=674 -> Point=SUPPORT, Rounding=UNDECIDED
+del=5: max_new=674, max_ret=668, S=674 -> Point=FAIL, Rounding=UNDECIDED
+del=6: max_new=674, max_ret=668, S=674 -> Point=FAIL, Rounding=UNDECIDED
+del=7: max_new=672, max_ret=668, S=674 -> Point=FAIL, Rounding=FAIL
+del=8: max_new=672, max_ret=668, S=674 -> Point=FAIL, Rounding=FAIL
+--- SECONDARY SENSITIVITY TESTS ---
+4a_Ranked_Only: n_new=316, n_ret=95 | best_new=K242(D1,OV=684) | best_ret=K11(D37,OV=660) -> Point=SUPPORT, Rounding=SUPPORT
+4b_NonAnon_Only: n_new=412, n_ret=136 | best_new=K242(D1,OV=684) | best_ret=K2(D17,OV=668) -> Point=SUPPORT, Rounding=SUPPORT
+4c_Model_M_Link: n_new=515, n_ret=162 | best_new=K242(D1,OV=684) | best_ret=K2(D17,OV=668) -> Point=SUPPORT, Rounding=SUPPORT
+4d_Team_T_Link: n_new=280, n_ret=397 | best_new=K242(D1,OV=684) | best_ret=K246(D5,OV=675) -> Point=FAIL, Rounding=FAIL
+--- BRIER LINEAR WEIGHTING w*BDS + (1-w)*BMK (x1000 units, smaller better) ---
+Retained_Envelope:
+w in [0 (0.000000), 13/19 (0.684211)]: K=[2], B1000=74.000->123.263
+w in [13/19 (0.684211), 8/11 (0.727273)]: K=[3], B1000=123.263->125.545
+w in [8/11 (0.727273), 1 (1.000000)]: K=[5], B1000=125.545->134.000
+New_And_AllComp_Envelope:
+w in [0 (0.000000), 20/37 (0.540541)]: K=[242], B1000=58.000->103.405
+w in [20/37 (0.540541), 3/4 (0.750000)]: K=[243], B1000=103.405->113.250
+w in [3/4 (0.750000), 1 (1.000000)]: K=[248], B1000=113.250->120.000
+Retained_vs_S:
+w in [0 (0.000000), 3/14 (0.214286)]: K=[2], B1000=74.000->89.429
+w in [3/14 (0.214286), 26/27 (0.962963)]: K=[1], B1000=89.429->132.852
+w in [26/27 (0.962963), 1 (1.000000)]: K=[5], B1000=132.852->134.000
+Min |w - 1/2| for Best_Ret <= S: w=3/14 (0.214286), delta_w=-2/7 (|delta|=2/7, 0.285714) via K=2 vs S
+Upper w for Best_Ret <= S: w=26/27 (0.962963), delta_w=+25/54 (0.462963) via K=5 vs S
+Max (Best_New - S) on [0,1] at w=20/37: -183/37 (-4.946 x1000) < -1 -> New beats S for ALL w in [0,1] even under +-0.0005 rounding
+Max (Best_New - Best_Ret) on [0,1] at w=20/37: -352/37 (-9.514 x1000) < -1 -> New beats Ret for ALL w in [0,1] even under +-0.0005 rounding
++-0.0005 Rounding sensitivity for K=2 <= S: favorable w_max=2/7 (|delta|=3/14), guaranteed w_max=1/7 (|delta|=5/14)

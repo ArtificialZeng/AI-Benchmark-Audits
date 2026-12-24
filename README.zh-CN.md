@@ -2,13 +2,17 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## 两期 ForecastBench 对照
+
+[两期 ForecastBench 对照](studies/ForecastRoster/README.zh-CN.md) · 超过十二月超级预测员中位数的都是新增条目。其中有七月已经参赛的团队。待复现。
+
 ## HLE 修订版的提分
 
 [表 2 与正文对照](studies/HLEAttribution/README.zh-CN.md) · 七个模型中有六个的全卷提分不一致。两组数字会改变半个百分点容差下的归因判断。数值待独立复现。
 
 ## 如何读懂 AI 任务时长评测
 
-**本仓库共 11 个专题** · 六项分析使用同一份 METR Time Horizons 1.1 档案，分别研究同一批系统和任务的不同问题。
+**本仓库共 12 个专题** · 六项分析使用同一份 METR Time Horizons 1.1 档案，分别研究同一批系统和任务的不同问题。
 
 | 研究 | 主要发现 | 证据 |
 | --- | --- | --- |
