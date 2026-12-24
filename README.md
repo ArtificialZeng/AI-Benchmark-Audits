@@ -2,13 +2,17 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## ForecastBench across two releases
+
+[ForecastBench across two releases](studies/ForecastRoster/README.md) · Only new entries exceeded the December superforecaster median. A returning team crossed it with a different entry. Replication pending.
+
 ## Gains on HLE-Verified
 
 [Table 2 and the accompanying text](studies/HLEAttribution/README.md) give different full-set gains for six of seven models. The choice changes the attribution test at half a percentage point. Numerical replication is pending.
 
 ## How to read AI time horizons
 
-**11 studies in this collection** · Six analyses share the METR Time Horizons 1.1 archive. They ask separate questions about the same systems and tasks.
+**12 studies in this collection** · Six analyses share the METR Time Horizons 1.1 archive. They ask separate questions about the same systems and tasks.
 
 | Study | Finding | Evidence |
 | --- | --- | --- |
