@@ -1,0 +1,37 @@
+cohort|released|ECI|model|organization|params_B
+frontier|2024-01-25|125.0|GPT-4 Turbo (Nov 2023)|OpenAI|NA
+frontier|2024-02-29|125.9|Claude 3 Opus|Anthropic|NA
+frontier|2024-04-09|126.3|GPT-4 Turbo (Apr 2024)|OpenAI|NA
+frontier|2024-05-13|128.6|GPT-4o (May 2024)|OpenAI|NA
+frontier|2024-06-20|130.0|Claude 3.5 Sonnet|Anthropic|NA
+frontier|2024-09-12|135.2|o1-mini|OpenAI|NA
+frontier|2024-12-17|141.1|o1|OpenAI|NA
+frontier|2025-02-24|141.3|Claude 3.7 Sonnet|Anthropic|NA
+frontier|2025-03-31|144.3|Gemini 2.5 Pro (Mar 2025)|Google DeepMind|NA
+frontier|2025-04-16|146.9|o3|OpenAI|NA
+frontier|2025-06-10|147.3|o3-pro|OpenAI|NA
+frontier|2025-08-07|150.0|GPT-5|OpenAI|NA
+frontier|2025-10-07|151.5|GPT-5 Pro|OpenAI|NA
+frontier|2025-11-18|152.7|Gemini 3 Pro|Google DeepMind|NA
+frontier|2025-12-11|157.2|GPT-5.2 Pro|OpenAI|NA
+frontier|2026-03-05|160.3|GPT-5.4 Pro|OpenAI|NA
+frontier|2026-04-23|163.0|GPT-5.5 Pro|OpenAI|NA
+frontier|2026-06-09|163.6|Claude Fable 5|Anthropic|NA
+frontier|2026-07-24|164.3|Claude Opus 5|Anthropic|NA
+frontier|2026-09-01|166.2|Claude Fable 5.1|Anthropic|NA
+frontier|2026-09-03|169.4|GPT-6 Astra|OpenAI|NA
+frontier|2026-11-09|172.1|Claude Fable 5.2|Anthropic|NA
+frontier|2026-12-11|174.8|GPT-6.3 Astra|OpenAI|NA
+frontier|2026-12-21|177.4|GPT-Ada|OpenAI|NA
+small|2024-04-23|116.1|phi-3-small 7.4B|Microsoft|7.4
+small|2024-06-24|119.0|Gemma 2 27B|Google DeepMind|27
+small|2024-12-12|129.7|Phi-4|Microsoft Research|14
+small|2025-03-05|136.4|QwQ-32B|Alibaba|32.5
+small|2025-04-29|136.7|Qwen3-32B|Alibaba|32.8
+small|2025-07-30|138.1|Qwen3-30B-A3B-Thinking (Jul 2025)|Alibaba|30
+small|2026-02-24|143.9|Qwen3.5-35B-A3B|Alibaba|35
+small|2026-04-02|145.9|Gemma 4 31B IT|Google DeepMind|31
+small|2026-04-22|146.7|Qwen3.6 27B|Alibaba|27
+small|2026-08-14|150.7|Qwen 3.8 27B|Alibaba|27
+small|2026-11-20|151.0|Inkling 2 Mini|Thinking Machines|26.4
+small|2026-12-18|156.3|Muse Glimmer 1.5|Meta AI|30

@@ -1,0 +1,13 @@
+Model,Organization,Release date,Parameters (billions),ECI score
+phi-3-small 7.4B,Microsoft,2024-04-23,7.4,116.1
+Gemma 2 27B,Google DeepMind,2024-06-24,27,119.0
+Phi-4,Microsoft Research,2024-12-12,14,129.7
+QwQ-32B,Alibaba,2025-03-05,32.5,136.4
+Qwen3-32B,Alibaba,2025-04-29,32.8,136.7
+Qwen3-30B-A3B-Thinking (Jul 2025),Alibaba,2025-07-30,30,138.1
+Qwen3.5-35B-A3B,Alibaba,2026-02-24,35,143.9
+Gemma 4 31B IT,Google DeepMind,2026-04-02,31,145.9
+Qwen3.6 27B,Alibaba,2026-04-22,27,146.7
+Qwen 3.8 27B,Alibaba,2026-08-14,27,150.7
+Inkling 2 Mini,Thinking Machines,2026-11-20,26.4,151.0
+Muse Glimmer 1.5,Meta AI,2026-12-18,30,156.3

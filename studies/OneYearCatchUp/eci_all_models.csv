@@ -1,0 +1,25 @@
+Model,Organization,Release date,ECI score
+GPT-4 Turbo (Nov 2023),OpenAI,2024-01-25,125.0
+Claude 3 Opus,Anthropic,2024-02-29,125.9
+GPT-4 Turbo (Apr 2024),OpenAI,2024-04-09,126.3
+GPT-4o (May 2024),OpenAI,2024-05-13,128.6
+Claude 3.5 Sonnet,Anthropic,2024-06-20,130.0
+o1-mini,OpenAI,2024-09-12,135.2
+o1,OpenAI,2024-12-17,141.1
+Claude 3.7 Sonnet,Anthropic,2025-02-24,141.3
+Gemini 2.5 Pro (Mar 2025),Google DeepMind,2025-03-31,144.3
+o3,OpenAI,2025-04-16,146.9
+o3-pro,OpenAI,2025-06-10,147.3
+GPT-5,OpenAI,2025-08-07,150.0
+GPT-5 Pro,OpenAI,2025-10-07,151.5
+Gemini 3 Pro,Google DeepMind,2025-11-18,152.7
+GPT-5.2 Pro,OpenAI,2025-12-11,157.2
+GPT-5.4 Pro,OpenAI,2026-03-05,160.3
+GPT-5.5 Pro,OpenAI,2026-04-23,163.0
+Claude Fable 5,Anthropic,2026-06-09,163.6
+Claude Opus 5,Anthropic,2026-07-24,164.3
+Claude Fable 5.1,Anthropic,2026-09-01,166.2
+GPT-6 Astra,OpenAI,2026-09-03,169.4
+Claude Fable 5.2,Anthropic,2026-11-09,172.1
+GPT-6.3 Astra,OpenAI,2026-12-11,174.8
+GPT-Ada,OpenAI,2026-12-21,177.4
