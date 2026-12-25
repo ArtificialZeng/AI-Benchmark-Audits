@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## SWE-rebench · 100 tasks
+
+[Where could DeepSeek repeatedly solve problems the leader missed three times?](studies/RepeatSolves/README.md) · The published group totals imply at least three such tasks for DeepSeek-V4.1 Flash under the common-task assumption. The lower bound comes from two small groups.
+
 ## FrontierEcon
 
 [Two papers account for nearly all the gain from selecting by rigor](studies/FrontierEconSelection/README.md) · The reported strict score rises by 0.97 percentage points across 30 papers. Two papers supply 96.9% of the net gain. The source digest differs.

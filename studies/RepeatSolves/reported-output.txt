@@ -1,0 +1,125 @@
+=== 1. INPUT DIGEST AND PARTITION AUDIT ===
+File: SW01.txt | Bytes: 2192 | SHA256: 456c54cf011c27a6b3713a32fbf889627d08d8c97bc62691c512e7a8d89cac01 | Verified: PASS
+Non-empty groups: 33 / 40 | Total tasks sum(n): 100 | SciPy MILP active: True
+Language partition: go=17, java=13, python=16, rust=28, typescript=26
+Window 0: 1782864000000..1784073600000 UTC 2026-07-01 to 2026-07-15 (n=6)
+Window 1: 1784073600000..1785542400000 UTC 2026-07-15 to 2026-08-01 (n=11)
+Window 2: 1785542400000..1786752000000 UTC 2026-08-01 to 2026-08-15 (n=10)
+Window 3: 1786752000000..1788220800000 UTC 2026-08-15 to 2026-09-01 (n=6)
+Window 4: 1788220800000..1789430400000 UTC 2026-09-01 to 2026-09-15 (n=11)
+Window 5: 1789430400000..1790812800000 UTC 2026-09-15 to 2026-10-01 (n=20)
+Window 6: 1790812800000..1792022400000 UTC 2026-10-01 to 2026-10-15 (n=23)
+Window 7: 1792022400000..1793491200000 UTC 2026-10-15 to 2026-11-01 (n=13)
+=== 2. GLOBAL RATE RECONSTRUCTION AND METRIC FORENSICS ===
+Rank  1 | ID 6 (LEADER) Gemini 4 Neon [high] | S=248/300 (82.67%->82.7%) | P=87/100 (87.0%) | Feas=True | Web=EXACT
+Rank  2 | ID 5 (CLOSED) GPT-6.3 Astra [high] | S=238/300 (79.33%->79.3%) | P=83/100 (83.0%) | Feas=True | Web=EXACT
+Rank  3 | ID 3 (CLOSED) GPT-6.2 Astra [high] | S=235/300 (78.33%->78.3%) | P=84/100 (84.0%) | Feas=True | Web=EXACT
+Rank  4 | ID 1 (CLOSED) Fable 5.2 [high] | S=234/300 (78.00%->78.0%) | P=84/100 (84.0%) | Feas=True | Web=EXACT
+Rank  5 | ID 4 (CLOSED) GPT-6.2 Sol [high] | S=218/300 (72.67%->72.7%) | P=81/100 (81.0%) | Feas=True | Web=EXACT
+Rank  6 | ID 8 (CLOSED) Opus 5.5 [high] | S=205/300 (68.33%->68.3%) | P=82/100 (82.0%) | Feas=True | Web=EXACT
+Rank  7 | ID 0 (OPEN  ) DeepSeek-V4.1 Flash [max] | S=165/300 (55.00%->55.0%) | P=73/100 (73.0%) | Feas=True | Web=EXACT
+Rank  8 | ID 2 (OPEN  ) GLM-5.4 [max] | S=146/300 (48.67%->48.7%) | P=73/100 (73.0%) | Feas=True | Web=EXACT
+Rank  9 | ID 7 (OPEN  ) Kimi K3.1 Pro [max] | S=131/300 (43.67%->43.7%) | P=64/100 (64.0%) | Feas=True | Web=DIFF_R(43.7vs43.8)
+Rank 10 | ID 9 (OPEN  ) Qwen4-35B-A3B [xhigh] | S= 89/300 (29.67%->29.7%) | P=49/100 (49.0%) | Feas=True | Web=EXACT
+Forensic check ID 7: denoms=(99,100,100), s=(43,42,46), sum=131 -> mean=43.8114% (43.8%), sem=1.1700% (1.17%)
+=== 3. MAIN QUESTION SHARP BOUNDS AND GRANULARITY SENSITIVITY (TAU=2) ===
+Granularity=global ( 1 groups) | Sharp Bounds: min= 0, max=13 | Verified marginals: 20
+Granularity=lang   ( 5 groups) | Sharp Bounds: min= 0, max=13 | Verified marginals: 100
+Granularity=time   ( 8 groups) | Sharp Bounds: min= 1, max=13 | Verified marginals: 160
+Granularity=cross  (33 groups) | Sharp Bounds: min= 3, max=12 | Verified marginals: 660
+=== 4. ACTIVE 33-GROUP BREAKDOWN (WHERE LEADER ZEROS > 0) ===
+Group (1, rust      , n=4): leader_zeros=1, bounds=0..1
+Group (2, go        , n=3): leader_zeros=1, bounds=0..1
+Group (3, java      , n=3): leader_zeros=2, bounds=2..2
+Group (3, python    , n=1): leader_zeros=1, bounds=0..0
+Group (4, python    , n=2): leader_zeros=1, bounds=0..1
+Group (4, typescript, n=1): leader_zeros=1, bounds=1..1
+Group (5, java      , n=2): leader_zeros=1, bounds=0..1
+Group (5, rust      , n=8): leader_zeros=1, bounds=0..1
+Group (6, go        , n=4): leader_zeros=1, bounds=0..1
+Group (6, typescript, n=9): leader_zeros=1, bounds=0..1
+Group (7, typescript, n=5): leader_zeros=2, bounds=0..2
+Small-group ablation on min=3: keeping n>=2 gives min=2; keeping n>=4 gives min=0
+Invariance removing ID 7 (Open={0,2,9}, tau=2): min=3, max=11
+ID 7 single-cell m7_s+-1 perturbation range: Open4=[(3, 12)], ID7_alone=[(1, 10), (1, 11), (2, 11)]
+No-cross-model-pooling check on TABLE_MIN: single-model count=3 vs pooled-sum>=2 count=4
+=== 5. INDIVIDUAL OPEN MODELS, THRESHOLDS (TAU=1,2,3), AND TOP-2 CLOSED OPPONENTS ===
+Open ID 0 (DeepSeek-V4.1 Flash [max] ) | tau=2 gran (G/L/T/C): (0, 13) / (0, 13) / (1, 13) / (3, 11) | 33g tau=1,2,3: (6, 12), (3, 11), (2, 10)
+Open ID 2 (GLM-5.4 [max]             ) | tau=2 gran (G/L/T/C): (0, 13) / (0, 13) / (0, 13) / (1, 9) | 33g tau=1,2,3: (4, 11), (1, 9), (1, 7)
+Open ID 7 (Kimi K3.1 Pro [max]       ) | tau=2 gran (G/L/T/C): (0, 13) / (0, 13) / (0, 13) / (2, 11) | 33g tau=1,2,3: (2, 11), (2, 11), (0, 9)
+Open ID 9 (Qwen4-35B-A3B [xhigh]     ) | tau=2 gran (G/L/T/C): (0, 13) / (0, 13) / (0, 12) / (0, 8) | 33g tau=1,2,3: (2, 10), (0, 8), (0, 5)
+All 4 Open {0,2,7,9} tau=1 | gran (G/L/T/C): (0, 13) / (3, 13) / (2, 13) / (6, 12)
+All 4 Open {0,2,7,9} tau=2 | gran (G/L/T/C): (0, 13) / (0, 13) / (1, 13) / (3, 12)
+All 4 Open {0,2,7,9} tau=3 | gran (G/L/T/C): (0, 13) / (0, 13) / (0, 13) / (2, 11)
+Top2Closed_Rate {5,3} | tau=2 gran (G/L/T/C): (0, 13) / (1, 13) / (1, 13) / (5, 12) | 33g tau=1,2,3: (6, 12), (5, 12), (4, 11)
+Top2Closed_Pass3 {3,1} | tau=2 gran (G/L/T/C): (0, 13) / (2, 13) / (2, 13) / (6, 13) | 33g tau=1,2,3: (7, 13), (6, 13), (6, 13)
+Top2Closed_CrossLab {5,1} | tau=2 gran (G/L/T/C): (0, 13) / (2, 13) / (2, 13) / (5, 13) | 33g tau=1,2,3: (7, 13), (5, 13), (5, 13)
+=== 6. ANONYMOUS 10-MODEL EXTREMAL WITNESS TABLES (SLOTS AS d0..d9 IN 0..3) ===
+--- WITNESS TABLE_MIN (33 groups, 100 anonymous slots, achieves global MIN = 3) ---
+G(0,go): 3213333231 1000001011
+G(0,rust): 3333333332 1333333331 0323233331 0013123110
+G(1,go): 2333333333
+G(1,java): 3323333332
+G(1,python): 3330333231 3310023031
+G(1,rust): 3333333333 3313333231 0011333110 0000000000
+G(1,typescript): 3333333333 1333333133 0203301130
+G(2,go): 3333333330 1313223120 1011010000
+G(2,java): 3333333333 3333333033 3313333031
+G(2,rust): 3323333333 3203033030
+G(2,typescript): 2333333333 0223133131
+G(3,java): 3323333333 3313330201 2010100000
+G(3,python): 0300000000
+G(3,typescript): 3333333231 0313333030
+G(4,go): 0323333231
+G(4,java): 3333333333 3333333330 2311323110
+G(4,python): 2203333012 0103200010
+G(4,rust): 3323333331 3313333130 3303333030 2002333030
+G(4,typescript): 3331220231
+G(5,go): 1333333132 1313333030 1303333020
+G(5,java): 1313333330 1303300030
+G(5,python): 1333333322 0313133011 0000013000
+G(5,rust): 3333333333 3333333233 1333333131 1323333010 1313133010 1113133010 0001012000 0000000000
+G(5,typescript): 3333333332 3333333330 2323333130 0212131010
+G(6,go): 3333333333 3323333231 3313233101 1203030000
+G(6,java): 3323333130
+G(6,python): 3333333132 3323333131 0303333120 0301003000 0000003000
+G(6,rust): 2333333333 1333333232 1313333030 0303103020
+G(6,typescript): 3333333333 3333333331 3323333231 3313333131 3313333111 2313333110 1113332100 1102231000 0000000000
+G(7,go): 2313333132 1100003020 0000003000
+G(7,python): 2333333330 0313333220 0303333110
+G(7,rust): 0311033130 0300031110
+G(7,typescript): 3333333332 3213233311 2010102210 0000000000 0000000000
+--- WITNESS TABLE_MAX (33 groups, 100 anonymous slots, achieves global MAX = 12) ---
+G(0,go): 2213333231 2000001011
+G(0,rust): 2333333332 2323333331 0323233231 0023123210
+G(1,go): 2333333333
+G(1,java): 3323333332
+G(1,python): 3320333231 3320023031
+G(1,rust): 3323333232 0313333230 0001333010 3020000202
+G(1,typescript): 2333333233 2333333233 0203301130
+G(2,go): 2323333230 1313223020 2021010200
+G(2,java): 3333333333 3323333032 3323333032
+G(2,rust): 3323333333 3203033030
+G(2,typescript): 2333333232 0223133232
+G(3,java): 2313333030 3323330202 3010100302
+G(3,python): 0300000000
+G(3,typescript): 3323333231 0323333030
+G(4,go): 0323333231
+G(4,java): 3333333333 3323333230 2321323210
+G(4,python): 0203333010 2103200012
+G(4,rust): 3323333231 3313333230 3303333030 2002333030
+G(4,typescript): 3331220231
+G(5,go): 1323333132 1323333030 1303333020
+G(5,java): 1313333030 1303300330
+G(5,python): 1323333322 0323133011 0000013000
+G(5,rust): 2323333232 2323333232 2323333030 1323333010 1323133010 0103133010 0001012000 2030000203
+G(5,typescript): 3333333332 3323333230 2323333230 0222131010
+G(6,go): 3323333232 2323333231 2303233000 3223030202
+G(6,java): 3323333130
+G(6,python): 3333333132 3323333131 0303333120 0301003000 0000003000
+G(6,rust): 2333333333 1323333232 1323333030 0303103020
+G(6,typescript): 3323333232 3323333231 2323333231 2323333231 2313333110 2313333110 2103332000 0102231000 3020000202
+G(7,go): 2313333132 1100003020 0000003000
+G(7,python): 2323333230 0323333220 0303333210
+G(7,rust): 0311033130 0300031110
+G(7,typescript): 2313333231 0203233010 0000102010 3020000302 3020000300
