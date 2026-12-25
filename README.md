@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## A year to reach the frontier
+
+[If you waited one year, could a smaller open model match the best AI score?](studies/OneYearCatchUp/README.md) · The reported share of target dates fell from **98.49% to 31.12%**. A hypothetical 0.6-point change to one record takes the later share above half.
+
 ## SWE-rebench · 100 tasks
 
 [Where could DeepSeek repeatedly solve problems the leader missed three times?](studies/RepeatSolves/README.md) · The published group totals imply at least three such tasks for DeepSeek-V4.1 Flash under the common-task assumption. The lower bound comes from two small groups.

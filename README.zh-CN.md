@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## 小型开放模型的一年追赶率
+
+[等一年，小型开放模型能追上当天的最强 AI 分数吗？](studies/OneYearCatchUp/README.zh-CN.md) · 按期追平的目标日占比从 **98.49% 降至 31.12%**。假设只把一条纪录调高 0.6 分，后一个比例就会超过半数。
+
 ## SWE-rebench 末批一百题
 
 [榜首三次失手时，DeepSeek 至少在哪几题反复成功？](studies/RepeatSolves/README.zh-CN.md) · 假定各轮评测使用相同题目，公开分组总数给出的下界为三题，全部来自两个很小的分组。

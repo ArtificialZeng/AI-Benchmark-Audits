@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1030" height="264" viewBox="0 0 1030 264" role="img">
+<title>Target dates matched within a year</title>
+<rect width="1030" height="264" fill="#f3f6f7"/>
+<defs><pattern id="diag" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#fae2cf"/><path d="M-1 1L1 -1M0 6L6 0M5 7L7 5" stroke="#cf8147" stroke-width="1"/></pattern></defs>
+<g font-family="Arial, Helvetica, sans-serif" fill="#122f43">
+<text x="28" y="38" text-anchor="start" font-weight="700" font-size="24">Target date, 25 January to 21 December</text>
+<rect x="593" y="22" width="23" height="16" fill="#096d6a"/>
+<text x="623" y="37" text-anchor="start" font-weight="400" font-size="18">Met within 365 days</text>
+<rect x="818" y="22" width="23" height="16" fill="url(#diag)"/>
+<text x="848" y="37" text-anchor="start" font-weight="400" font-size="18">Missed deadline</text>
+<text x="28" y="96" text-anchor="start" font-weight="700" font-size="23">2024</text>
+<rect x="110" y="66" width="70.50" height="45" fill="#096d6a"/>
+<rect x="180.5" y="66" width="82.25" height="45" fill="#096d6a"/>
+<rect x="262.75" y="66" width="4.70" height="45" fill="#096d6a"/>
+<rect x="267.45" y="66" width="32.90" height="45" fill="#096d6a"/>
+<rect x="300.35" y="66" width="282.00" height="45" fill="#096d6a"/>
+<rect x="582.35" y="66" width="126.90" height="45" fill="#096d6a"/>
+<rect x="709.25" y="66" width="166.85" height="45" fill="#096d6a"/>
+<rect x="876.1" y="66" width="11.75" height="45" fill="url(#diag)"/>
+<text x="996" y="97" text-anchor="end" font-weight="700" font-size="24">98.49%</text>
+<text x="28" y="165" text-anchor="start" font-weight="700" font-size="23">2025</text>
+<rect x="110" y="135" width="70.50" height="45" fill="url(#diag)"/>
+<rect x="180.5" y="135" width="82.25" height="45" fill="#096d6a"/>
+<rect x="262.75" y="135" width="4.70" height="45" fill="url(#diag)"/>
+<rect x="267.45" y="135" width="32.90" height="45" fill="#096d6a"/>
+<rect x="300.35" y="135" width="282.00" height="45" fill="url(#diag)"/>
+<rect x="582.35" y="135" width="126.90" height="45" fill="#096d6a"/>
+<rect x="709.25" y="135" width="166.85" height="45" fill="url(#diag)"/>
+<rect x="876.1" y="135" width="11.75" height="45" fill="url(#diag)"/>
+<text x="996" y="166" text-anchor="end" font-weight="700" font-size="24">31.12%</text>
+<path d="M126.45 180v8" stroke="#5d7786"/>
+<text x="126.45" y="208" text-anchor="middle" font-weight="400" font-size="18">Feb</text>
+<path d="M265.1 180v8" stroke="#5d7786"/>
+<text x="265.1" y="208" text-anchor="middle" font-weight="400" font-size="18">Apr</text>
+<path d="M408.45 180v8" stroke="#5d7786"/>
+<text x="408.45" y="208" text-anchor="middle" font-weight="400" font-size="18">Jun</text>
+<path d="M551.8 180v8" stroke="#5d7786"/>
+<text x="551.8" y="208" text-anchor="middle" font-weight="400" font-size="18">Aug</text>
+<path d="M695.15 180v8" stroke="#5d7786"/>
+<text x="695.15" y="208" text-anchor="middle" font-weight="400" font-size="18">Oct</text>
+<path d="M838.5 180v8" stroke="#5d7786"/>
+<text x="838.5" y="208" text-anchor="middle" font-weight="400" font-size="18">Dec</text>
+<text x="28" y="245" text-anchor="start" font-weight="400" font-size="16">331 dates per year, excluding Feb 29. Reported by Gemini using Epoch AI’s 21 Dec 2026 ECI snapshot.</text>
+</g></svg>
