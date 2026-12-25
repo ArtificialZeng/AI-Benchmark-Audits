@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## SWE-rebench 末批一百题
+
+[榜首三次失手时，DeepSeek 至少在哪几题反复成功？](studies/RepeatSolves/README.zh-CN.md) · 假定各轮评测使用相同题目，公开分组总数给出的下界为三题，全部来自两个很小的分组。
+
 ## FrontierEcon
 
 [按严谨性选稿，为什么几乎全部净增益都来自两篇论文？](studies/FrontierEconSelection/README.zh-CN.md) · 30 篇论文的严格评分平均提高 0.97 个百分点，两篇贡献 96.9% 的净增益。源码校验有差异，待复核。
