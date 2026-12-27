@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## 同一条连续均值曲线
+
+[达标数可以取遍 0 至 14](studies/TeamScalingCounts/README.zh-CN.md) · 15 套合成例共用所有小团队逐项轨迹与百智能体全程均值。真实达标数未知。
+
 ## 百智能体的提速和输出预算
 
 [同一组均值能对应多少项达标？](studies/TeamScaling/README.zh-CN.md) · 匹配 54 个作图点和 14 个系数的两组合成结果分别为 0/14 和 14/14。原实验的逐项表现未知。
