@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## 半价适配能否比最佳标准档提分？
+
+[ARC-AGI-3 预算检验](studies/ArcHalfCost/README.zh-CN.md) · 16 款中仅 1 款达到半价且多拿至少 10 个百分点。让八款达标需要约 74.7% 的预算。
+
 ## 将六个游戏放到九款新模型上检验
 
 [六项提分占比](studies/ArcHoldout/README.zh-CN.md) · 预选组合在三款模型上贡献至少一半净提分，未达七款门槛。事后最优组合也只覆盖四款。仅限公开演示。
