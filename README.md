@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## Long-task evaluation
+
+[How much do long-task gains depend on the choice of tasks?](studies/LongTaskFamilies/README.md) · After removing seven of 37 task families, the reported GPT-5.4 lead over o3 fell from **20.41 to 7.22 percentage points**. The other two systems kept leads above ten points under their own worst cases.
+
 ## A year to reach the frontier
 
 [If you waited one year, could a smaller open model match the best AI score?](studies/OneYearCatchUp/README.md) · The reported share of target dates fell from **98.49% to 31.12%**. A hypothetical 0.6-point change to one record takes the later share above half.

@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## 新研究 · 长任务评测
+
+[长任务进步有多依赖选题？](studies/LongTaskFamilies/README.zh-CN.md) · 去掉 37 个任务家族中影响最大的 7 个，GPT-5.4 对 o3 的领先从 **20.41 降至 7.22 个百分点**。另外两个系统在各自最不利的删组下仍领先十点以上。
+
 ## 小型开放模型的一年追赶率
 
 [等一年，小型开放模型能追上当天的最强 AI 分数吗？](studies/OneYearCatchUp/README.zh-CN.md) · 按期追平的目标日占比从 **98.49% 降至 31.12%**。假设只把一条纪录调高 0.6 分，后一个比例就会超过半数。
