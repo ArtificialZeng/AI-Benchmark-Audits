@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## 百智能体的提速和输出预算
+
+[同一组均值能对应多少项达标？](studies/TeamScaling/README.zh-CN.md) · 匹配 54 个作图点和 14 个系数的两组合成结果分别为 0/14 和 14/14。原实验的逐项表现未知。
+
 ## 物理评测
 
 [三次物理答题机会要分给两套 AI 吗？](studies/PhysicsTrialMix/README.zh-CN.md) · 在 56 道题上，公开汇总数据容许两项覆盖率都提高至少 4.96 个百分点，也容许两项同时下降。
