@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="776" viewBox="0 0 1080 776" role="img">
+<title>匹配相同公开均值的两套合成结果</title>
+<rect width="1080" height="776" fill="#faf9f4"/>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="36" y="38" text-anchor="start" font-size="16" fill="#46626a" font-weight="700">AI 评测   /   合成数据</text>
+<text x="36" y="83" text-anchor="start" font-size="35" fill="#142f38" font-weight="700">百智能体能让多少项任务同时满足两个目标？</text>
+<rect x="38" y="113" width="14" height="14" fill="#b6472b"/>
+<text x="63" y="127" text-anchor="start" font-size="22" fill="#b6472b" font-weight="700">A   0 / 14 达标</text>
+<circle cx="334" cy="120" r="7" fill="#00756b"/>
+<text x="352" y="127" text-anchor="start" font-size="22" fill="#00756b" font-weight="700">B   14 / 14 达标</text>
+<text x="1044" y="126" text-anchor="end" font-size="18" fill="#46626a" font-weight="400">匹配相同的 54 个作图点和 14 个系数</text>
+<line x1="35" y1="150" x2="1045" y2="150" stroke="#46626a" stroke-width="1" stroke-dasharray="none"/>
+<text x="36" y="185" text-anchor="start" font-size="19" fill="#46626a" font-weight="700">任务</text>
+<text x="428" y="185" text-anchor="middle" font-size="21" fill="#142f38" font-weight="700">提速   ≥ 8 倍</text>
+<text x="852" y="185" text-anchor="middle" font-size="21" fill="#142f38" font-weight="700">输出词元   ≤ 1.25 倍</text>
+<line x1="237.0" y1="231" x2="237.0" y2="692" stroke="#d4ddd9" stroke-width="1" stroke-dasharray="none"/>
+<text x="237.0" y="218" text-anchor="middle" font-size="16" fill="#46626a" font-weight="400">6</text>
+<line x1="310.0" y1="231" x2="310.0" y2="692" stroke="#d4ddd9" stroke-width="1" stroke-dasharray="none"/>
+<text x="310.0" y="218" text-anchor="middle" font-size="16" fill="#46626a" font-weight="400">7</text>
+<line x1="383.0" y1="231" x2="383.0" y2="692" stroke="#46626a" stroke-width="1.7" stroke-dasharray="5,4"/>
+<text x="383.0" y="218" text-anchor="middle" font-size="16" fill="#46626a" font-weight="700">8</text>
+<line x1="456.0" y1="231" x2="456.0" y2="692" stroke="#d4ddd9" stroke-width="1" stroke-dasharray="none"/>
+<text x="456.0" y="218" text-anchor="middle" font-size="16" fill="#46626a" font-weight="400">9</text>
+<line x1="529.0" y1="231" x2="529.0" y2="692" stroke="#d4ddd9" stroke-width="1" stroke-dasharray="none"/>
+<text x="529.0" y="218" text-anchor="middle" font-size="16" fill="#46626a" font-weight="400">10</text>
+<line x1="602.0" y1="231" x2="602.0" y2="692" stroke="#d4ddd9" stroke-width="1" stroke-dasharray="none"/>
+<text x="602.0" y="218" text-anchor="middle" font-size="16" fill="#46626a" font-weight="400">11</text>
+<text x="35" y="255.0" text-anchor="start" font-size="17" fill="#46626a" font-weight="700">01</text>
+<text x="77" y="255.0" text-anchor="start" font-size="17" fill="#142f38" font-weight="400">证明</text>
+<line x1="297.25" y1="249.0" x2="588.84" y2="249.0" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="291.25" y="243.0" width="12" height="12" fill="#b6472b"/>
+<circle cx="588.84" cy="249.0" r="6.7" fill="#00756b"/>
+<text x="35" y="287.5" text-anchor="start" font-size="17" fill="#46626a" font-weight="700">02</text>
+<text x="77" y="287.5" text-anchor="start" font-size="17" fill="#142f38" font-weight="400">证明</text>
+<line x1="299.87" y1="281.5" x2="587.16" y2="281.5" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="293.87" y="275.5" width="12" height="12" fill="#b6472b"/>
+<circle cx="587.16" cy="281.5" r="6.7" fill="#00756b"/>
+<line x1="35" y1="298.0" x2="1045" y2="298.0" stroke="#d4ddd9" stroke-width="1" stroke-dasharray="none"/>
+<text x="35" y="320.0" text-anchor="start" font-size="17" fill="#46626a" font-weight="700">03</text>
+<text x="77" y="320.0" text-anchor="start" font-size="17" fill="#142f38" font-weight="400">视听</text>
+<line x1="302.45" y1="314.0" x2="585.52" y2="314.0" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="296.45" y="308.0" width="12" height="12" fill="#b6472b"/>
+<circle cx="585.52" cy="314.0" r="6.7" fill="#00756b"/>
+<text x="35" y="352.5" text-anchor="start" font-size="17" fill="#46626a" font-weight="700">04</text>
+<text x="77" y="352.5" text-anchor="start" font-size="17" fill="#142f38" font-weight="400">视听</text>
+<line x1="305.0" y1="346.5" x2="583.9" y2="346.5" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="299.0" y="340.5" width="12" height="12" fill="#b6472b"/>
+<circle cx="583.9" cy="346.5" r="6.7" fill="#00756b"/>
+<text x="35" y="385.0" text-anchor="start" font-size="17" fill="#46626a" font-weight="700">05</text>
+<text x="77" y="385.0" text-anchor="start" font-size="17" fill="#142f38" font-weight="400">视听</text>
+<line x1="307.51" y1="379.0" x2="582.3" y2="379.0" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="301.51" y="373.0" width="12" height="12" fill="#b6472b"/>
+<circle cx="582.3" cy="379.0" r="6.7" fill="#00756b"/>
+<text x="35" y="417.5" text-anchor="start" font-size="17" fill="#46626a" font-weight="700">06</text>
+<text x="77" y="417.5" text-anchor="start" font-size="17" fill="#142f38" font-weight="400">视听</text>
+<line x1="310.0" y1="411.5" x2="580.74" y2="411.5" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="304.0" y="405.5" width="12" height="12" fill="#b6472b"/>
+<circle cx="580.74" cy="411.5" r="6.7" fill="#00756b"/>
+<line x1="35" y1="428.0" x2="1045" y2="428.0" stroke="#d4ddd9" stroke-width="1" stroke-dasharray="none"/>
+<text x="35" y="450.0" text-anchor="start" font-size="17" fill="#46626a" font-weight="700">07</text>
+<text x="77" y="450.0" text-anchor="start" font-size="17" fill="#142f38" font-weight="400">机器学习</text>
+<line x1="312.45" y1="444.0" x2="579.19" y2="444.0" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="306.45" y="438.0" width="12" height="12" fill="#b6472b"/>
+<circle cx="579.19" cy="444.0" r="6.7" fill="#00756b"/>
+<text x="35" y="482.5" text-anchor="start" font-size="17" fill="#46626a" font-weight="700">08</text>
+<text x="77" y="482.5" text-anchor="start" font-size="17" fill="#142f38" font-weight="400">机器学习</text>
+<line x1="314.88" y1="476.5" x2="560.29" y2="476.5" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="308.88" y="470.5" width="12" height="12" fill="#b6472b"/>
+<circle cx="560.29" cy="476.5" r="6.7" fill="#00756b"/>
+<line x1="35" y1="493.0" x2="1045" y2="493.0" stroke="#d4ddd9" stroke-width="1" stroke-dasharray="none"/>
+<text x="35" y="515.0" text-anchor="start" font-size="17" fill="#46626a" font-weight="700">09</text>
+<text x="77" y="515.0" text-anchor="start" font-size="17" fill="#142f38" font-weight="400">优化</text>
+<line x1="317.28" y1="509.0" x2="560.02" y2="509.0" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="311.28" y="503.0" width="12" height="12" fill="#b6472b"/>
+<circle cx="560.02" cy="509.0" r="6.7" fill="#00756b"/>
+<text x="35" y="547.5" text-anchor="start" font-size="17" fill="#46626a" font-weight="700">10</text>
+<text x="77" y="547.5" text-anchor="start" font-size="17" fill="#142f38" font-weight="400">优化</text>
+<line x1="319.64" y1="541.5" x2="559.75" y2="541.5" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="313.64" y="535.5" width="12" height="12" fill="#b6472b"/>
+<circle cx="559.75" cy="541.5" r="6.7" fill="#00756b"/>
+<line x1="35" y1="558.0" x2="1045" y2="558.0" stroke="#d4ddd9" stroke-width="1" stroke-dasharray="none"/>
+<text x="35" y="580.0" text-anchor="start" font-size="17" fill="#46626a" font-weight="700">11</text>
+<text x="77" y="580.0" text-anchor="start" font-size="17" fill="#142f38" font-weight="400">软件</text>
+<line x1="368.15" y1="574.0" x2="559.5" y2="574.0" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="362.15" y="568.0" width="12" height="12" fill="#b6472b"/>
+<circle cx="559.5" cy="574.0" r="6.7" fill="#00756b"/>
+<text x="35" y="612.5" text-anchor="start" font-size="17" fill="#46626a" font-weight="700">12</text>
+<text x="77" y="612.5" text-anchor="start" font-size="17" fill="#142f38" font-weight="400">软件</text>
+<line x1="367.25" y1="606.5" x2="559.25" y2="606.5" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="361.25" y="600.5" width="12" height="12" fill="#b6472b"/>
+<circle cx="559.25" cy="606.5" r="6.7" fill="#00756b"/>
+<text x="35" y="645.0" text-anchor="start" font-size="17" fill="#46626a" font-weight="700">13</text>
+<text x="77" y="645.0" text-anchor="start" font-size="17" fill="#142f38" font-weight="400">软件</text>
+<line x1="366.37" y1="639.0" x2="559.0" y2="639.0" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="360.37" y="633.0" width="12" height="12" fill="#b6472b"/>
+<circle cx="559.0" cy="639.0" r="6.7" fill="#00756b"/>
+<text x="35" y="677.5" text-anchor="start" font-size="17" fill="#46626a" font-weight="700">14</text>
+<text x="77" y="677.5" text-anchor="start" font-size="17" fill="#142f38" font-weight="400">软件</text>
+<line x1="365.49" y1="671.5" x2="558.75" y2="671.5" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="359.49" y="665.5" width="12" height="12" fill="#b6472b"/>
+<circle cx="558.75" cy="671.5" r="6.7" fill="#00756b"/>
+<line x1="678.0" y1="231" x2="678.0" y2="692" stroke="#d4ddd9" stroke-width="1" stroke-dasharray="none"/>
+<text x="678.0" y="218" text-anchor="middle" font-size="16" fill="#46626a" font-weight="400">1</text>
+<line x1="747.23" y1="231" x2="747.23" y2="692" stroke="#d4ddd9" stroke-width="1" stroke-dasharray="none"/>
+<text x="747.23" y="218" text-anchor="middle" font-size="16" fill="#46626a" font-weight="400">1.125</text>
+<line x1="816.46" y1="231" x2="816.46" y2="692" stroke="#46626a" stroke-width="1.7" stroke-dasharray="5,4"/>
+<text x="816.46" y="218" text-anchor="middle" font-size="16" fill="#46626a" font-weight="700">1.25</text>
+<line x1="885.69" y1="231" x2="885.69" y2="692" stroke="#d4ddd9" stroke-width="1" stroke-dasharray="none"/>
+<text x="885.69" y="218" text-anchor="middle" font-size="16" fill="#46626a" font-weight="400">1.375</text>
+<line x1="954.92" y1="231" x2="954.92" y2="692" stroke="#d4ddd9" stroke-width="1" stroke-dasharray="none"/>
+<text x="954.92" y="218" text-anchor="middle" font-size="16" fill="#46626a" font-weight="400">1.5</text>
+<line x1="1024.15" y1="231" x2="1024.15" y2="692" stroke="#d4ddd9" stroke-width="1" stroke-dasharray="none"/>
+<text x="1024.15" y="218" text-anchor="middle" font-size="16" fill="#46626a" font-weight="400">1.625</text>
+<line x1="1014.74" y1="249.0" x2="742.02" y2="249.0" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="1008.74" y="243.0" width="12" height="12" fill="#b6472b"/>
+<circle cx="742.02" cy="249.0" r="6.7" fill="#00756b"/>
+<line x1="1010.58" y1="281.5" x2="742.91" y2="281.5" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="1004.58" y="275.5" width="12" height="12" fill="#b6472b"/>
+<circle cx="742.91" cy="281.5" r="6.7" fill="#00756b"/>
+<line x1="1006.49" y1="314.0" x2="743.74" y2="314.0" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="1000.49" y="308.0" width="12" height="12" fill="#b6472b"/>
+<circle cx="743.74" cy="314.0" r="6.7" fill="#00756b"/>
+<line x1="1002.5" y1="346.5" x2="744.57" y2="346.5" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="996.5" y="340.5" width="12" height="12" fill="#b6472b"/>
+<circle cx="744.57" cy="346.5" r="6.7" fill="#00756b"/>
+<line x1="998.57" y1="379.0" x2="745.4" y2="379.0" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="992.57" y="373.0" width="12" height="12" fill="#b6472b"/>
+<circle cx="745.4" cy="379.0" r="6.7" fill="#00756b"/>
+<line x1="994.69" y1="411.5" x2="746.23" y2="411.5" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="988.69" y="405.5" width="12" height="12" fill="#b6472b"/>
+<circle cx="746.23" cy="411.5" r="6.7" fill="#00756b"/>
+<line x1="990.92" y1="444.0" x2="747.01" y2="444.0" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="984.92" y="438.0" width="12" height="12" fill="#b6472b"/>
+<circle cx="747.01" cy="444.0" r="6.7" fill="#00756b"/>
+<line x1="987.16" y1="476.5" x2="760.74" y2="476.5" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="981.16" y="470.5" width="12" height="12" fill="#b6472b"/>
+<circle cx="760.74" cy="476.5" r="6.7" fill="#00756b"/>
+<line x1="983.5" y1="509.0" x2="761.41" y2="509.0" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="977.5" y="503.0" width="12" height="12" fill="#b6472b"/>
+<circle cx="761.41" cy="509.0" r="6.7" fill="#00756b"/>
+<line x1="979.96" y1="541.5" x2="762.02" y2="541.5" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="973.96" y="535.5" width="12" height="12" fill="#b6472b"/>
+<circle cx="762.02" cy="541.5" r="6.7" fill="#00756b"/>
+<line x1="887.19" y1="574.0" x2="762.63" y2="574.0" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="881.19" y="568.0" width="12" height="12" fill="#b6472b"/>
+<circle cx="762.63" cy="574.0" r="6.7" fill="#00756b"/>
+<line x1="887.63" y1="606.5" x2="763.24" y2="606.5" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="881.63" y="600.5" width="12" height="12" fill="#b6472b"/>
+<circle cx="763.24" cy="606.5" r="6.7" fill="#00756b"/>
+<line x1="888.07" y1="639.0" x2="763.79" y2="639.0" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="882.07" y="633.0" width="12" height="12" fill="#b6472b"/>
+<circle cx="763.79" cy="639.0" r="6.7" fill="#00756b"/>
+<line x1="888.52" y1="671.5" x2="764.4" y2="671.5" stroke="#b3c4c0" stroke-width="2.4" stroke-dasharray="none"/>
+<rect x="882.52" y="665.5" width="12" height="12" fill="#b6472b"/>
+<circle cx="764.4" cy="671.5" r="6.7" fill="#00756b"/>
+<line x1="35" y1="704" x2="1045" y2="704" stroke="#46626a" stroke-width="1" stroke-dasharray="none"/>
+<text x="36" y="735" text-anchor="start" font-size="18" fill="#142f38" font-weight="600">逐项比较 100 个与 10 个智能体达到前者最终得分 95% 的表现。两项条件须同时满足。</text>
+<text x="36" y="760" text-anchor="start" font-size="16" fill="#46626a" font-weight="400">依据 Wang（2026）图 10、11，由 Gemini 构造。原实验的逐项达标情况未知。</text>
+</g></svg>

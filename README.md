@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## Speed and output budgets for 100 agents
+
+[How many tasks meet both targets?](studies/TeamScaling/README.md) · Two synthetic examples match 54 chart points and 14 exponents. The qualifying counts are 0/14 and 14/14. Actual task outcomes remain unknown.
+
 ## Physics benchmarks
 
 [Should you split three physics attempts?](studies/PhysicsTrialMix/README.md) · On 56 problems, the totals allow a 4.96 percentage point gain on both coverage measures. They also allow losses on both.
