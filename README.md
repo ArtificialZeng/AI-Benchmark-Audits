@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## Can an adapter beat the best standard score at half the cost?
+
+[ARC-AGI-3 budget test](studies/ArcHalfCost/README.md) · One model in 16 gained at least ten points at half cost. Eight needed a budget of about 74.7%.
+
 ## Six games across nine other models
 
 [Testing the fixed six](studies/ArcHoldout/README.md) · Six public games accounted for at least half the net gain in 3 of 9 models. The target was 7. Even the best common set chosen afterward covered only 4.
