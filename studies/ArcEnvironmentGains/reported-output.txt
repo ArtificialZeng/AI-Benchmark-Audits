@@ -1,0 +1,151 @@
+AX01 VERIFICATION TRANSCRIPT
+Source SHA256 digests recorded:
+results (Opus 5.6):   759dfa61adfe4634dd55d1a2cfe201750131e0e0cdfc6be0b60736fae72e6e7f
+sonnet  (Sonnet 5.6): 6f4350fca18f341b1d328cb9e76f5d3a12849df72b206205a17d2ce207c906c8
+gpt     (GPT-6.2):    e314b236fca9f9c59ccca2a76ba026aac4f738b354b46aeb1b71e816264ba885
+
+[1] ADMISSIBILITY GATE CHECKS
+25-environment alignment across 3 extracts: True (count=25)
+Populated variant columns: results=10/10, sonnet=10/10, gpt=10/20
+Missing per-environment columns in gpt: sol-max, sol-xhigh, sol-high, sol-medium, sol-low, sol-provider-adapter-max, sol-provider-adapter-xhigh, sol-provider-adapter-high, sol-provider-adapter-medium, sol-provider-adapter-low
+
+Reconciliation of 25-environment arithmetic mean vs official scores.v3 (tolerance 1e-8):
+results:max                           official=0.814167798955 mean25=0.941115273495 abs_diff=0.126947474540 pass=False
+results:xhigh                         official=0.865639117700 mean25=0.932726158425 abs_diff=0.067087040725 pass=False
+results:high                          official=0.808102745243 mean25=0.932472867606 abs_diff=0.124370122363 pass=False
+results:medium                        official=0.793121476652 mean25=0.922918027046 abs_diff=0.129796550394 pass=False
+results:low                           official=0.766384504801 mean25=0.929503642657 abs_diff=0.163119137856 pass=False
+results:provider-adapter-max          official=1.000000000000 mean25=1.000000000000 abs_diff=0.000000000000 pass=True
+results:provider-adapter-xhigh        official=1.000000000000 mean25=1.000000000000 abs_diff=0.000000000000 pass=True
+results:provider-adapter-high         official=0.986867725700 mean25=1.000000000000 abs_diff=0.013132274300 pass=False
+results:provider-adapter-medium       official=0.978093592497 mean25=1.000000000000 abs_diff=0.021906407503 pass=False
+results:provider-adapter-low          official=0.991312474985 mean25=0.998231784843 abs_diff=0.006919309858 pass=False
+sonnet :max                           official=0.637250414891 mean25=0.885336219336 abs_diff=0.248085804445 pass=False
+sonnet :xhigh                         official=0.706972228955 mean25=0.900139612081 abs_diff=0.193167383126 pass=False
+sonnet :high                          official=0.638683711946 mean25=0.869201580166 abs_diff=0.230517868220 pass=False
+sonnet :medium                        official=0.437493079593 mean25=0.768921591224 abs_diff=0.331428511631 pass=False
+sonnet :low                           official=0.212021435830 mean25=0.672929397023 abs_diff=0.460907961193 pass=False
+sonnet :provider-adapter-max          official=0.907178109918 mean25=0.972363636364 abs_diff=0.065185526446 pass=False
+sonnet :provider-adapter-xhigh        official=0.927572990428 mean25=0.997478960559 abs_diff=0.069905970131 pass=False
+sonnet :provider-adapter-high         official=0.858862797238 mean25=0.969509613639 abs_diff=0.110646816401 pass=False
+sonnet :provider-adapter-medium       official=0.825954598511 mean25=0.949115486562 abs_diff=0.123160888051 pass=False
+sonnet :provider-adapter-low          official=0.614704294264 mean25=0.822464048523 abs_diff=0.207759754259 pass=False
+gpt    :astra-max                     official=0.703061380671 mean25=0.725839023471 abs_diff=0.022777642800 pass=False
+gpt    :astra-xhigh                   official=0.565133166574 mean25=0.692980276804 abs_diff=0.127847110230 pass=False
+gpt    :astra-high                    official=0.579968567765 mean25=0.664610341239 abs_diff=0.084641773474 pass=False
+gpt    :astra-medium                  official=0.440042470620 mean25=0.618116426756 abs_diff=0.178073956136 pass=False
+gpt    :astra-low                     official=0.387345581703 mean25=0.525740328970 abs_diff=0.138394747267 pass=False
+gpt    :astra-provider-adapter-max    official=0.998041442529 mean25=1.000000000000 abs_diff=0.001958557471 pass=False
+gpt    :astra-provider-adapter-xhigh  official=1.000000000000 mean25=1.000000000000 abs_diff=0.000000000000 pass=True
+gpt    :astra-provider-adapter-high   official=0.997975493318 mean25=0.999149012771 abs_diff=0.001173519453 pass=False
+gpt    :astra-provider-adapter-medium official=0.977917138748 mean25=0.973333333333 abs_diff=0.004583805414 pass=False
+gpt    :astra-provider-adapter-low    official=0.950948979095 mean25=0.946532395366 abs_diff=0.004416583729 pass=False
+Summary across 30 populated columns: pass_1e-8=3/30, fail_1e-8=27/30
+PRE-FROZEN GATE VERDICT: UNRESOLVED (missing_columns=10, score_mismatch_columns=27/30)
+
+[2] OFFICIAL SEMI-PRIVATE (scores.v3) VS PUBLIC-25 (tasks.v3) XHIGH NET GAINS
+Official scores.v3 XHigh gain Opus-5.6      : +0.134360882300 (positive=True)
+Official scores.v3 XHigh gain Sonnet-5.6    : +0.220600761473 (positive=True)
+Official scores.v3 XHigh gain GPT-6.2-Astra : +0.434866833426 (positive=True)
+Official scores.v3 XHigh gain GPT-6.2-Sol   : +0.572482869201 (positive=True)
+
+Per-environment XHigh differences (provider-adapter-xhigh minus xhigh) on 25 Public Demo games:
+AR25: Opus=+0.000000000000, Sonnet=+0.000000000000, Astra=+0.000000000000, Sol=MISSING
+BP35: Opus=+0.377777777778, Sonnet=+0.536461941218, Astra=+0.977777777778, Sol=MISSING
+CD82: Opus=+0.000000000000, Sonnet=+0.000000000000, Astra=+0.258160665092, Sol=MISSING
+CN04: Opus=+0.000000000000, Sonnet=+0.000000000000, Astra=+0.000000000000, Sol=MISSING
+DC22: Opus=+0.000000000000, Sonnet=+0.000000000000, Astra=+0.523809523810, Sol=MISSING
+FT09: Opus=+0.000000000000, Sonnet=+0.000000000000, Astra=+0.000000000000, Sol=MISSING
+G50T: Opus=+0.464285714286, Sonnet=+0.997267671215, Astra=+1.000000000000, Sol=MISSING
+KA59: Opus=+0.000000000000, Sonnet=+0.000000000000, Astra=+0.406536702220, Sol=MISSING
+LF52: Opus=+0.818181818182, Sonnet=+0.818181818182, Astra=+0.890909090909, Sol=MISSING
+LP85: Opus=+0.000000000000, Sonnet=+0.000000000000, Astra=+0.000000000000, Sol=MISSING
+LS20: Opus=+0.000000000000, Sonnet=+0.000000000000, Astra=+0.000000000000, Sol=MISSING
+M0R0: Opus=+0.000000000000, Sonnet=+0.000000000000, Astra=+0.755554701831, Sol=MISSING
+R11L: Opus=+0.000000000000, Sonnet=+0.000000000000, Astra=+0.000000000000, Sol=MISSING
+RE86: Opus=+0.000000000000, Sonnet=+0.000000000000, Astra=+0.416666666667, Sol=MISSING
+S5I5: Opus=+0.000000000000, Sonnet=+0.000000000000, Astra=+0.000000000000, Sol=MISSING
+SB26: Opus=+0.000000000000, Sonnet=+0.000000000000, Astra=+0.000000000000, Sol=MISSING
+SC25: Opus=+0.000000000000, Sonnet=+0.144598267369, Astra=+0.285714285714, Sol=MISSING
+SK48: Opus=+0.000000000000, Sonnet=+0.000000000000, Astra=+0.055764623762, Sol=MISSING
+SP80: Opus=+0.000000000000, Sonnet=-0.063025986018, Astra=+0.000000000000, Sol=MISSING
+SU15: Opus=+0.000000000000, Sonnet=+0.000000000000, Astra=+0.298416712559, Sol=MISSING
+TN36: Opus=+0.021600729139, Sonnet=+0.000000000000, Astra=+0.250000000000, Sol=MISSING
+TR87: Opus=+0.000000000000, Sonnet=+0.000000000000, Astra=+0.000000000000, Sol=MISSING
+TU93: Opus=+0.000000000000, Sonnet=+0.000000000000, Astra=+0.933333333333, Sol=MISSING
+VC33: Opus=+0.000000000000, Sonnet=+0.000000000000, Astra=+0.089515662904, Sol=MISSING
+WA30: Opus=+0.000000000000, Sonnet=+0.000000000000, Astra=+0.533333333333, Sol=MISSING
+25-env sum / mean Opus-5.6:      sum=+1.681846039384, mean=+0.067273841575
+25-env sum / mean Sonnet-5.6:    sum=+2.433483711966, mean=+0.097339348479
+25-env sum / mean GPT-6.2-Astra: sum=+7.675493079912, mean=+0.307019723196
+25-env sum / mean GPT-6.2-Sol:   MISSING
+
+[3] REGIME A (25-ENV SELF-DENOMINATOR) EXACT ENUMERATION ON 3 OBSERVED MODELS + 4-MODEL BOUNDS
+Single-model k=6 upper bound Opus-5.6      : 1.000000000000 (tied_sets=210)
+Single-model k=6 upper bound Sonnet-5.6    : 1.025899489570 (tied_sets=190)
+Single-model k=6 upper bound GPT-6.2-Astra : 0.663267907896 (tied_sets=1)
+Single-model k=6 upper bound GPT-6.2-Sol   : MISSING
+3-model exact max_S min_m (k=6): 0.663267907896 (exact=5090908237184159457/7675493079911707057)
+Tied optimal k=6 subsets (count=1): ('BP35', 'G50T', 'LF52', 'M0R0', 'TU93', 'WA30')
+Opus-5.6      : optimal_set_share=0.987156535954, remaining_19_env_mean=+0.001136880481
+Sonnet-5.6    : optimal_set_share=0.966479216216, remaining_19_env_mean=+0.004293277966
+GPT-6.2-Astra : optimal_set_share=0.663267907896, remaining_19_env_mean=+0.136030781196
+GPT-6.2-Sol   : optimal_set_share=MISSING, remaining_19_env_mean=MISSING
+Subset size k=1: 3-model max_S min_m = 0.130284789471 at ('G50T',)
+Subset size k=2: 3-model max_S min_m = 0.257674361398 at ('BP35', 'G50T')
+Subset size k=3: 3-model max_S min_m = 0.379273498237 at ('BP35', 'G50T', 'TU93')
+Subset size k=4: 3-model max_S min_m = 0.495345401583 at ('BP35', 'G50T', 'LF52', 'TU93')
+Subset size k=5: 3-model max_S min_m = 0.593782686845 at ('BP35', 'G50T', 'LF52', 'M0R0', 'TU93')
+Subset size k=6: 3-model max_S min_m = 0.663267907896 at ('BP35', 'G50T', 'LF52', 'M0R0', 'TU93', 'WA30')
+4-model Regime A exact upper bound (with missing Sol):        0.663267907896
+4-model Regime A non-negative Sol witness bound (exact=5/22): 0.227272727273 (5/22)
+4-model Regime A signed [0,1]^25 Sol witness bound (exact=0): 0.000000000000 (0)
+
+[4] REGIME B (OFFICIAL scores.v3 GAIN DENOMINATOR) CONFLICT CHECK
+Single-model k=6 bound Opus-5.6      : B1(25off)=0.500695145966, B2(55off)=0.227588702712
+Single-model k=6 bound Sonnet-5.6    : B1(25off)=0.452674719945, B2(55off)=0.205761236339
+Single-model k=6 bound GPT-6.2-Astra : B1(25off)=0.468272845466, B2(55off)=0.212851293394
+Regime B1 (25 * official_gain): 3-model max_S min_m = 0.445496305286, sets=[('BP35', 'G50T', 'LF52', 'M0R0', 'SC25', 'TU93')]
+Regime B2 (55 * official_gain): 3-model max_S min_m = 0.202498320584
+
+[5] CROSS-TIER TRANSFER OF XHIGH 3-MODEL OPTIMAL SET ('BP35', 'G50T', 'LF52', 'M0R0', 'TU93', 'WA30')
+Tier max   : min3=0.751571136245 (Opus=1.000000000000, Sonnet=0.897861051235, Astra=0.751571136245, Sonnet_neg_envs=[])
+Tier xhigh : min3=0.663267907896 (Opus=0.987156535954, Sonnet=0.966479216216, Astra=0.663267907896, Sonnet_neg_envs=['SP80'])
+Tier high  : min3=0.601229692925 (Opus=1.000000000000, Sonnet=0.897973476953, Astra=0.601229692925, Sonnet_neg_envs=[])
+Tier medium: min3=0.441345091219 (Opus=1.000000000000, Sonnet=0.441345091219, Astra=0.509641252094, Sonnet_neg_envs=['WA30'])
+Tier low   : min3=0.372358117295 (Opus=0.994465311737, Sonnet=0.765091186284, Astra=0.372358117295, Sonnet_neg_envs=['CN04', 'LP85', 'VC33'])
+
+[6] LEAVE-ONE-PROVIDER-OUT BLIND CROSS-EVALUATION (XHIGH)
+Anthropic->OpenAI(Astra): anth_opt=1.000000000000, tied_sets=20, below_50pct=16/20
+worst=0.443541687675 on ('AR25', 'BP35', 'G50T', 'LF52', 'SC25', 'TN36')
+best =0.565140824514 on ('BP35', 'G50T', 'LF52', 'SC25', 'TN36', 'TU93')
+tied_set ('AR25', 'BP35', 'G50T', 'LF52', 'SC25', 'TN36'): Astra_share=0.443541687675
+tied_set ('BP35', 'CN04', 'G50T', 'LF52', 'SC25', 'TN36'): Astra_share=0.443541687675
+tied_set ('BP35', 'FT09', 'G50T', 'LF52', 'SC25', 'TN36'): Astra_share=0.443541687675
+tied_set ('BP35', 'G50T', 'LF52', 'LP85', 'SC25', 'TN36'): Astra_share=0.443541687675
+tied_set ('BP35', 'G50T', 'LF52', 'LS20', 'SC25', 'TN36'): Astra_share=0.443541687675
+tied_set ('BP35', 'G50T', 'LF52', 'R11L', 'SC25', 'TN36'): Astra_share=0.443541687675
+tied_set ('BP35', 'G50T', 'LF52', 'S5I5', 'SC25', 'TN36'): Astra_share=0.443541687675
+tied_set ('BP35', 'G50T', 'LF52', 'SB26', 'SC25', 'TN36'): Astra_share=0.443541687675
+tied_set ('BP35', 'G50T', 'LF52', 'SC25', 'SP80', 'TN36'): Astra_share=0.443541687675
+tied_set ('BP35', 'G50T', 'LF52', 'SC25', 'TN36', 'TR87'): Astra_share=0.443541687675
+tied_set ('BP35', 'G50T', 'LF52', 'SC25', 'SK48', 'TN36'): Astra_share=0.450806969942
+tied_set ('BP35', 'G50T', 'LF52', 'SC25', 'TN36', 'VC33'): Astra_share=0.455204216971
+tied_set ('BP35', 'CD82', 'G50T', 'LF52', 'SC25', 'TN36'): Astra_share=0.477176095576
+tied_set ('BP35', 'G50T', 'LF52', 'SC25', 'SU15', 'TN36'): Astra_share=0.482420846245
+tied_set ('BP35', 'G50T', 'KA59', 'LF52', 'SC25', 'TN36'): Astra_share=0.496507236336
+tied_set ('BP35', 'G50T', 'LF52', 'RE86', 'SC25', 'TN36'): Astra_share=0.497827016621
+tied_set ('BP35', 'DC22', 'G50T', 'LF52', 'SC25', 'TN36'): Astra_share=0.511786101207
+tied_set ('BP35', 'G50T', 'LF52', 'SC25', 'TN36', 'WA30'): Astra_share=0.513026908726
+tied_set ('BP35', 'G50T', 'LF52', 'M0R0', 'SC25', 'TN36'): Astra_share=0.541978972937
+tied_set ('BP35', 'G50T', 'LF52', 'SC25', 'TN36', 'TU93'): Astra_share=0.565140824514
+OpenAI(Astra)->Anthropic: oai_opt=0.663267907896, tied_sets=1
+worst=0.966479216216 on ('BP35', 'G50T', 'LF52', 'M0R0', 'TU93', 'WA30')
+best =0.966479216216 on ('BP35', 'G50T', 'LF52', 'M0R0', 'TU93', 'WA30')
+
+[7] INDEPENDENT PERMUTATION NULL MODELS & SEARCH-BIAS AUDIT
+Exact closed-form p-value H0_ind  (all 3 independent): 6111/1163800 = 0.005250902217
+Exact closed-form p-value H0_prov (vendor-block ind.): 1/20 = 0.050000000000
+Monte Carlo search-adjusted null (B=2000, seed=20261227, fixed-subset naive baseline=0.240000):
+H0_ind : mean=0.514014, P(max_min>=0.50)=1014/2000 (0.507000), MC_P(>=obs)=9/2000 (0.004500)
+H0_prov: mean=0.575472, P(max_min>=0.50)=1878/2000 (0.939000), MC_P(>=obs)=98/2000 (0.049000)
