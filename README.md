@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## Why task IDs matter
+
+[The same anonymous curves admit 14 passes or just one](studies/TaskPairing/README.md) · Reassigning complete synthetic histories between tasks changes the pass count by 13. Actual outcomes remain unknown.
+
 ## One continuous average curve
 
 [All 15 counts from zero to fourteen](studies/TeamScalingCounts/README.md) · Synthetic examples share all smaller-team histories and the same mean at every instant. Actual task outcomes remain unknown.
