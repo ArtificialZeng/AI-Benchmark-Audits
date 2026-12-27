@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## Six games across nine other models
+
+[Testing the fixed six](studies/ArcHoldout/README.md) · Six public games accounted for at least half the net gain in 3 of 9 models. The target was 7. Even the best common set chosen afterward covered only 4.
+
 ## Two ARC evaluation sets
 
 [How much gain comes from six games?](studies/ArcEnvironmentGains/README.md) · Three series have complete public demo rows. The four-model test remains open, and leaderboard gains cannot be attributed using the demos.

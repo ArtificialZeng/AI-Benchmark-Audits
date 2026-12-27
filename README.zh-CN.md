@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## 将六个游戏放到九款新模型上检验
+
+[六项提分占比](studies/ArcHoldout/README.zh-CN.md) · 预选组合在三款模型上贡献至少一半净提分，未达七款门槛。事后最优组合也只覆盖四款。仅限公开演示。
+
 ## ARC 的两个评测集
 
 [六个环境能解释多少提分？](studies/ArcEnvironmentGains/README.zh-CN.md) · 三系列的演示集分析不能分解半私有榜单得分。原定四模型检验未决。
