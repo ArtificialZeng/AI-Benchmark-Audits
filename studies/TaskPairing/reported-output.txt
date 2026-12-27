@@ -1,0 +1,44 @@
+[1] FROZEN INPUT & EXACT RATIONAL GLOBAL UPPER BOUND AUDIT
+Verified 54 published points (18 per team N=10,30,100) and 14 Figure 10 exponents.
+Token schedules c_10, c_30, c_100 strictly increasing; cutoff f(x) strictly increasing on (0, 163.5274] and 18.0 on [163.5274, 180].
+Speed-to-cost binding crossover x* = 1923/356 = 5.401685 h (R>=8 binds for x<x*, C<=1.25 binds for x>x*).
+Knot-only multiset counterexample verified: endpoints [(0, 1), (1, 2)] vs [(0, 2), (1, 1)] match at knots (0,1) & (1,2) but midpoints [0.5, 1.5] != [1.0, 1.0].
+Order-statistic theorem: K_A=14 => T_(1) <= F_(1), whereas K_B=0 => T_(1) > F_(1); contradiction proves |K_A - K_B| <= 13 globally.
+[2] WITNESS 1 (PRIMARY MAIN TEST + STRICT TABLE MEANS: 14 vs 1, CONFLUENCE AT t=7.44h)
+Qualifying counts: World A = 14/14, World B = 1/14 => |K_A - K_B| = 13 (matches global upper bound 13)
+54-pt max residuals: time-axis = 2.84e-14, token-axis = 2.84e-14, strict-table-mean = 2.84e-14
+Early exponent hitting-time max error = 5.51e-14; endpoint-pair multiset error across 31 atomic intervals = 0.00e+00
+Min positive segment slopes (pts/hr): N=10: 0.00123, N=30: 0.22983, N=100: 0.12863
+Min dominance margin (t>0) = +0.01064 pts; min |tau_100 - f(tau_10)| = 0.0736 h
+Passing margins: min(R - 8) = +1.2622, min(1.25 - C) = +0.0043; failing margin: min(C - 1.25) = +0.0043
+Task | lam | u_i | b_i | tau_10 | f(tau10)| tau100A | R_A | C_A | A | tau100B | R_B | C_B | B
+1 | 0.90 | 15.471 | 54.10 | 107.110 | 11.4542 | 11.3074 | 9.47 | 1.2374 | Y | 11.6015 | 9.23 | 1.2625 | N
+2 | 0.87 | 15.471 | 54.10 | 110.200 | 11.7828 | 11.6015 | 9.50 | 1.2356 | Y | 11.9641 | 9.21 | 1.2644 | N
+3 | 0.91 | 15.471 | 54.10 | 113.540 | 12.1456 | 11.9641 | 9.49 | 1.2359 | Y | 12.3267 | 9.21 | 1.2640 | N
+4 | 0.85 | 15.471 | 54.10 | 116.880 | 12.5084 | 12.3267 | 9.48 | 1.2362 | Y | 12.6892 | 9.21 | 1.2637 | N
+5 | 0.76 | 15.471 | 54.10 | 120.210 | 12.8702 | 12.6892 | 9.47 | 1.2366 | Y | 13.0518 | 9.21 | 1.2635 | N
+6 | 0.65 | 15.471 | 54.10 | 123.570 | 13.2352 | 13.0518 | 9.47 | 1.2367 | Y | 13.4177 | 9.21 | 1.2631 | N
+7 | 0.85 | 15.471 | 54.10 | 127.050 | 13.6221 | 13.4177 | 9.47 | 1.2360 | Y | 13.8256 | 9.19 | 1.2627 | N
+8 | 0.61 | 15.471 | 54.10 | 130.170 | 14.0069 | 13.8256 | 9.42 | 1.2389 | Y | 14.1879 | 9.17 | 1.2611 | N
+9 | 0.64 | 15.471 | 54.10 | 132.820 | 14.3338 | 14.1879 | 9.36 | 1.2412 | Y | 14.4804 | 9.17 | 1.2589 | N
+10 | 0.47 | 15.471 | 54.10 | 134.990 | 14.6014 | 14.4804 | 9.32 | 1.2428 | Y | 14.7216 | 9.17 | 1.2572 | N
+11 | 0.69 | 15.471 | 54.10 | 136.780 | 14.8222 | 14.7216 | 9.29 | 1.2441 | Y | 14.9237 | 9.17 | 1.2560 | N
+12 | 0.59 | 15.471 | 54.10 | 138.360 | 15.0092 | 14.9237 | 9.27 | 1.2450 | Y | 15.0957 | 9.17 | 1.2551 | N
+13 | 0.51 | 15.471 | 54.10 | 139.820 | 15.1702 | 15.0957 | 9.26 | 1.2457 | Y | 15.2438 | 9.17 | 1.2543 | N
+14 | 0.38 | 15.471 | 54.10 | 157.107 | 17.2125 | 15.2438 | 10.31 | 1.1666 | Y | 11.3074 | 13.89 | 0.9368 | Y
+[3] WITNESS 2 (SYMMETRIC COUNTERPART + STRICT TABLE MEANS: 13 vs 0, CONFLUENCE AT t=7.44h)
+Qualifying counts: World A = 13/14, World B = 0/14 => |K_A - K_B| = 13 (matches global upper bound 13)
+54-pt max residuals: time-axis = 2.84e-14, token-axis = 2.84e-14, strict-table-mean = 2.84e-14
+Early exponent hitting-time max error = 5.51e-14; endpoint-pair multiset error across 31 atomic intervals = 0.00e+00
+Min positive segment slopes (pts/hr): N=10: 0.00016, N=30: 0.22983, N=100: 0.08050
+Min dominance margin (t>0) = +0.01064 pts; min |tau_100 - f(tau_10)| = 0.0879 h
+Passing margins: min(R - 8) = +1.3106, min(1.25 - C) = +0.0062; failing margin: min(C - 1.25) = +0.0062
+[4] WITNESS 3 (WHOLE-TRAJECTORY ANONYMOUS + STRICT TABLE MEANS: 14 vs 1, SHARED PREFIX)
+Qualifying counts: World A = 14/14, World B = 1/14 => |K_A - K_B| = 13 (matches global upper bound 13)
+54-pt max residuals: time-axis = 2.84e-14, token-axis = 2.84e-14, strict-table-mean = 2.84e-14
+Early exponent hitting-time max error = 8.88e-16; endpoint-pair multiset error across 18 atomic intervals = 0.00e+00
+Whole-trajectory multiset check: PASSED (all 14 complete N=100 functions on [0,18] identical as a multiset)
+Min positive segment slopes (pts/hr): N=10: 0.01087, N=30: 0.07177, N=100: 0.12863
+Min dominance margin (t>0) = +0.00361 pts; min |tau_100 - f(tau_10)| = 0.0736 h
+Passing margins: min(R - 8) = +1.2622, min(1.25 - C) = +0.0043; failing margin: min(C - 1.25) = +0.0043
+[5] VERDICT: SUPPORTED (exact global maximum pass-count discrepancy = 13 out of 14 tasks; all offline checks passed).

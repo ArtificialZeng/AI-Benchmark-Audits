@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## 为什么需要跨组任务编号
+
+[同一批匿名曲线，14 项或 1 项达标](studies/TaskPairing/README.zh-CN.md) · 合成例只改变配对就能让达标数相差 13 项。真实达标数未知。
+
 ## 同一条连续均值曲线
 
 [达标数可以取遍 0 至 14](studies/TeamScalingCounts/README.zh-CN.md) · 15 套合成例共用所有小团队逐项轨迹与百智能体全程均值。真实达标数未知。
