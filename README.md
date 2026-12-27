@@ -4,6 +4,8 @@
 
 ## Long-task evaluation
 
+[One attempt against four](studies/OneAgainstFour/README.md) · On 73 long METR tasks, one attempt by the newer Claude system led four by its predecessor by **18.49 percentage points**. The GPT gap shifted from **+0.52** to **−0.40 points** under family weighting.
+
 [How much do long-task gains depend on the choice of tasks?](studies/LongTaskFamilies/README.md) · After removing seven of 37 task families, the reported GPT-5.4 lead over o3 fell from **20.41 to 7.22 percentage points**. The other two systems kept leads above ten points under their own worst cases.
 
 ## A year to reach the frontier
