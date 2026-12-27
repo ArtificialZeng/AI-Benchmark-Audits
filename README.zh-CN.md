@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## 物理评测
+
+[三次物理答题机会要分给两套 AI 吗？](studies/PhysicsTrialMix/README.zh-CN.md) · 在 56 道题上，公开汇总数据容许两项覆盖率都提高至少 4.96 个百分点，也容许两项同时下降。
+
 ## 新研究 · 长任务评测
 
 [一次对四次](studies/OneAgainstFour/README.zh-CN.md) · 在 73 道 METR 长任务上，Claude 新版一次对旧版四次领先 **18.49 个百分点**。GPT 组领先 **0.52 个百分点**，改为家族等权后落后 **0.40 个百分点**。

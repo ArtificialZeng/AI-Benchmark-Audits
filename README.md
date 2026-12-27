@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## Physics benchmarks
+
+[Should you split three physics attempts?](studies/PhysicsTrialMix/README.md) · On 56 problems, the totals allow a 4.96 percentage point gain on both coverage measures. They also allow losses on both.
+
 ## Long-task evaluation
 
 [One attempt against four](studies/OneAgainstFour/README.md) · On 73 long METR tasks, one attempt by the newer Claude system led four by its predecessor by **18.49 percentage points**. The GPT gap shifted from **+0.52** to **−0.40 points** under family weighting.
