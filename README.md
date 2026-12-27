@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## Two ARC evaluation sets
+
+[How much gain comes from six games?](studies/ArcEnvironmentGains/README.md) · Three series have complete public demo rows. The four-model test remains open, and leaderboard gains cannot be attributed using the demos.
+
 ## Why task IDs matter
 
 [The same anonymous curves admit 14 passes or just one](studies/TaskPairing/README.md) · Reassigning complete synthetic histories between tasks changes the pass count by 13. Actual outcomes remain unknown.

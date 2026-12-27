@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## ARC 的两个评测集
+
+[六个环境能解释多少提分？](studies/ArcEnvironmentGains/README.zh-CN.md) · 三系列的演示集分析不能分解半私有榜单得分。原定四模型检验未决。
+
 ## 为什么需要跨组任务编号
 
 [同一批匿名曲线，14 项或 1 项达标](studies/TaskPairing/README.zh-CN.md) · 合成例只改变配对就能让达标数相差 13 项。真实达标数未知。
