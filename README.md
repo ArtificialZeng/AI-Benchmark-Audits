@@ -2,6 +2,10 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## One continuous average curve
+
+[All 15 counts from zero to fourteen](studies/TeamScalingCounts/README.md) · Synthetic examples share all smaller-team histories and the same mean at every instant. Actual task outcomes remain unknown.
+
 ## Speed and output budgets for 100 agents
 
 [How many tasks meet both targets?](studies/TeamScaling/README.md) · Two synthetic examples match 54 chart points and 14 exponents. The qualifying counts are 0/14 and 14/14. Actual task outcomes remain unknown.
