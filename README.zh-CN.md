@@ -2,6 +2,18 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## 公开数据研究记录
+
+**3 个专题 · 9 条记录** · [总索引](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.zh-CN.md#field-ai-benchmark-audits)
+
+| 专题 | 一项报告结果 | 记录 |
+|---|---|---|
+| [智能体的任务、工具与重复运行](studies/AgentComparisons/README.zh-CN.md) | 205 组同任务比较中，17 组出现领先者换位，两侧分差均超过 5 个百分点。 | [129](studies/AgentComparisons/README.zh-CN.md#r129) · [153](studies/AgentComparisons/README.zh-CN.md#r153) · [246](studies/AgentComparisons/README.zh-CN.md#r246) |
+| [翻译、词元与未作答问题](studies/LanguageBenchmarks/README.zh-CN.md) | WMT26 专项榜第一名参加了 23 项中的 3 项。只比较参加全部项目的 19 个系统时，TRIVE 居首。 | [150](studies/LanguageBenchmarks/README.zh-CN.md#r150) · [185](studies/LanguageBenchmarks/README.zh-CN.md#r185) · [220](studies/LanguageBenchmarks/README.zh-CN.md#r220) |
+| [AI 如何回答新闻问题](studies/NewsAssessments/README.zh-CN.md) | 同样 128 条有严重引语问题的回答，占含引语回答的 12.16%，占全部受评核心回答的 4.72%。 | [192](studies/NewsAssessments/README.zh-CN.md#r192) · [193](studies/NewsAssessments/README.zh-CN.md#r193) · [194](studies/NewsAssessments/README.zh-CN.md#r194) |
+
+这些记录由 Gemini（Carbon，High）依据公开资料整理，发布时未独立复算。部分记录使用同一批数据，或转述所引文献的研究结果。
+
 ## 半价适配能否比最佳标准档提分？
 
 [ARC-AGI-3 预算检验](studies/ArcHalfCost/README.zh-CN.md) · 16 款中仅 1 款达到半价且多拿至少 10 个百分点。让八款达标需要约 74.7% 的预算。
@@ -70,7 +82,7 @@
 
 ## 如何读懂 AI 任务时长评测
 
-**本仓库共 13 个专题** · 六项分析使用同一份 METR Time Horizons 1.1 档案，分别研究同一批系统和任务的不同问题。
+**本节共 13 个专题** · 六项分析使用同一份 METR Time Horizons 1.1 档案，分别研究同一批系统和任务的不同问题。
 
 | 研究 | 主要发现 | 证据 |
 | --- | --- | --- |

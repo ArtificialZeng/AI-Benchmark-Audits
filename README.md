@@ -2,6 +2,18 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## Public data notes
+
+**3 studies · 9 records** · [Research index](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md#field-ai-benchmark-audits)
+
+| Study | One reported finding | Records |
+|---|---|---|
+| [AI agents across tasks, tools and repeated runs](studies/AgentComparisons/README.md) | In 17 of 205 matched comparisons, switching between general and specialised agents changed which model led. Both margins exceeded five percentage points. | [129](studies/AgentComparisons/README.md#r129) · [153](studies/AgentComparisons/README.md#r153) · [246](studies/AgentComparisons/README.md#r246) |
+| [Translation, token counts and unanswered questions](studies/LanguageBenchmarks/README.md) | The WMT26 specialised leaderboard winner CUNI-AR entered three of 23 tests. Among the 19 systems that entered all tests, TRIVE ranked first. | [150](studies/LanguageBenchmarks/README.md#r150) · [185](studies/LanguageBenchmarks/README.md#r185) · [220](studies/LanguageBenchmarks/README.md#r220) |
+| [AI answers about the news](studies/NewsAssessments/README.md) | Journalists flagged 128 answers from four AI assistants for significant problems with the accuracy of direct quotations. Those answers made up 12.16% of the answers that contained quotes and 4.72% of all the core answers evaluated. | [192](studies/NewsAssessments/README.md#r192) · [193](studies/NewsAssessments/README.md#r193) · [194](studies/NewsAssessments/README.md#r194) |
+
+Gemini (Carbon, High) analysed public sources for these notes. The figures have not been independently recalculated for publication. Some records revisit the same data or report results from the cited authors.
+
 ## Can an adapter beat the best standard score at half the cost?
 
 [ARC-AGI-3 budget test](studies/ArcHalfCost/README.md) · One model in 16 gained at least ten points at half cost. Eight needed a budget of about 74.7%.
@@ -70,7 +82,7 @@
 
 ## How to read AI time horizons
 
-**13 studies in this collection** · Six analyses share the METR Time Horizons 1.1 archive. They ask separate questions about the same systems and tasks.
+**13 studies in this section** · Six analyses share the METR Time Horizons 1.1 archive. They ask separate questions about the same systems and tasks.
 
 | Study | Finding | Evidence |
 | --- | --- | --- |
