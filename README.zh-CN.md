@@ -4,13 +4,14 @@
 
 ## 公开数据研究记录
 
-**3 个专题 · 9 条记录** · [总索引](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.zh-CN.md#field-ai-benchmark-audits)
+**4 个专题 · 10 条记录** · [总索引](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.zh-CN.md#field-ai-benchmark-audits)
 
 | 专题 | 一项报告结果 | 记录 |
 |---|---|---|
 | [智能体的任务、工具与重复运行](studies/AgentComparisons/README.zh-CN.md) | 205 组同任务比较中，17 组出现领先者换位，两侧分差均超过 5 个百分点。 | [129](studies/AgentComparisons/README.zh-CN.md#r129) · [153](studies/AgentComparisons/README.zh-CN.md#r153) · [246](studies/AgentComparisons/README.zh-CN.md#r246) |
 | [翻译、词元与未作答问题](studies/LanguageBenchmarks/README.zh-CN.md) | WMT26 专项榜第一名参加了 23 项中的 3 项。只比较参加全部项目的 19 个系统时，TRIVE 居首。 | [150](studies/LanguageBenchmarks/README.zh-CN.md#r150) · [185](studies/LanguageBenchmarks/README.zh-CN.md#r185) · [220](studies/LanguageBenchmarks/README.zh-CN.md#r220) |
 | [AI 如何回答新闻问题](studies/NewsAssessments/README.zh-CN.md) | 同样 128 条有严重引语问题的回答，占含引语回答的 12.16%，占全部受评核心回答的 4.72%。 | [192](studies/NewsAssessments/README.zh-CN.md#r192) · [193](studies/NewsAssessments/README.zh-CN.md#r193) · [194](studies/NewsAssessments/README.zh-CN.md#r194) |
+| [AI 专业任务中的专家复核瓶颈](studies/ReviewBottlenecks/README.zh-CN.md) | 在 GDPval 模型中，专家首次复核占 GPT-5 单轮人机尝试时长的 96.0%、成本的 99.1%；零秒推理也仅将试 1 次效率提至 1.137 倍。 | [263](studies/ReviewBottlenecks/README.zh-CN.md#r263) |
 
 这些记录由 Gemini（Carbon，High）依据公开资料整理，发布时未独立复算。部分记录使用同一批数据，或转述所引文献的研究结果。
 

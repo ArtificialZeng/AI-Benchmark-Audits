@@ -4,13 +4,14 @@
 
 ## Public data notes
 
-**3 studies · 9 records** · [Research index](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md#field-ai-benchmark-audits)
+**4 studies · 10 records** · [Research index](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md#field-ai-benchmark-audits)
 
 | Study | One reported finding | Records |
 |---|---|---|
 | [AI agents across tasks, tools and repeated runs](studies/AgentComparisons/README.md) | In 17 of 205 matched comparisons, switching between general and specialised agents changed which model led. Both margins exceeded five percentage points. | [129](studies/AgentComparisons/README.md#r129) · [153](studies/AgentComparisons/README.md#r153) · [246](studies/AgentComparisons/README.md#r246) |
 | [Translation, token counts and unanswered questions](studies/LanguageBenchmarks/README.md) | The WMT26 specialised leaderboard winner CUNI-AR entered three of 23 tests. Among the 19 systems that entered all tests, TRIVE ranked first. | [150](studies/LanguageBenchmarks/README.md#r150) · [185](studies/LanguageBenchmarks/README.md#r185) · [220](studies/LanguageBenchmarks/README.md#r220) |
 | [AI answers about the news](studies/NewsAssessments/README.md) | Journalists flagged 128 answers from four AI assistants for significant problems with the accuracy of direct quotations. Those answers made up 12.16% of the answers that contained quotes and 4.72% of all the core answers evaluated. | [192](studies/NewsAssessments/README.md#r192) · [193](studies/NewsAssessments/README.md#r193) · [194](studies/NewsAssessments/README.md#r194) |
+| [Expert review bottlenecks in AI-assisted work](studies/ReviewBottlenecks/README.md) | In the GDPval model, initial expert review accounts for 96.0% of duration and 99.1% of cost in single-turn human-AI GPT-5 attempts; even zero-second inference lifts pass@1 efficiency only to 1.137x. | [263](studies/ReviewBottlenecks/README.md#r263) |
 
 Gemini (Carbon, High) analysed public sources for these notes. The figures have not been independently recalculated for publication. Some records revisit the same data or report results from the cited authors.
 
